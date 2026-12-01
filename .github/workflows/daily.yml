@@ -66,9 +66,20 @@ jobs:
         with:
           ref: main
       - uses: actions/setup-python@v5
+        if: runner.environment == 'github-hosted'
         with:
           python-version: "3.11"
           cache: pip
+      # Self-hosted PC: use the Python the user installed, in a reusable venv.
+      - name: Python venv (self-hosted)
+        if: runner.environment != 'github-hosted'
+        run: |
+          venv="$RUNNER_TOOL_CACHE/amazon-venv"
+          if [ ! -d "$venv" ]; then
+            py=python; command -v python >/dev/null || py=py
+            "$py" -m venv "$venv"
+          fi
+          if [ -d "$venv/Scripts" ]; then echo "$venv/Scripts" >> "$GITHUB_PATH"; else echo "$venv/bin" >> "$GITHUB_PATH"; fi
       - run: pip install -r requirements.txt
 
       - name: Install Chromium
