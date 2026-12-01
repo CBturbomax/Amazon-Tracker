@@ -341,6 +341,11 @@
   "checked_at": "2026-10-22T13:35:23+09:00",
   "tries": 1
  },
+ "B0034E103K": {
+  "error": "status=None",
+  "checked_at": "2026-12-01T11:35:57+09:00",
+  "tries": 1
+ },
  "B00365DABC": {
   "brand": "CeraVe",
   "source": "po-brand",
@@ -599,6 +604,11 @@
   "domain": "www.amazon.co.uk",
   "method": "playwright"
  },
+ "B008BILQQ0": {
+  "error": "status=None",
+  "checked_at": "2026-12-01T11:58:09+09:00",
+  "tries": 1
+ },
  "B008D5HAHU": {
   "brand": "Batiste",
   "source": "po-brand",
@@ -690,6 +700,11 @@
   "source": "po-brand",
   "domain": "www.amazon.com",
   "checked_at": "2026-09-28T10:32:37+09:00",
+  "tries": 1
+ },
+ "B00F97FHAW": {
+  "error": "status=None",
+  "checked_at": "2026-12-01T11:35:17+09:00",
   "tries": 1
  },
  "B00FFEG7PI": {
@@ -1035,9 +1050,9 @@
   "tries": 1
  },
  "B010FPYKU0": {
-  "error": "captcha",
-  "checked_at": "2026-10-22T13:37:31+09:00",
-  "tries": 0
+  "error": "status=None",
+  "checked_at": "2026-12-01T11:53:43+09:00",
+  "tries": 1
  },
  "B010GNWPMQ": {
   "checked_at": "2026-11-14T15:14:56+09:00",
@@ -1069,6 +1084,11 @@
   "domain": "www.amazon.co.uk",
   "method": "curl_cffi",
   "checked_at": "2026-11-30T17:08:39+09:00",
+  "tries": 1
+ },
+ "B0148PKYXU": {
+  "error": "status=None",
+  "checked_at": "2026-12-01T11:38:39+09:00",
   "tries": 1
  },
  "B014DFAQO2": {
@@ -1377,6 +1397,11 @@
   "checked_at": "2026-10-08T15:03:39+09:00",
   "tries": 1
  },
+ "B06XTPX8B2": {
+  "error": "status=None",
+  "checked_at": "2026-12-01T11:37:22+09:00",
+  "tries": 1
+ },
  "B06XZNJWZL": {
   "brand": "Slick Gorilla",
   "source": "byline",
@@ -1487,6 +1512,11 @@
   "domain": "www.amazon.com",
   "method": "curl_cffi",
   "checked_at": "2026-10-07T14:48:20+09:00",
+  "tries": 1
+ },
+ "B077YSLPTX": {
+  "error": "status=None",
+  "checked_at": "2026-12-01T11:57:01+09:00",
   "tries": 1
  },
  "B078214KD7": {
@@ -2622,6 +2652,11 @@
   "checked_at": "2026-11-28T16:37:59+09:00",
   "tries": 1
  },
+ "B0B5MG6PHQ": {
+  "error": "status=None",
+  "checked_at": "2026-12-01T11:40:44+09:00",
+  "tries": 1
+ },
  "B0B6CMT476": {
   "checked_at": "2026-10-02T14:30:02+09:00",
   "tries": 1,
@@ -2820,6 +2855,11 @@
   "checked_at": "2026-11-29T16:21:21+09:00",
   "tries": 1
  },
+ "B0BNSF38C9": {
+  "error": "status=None",
+  "checked_at": "2026-12-01T11:38:00+09:00",
+  "tries": 1
+ },
  "B0BP8BXZ8M": {
   "brand": "Nizoral",
   "source": "po-brand",
@@ -2913,6 +2953,11 @@
   "domain": "www.amazon.co.uk",
   "method": "curl_cffi",
   "checked_at": "2026-11-30T17:13:27+09:00",
+  "tries": 1
+ },
+ "B0BTZV188X": {
+  "error": "status=None",
+  "checked_at": "2026-12-01T11:54:47+09:00",
   "tries": 1
  },
  "B0BVPNQW1C": {
@@ -3032,6 +3077,11 @@
   "checked_at": "2026-09-30T14:38:27+09:00",
   "tries": 1
  },
+ "B0C7HLHGRV": {
+  "error": "status=None",
+  "checked_at": "2026-12-01T11:39:39+09:00",
+  "tries": 1
+ },
  "B0C7N36SRY": {
   "checked_at": "2026-10-14T13:46:44+09:00",
   "tries": 1,
@@ -3046,6 +3096,16 @@
   "domain": "www.amazon.co.uk",
   "method": "curl_cffi",
   "checked_at": "2026-09-30T14:36:49+09:00",
+  "tries": 1
+ },
+ "B0C9FRR1ZF": {
+  "error": "status=None",
+  "checked_at": "2026-12-01T11:49:19+09:00",
+  "tries": 1
+ },
+ "B0CBBWH9MH": {
+  "error": "status=None",
+  "checked_at": "2026-12-01T11:51:34+09:00",
   "tries": 1
  },
  "B0CBBWVQRJ": {
@@ -3064,6 +3124,16 @@
   "checked_at": "2026-11-14T15:14:39+09:00",
   "tries": 1
  },
+ "B0CBHQBYMZ": {
+  "error": "status=None",
+  "checked_at": "2026-12-01T11:52:45+09:00",
+  "tries": 1
+ },
+ "B0CBHRFDZJ": {
+  "error": "status=None",
+  "checked_at": "2026-12-01T11:55:53+09:00",
+  "tries": 1
+ },
  "B0CBKDC7JY": {
   "brand": "Rilastil",
   "source": "po-brand",
@@ -3077,6 +3147,11 @@
   "source": "po-brand",
   "domain": "www.amazon.com",
   "checked_at": "2026-09-28T10:44:26+09:00",
+  "tries": 1
+ },
+ "B0CCJ3SRB9": {
+  "error": "status=None",
+  "checked_at": "2026-12-01T11:48:09+09:00",
   "tries": 1
  },
  "B0CCVTRD74": {
@@ -3377,6 +3452,11 @@
   "source": "po-brand",
   "domain": "www.amazon.com",
   "checked_at": "2026-09-28T10:35:33+09:00",
+  "tries": 1
+ },
+ "B0D3Q17RK6": {
+  "error": "status=None",
+  "checked_at": "2026-12-01T11:44:53+09:00",
   "tries": 1
  },
  "B0D4SBLLRJ": {
@@ -4196,6 +4276,11 @@
   "checked_at": "2026-11-30T17:03:16+09:00",
   "tries": 1
  },
+ "B0G3XVV4SY": {
+  "error": "status=None",
+  "checked_at": "2026-12-01T11:45:57+09:00",
+  "tries": 1
+ },
  "B0G49PM3VM": {
   "brand": "Olay",
   "source": "po-brand",
@@ -4258,6 +4343,11 @@
   "checked_at": "2026-10-22T13:35:44+09:00",
   "tries": 1
  },
+ "B0GFGLQT9W": {
+  "error": "status=None",
+  "checked_at": "2026-12-01T11:43:51+09:00",
+  "tries": 1
+ },
  "B0GGY912ZK": {
   "brand": "Sacheu",
   "source": "po-brand",
@@ -4295,6 +4385,11 @@
   "domain": "www.amazon.co.uk",
   "method": "playwright",
   "checked_at": "2026-11-29T16:17:58+09:00",
+  "tries": 1
+ },
+ "B0GR6YYMC5": {
+  "error": "status=None",
+  "checked_at": "2026-12-01T11:36:38+09:00",
   "tries": 1
  },
  "B0GS8BWDZ3": {
@@ -4346,9 +4441,9 @@
   "tries": 1
  },
  "B0GXT198GP": {
-  "error": "captcha",
-  "checked_at": "2026-10-23T13:38:56+09:00",
-  "tries": 0
+  "error": "status=None",
+  "checked_at": "2026-12-01T11:50:23+09:00",
+  "tries": 1
  },
  "B0GYNK6PBB": {
   "brand": "medicube",
@@ -4372,6 +4467,11 @@
   "domain": "www.amazon.com",
   "method": "playwright",
   "checked_at": "2026-10-17T13:15:30+09:00",
+  "tries": 1
+ },
+ "B0H2941NG1": {
+  "error": "status=None",
+  "checked_at": "2026-12-01T11:34:32+09:00",
   "tries": 1
  },
  "B0H29NQNL2": {
@@ -4494,6 +4594,11 @@
   "checked_at": "2026-11-28T16:40:07+09:00",
   "tries": 1
  },
+ "B0H5KMGWR6": {
+  "error": "status=None",
+  "checked_at": "2026-12-01T11:47:02+09:00",
+  "tries": 1
+ },
  "B0H5W743CH": {
   "checked_at": "2026-11-24T18:50:32+09:00",
   "tries": 1,
@@ -4510,6 +4615,11 @@
   "checked_at": "2026-11-29T16:22:57+09:00",
   "tries": 1
  },
+ "B0H6Y6L127": {
+  "error": "status=None",
+  "checked_at": "2026-12-01T11:41:45+09:00",
+  "tries": 1
+ },
  "B0H72GFKJQ": {
   "brand": "eos",
   "source": "po-brand",
@@ -4523,6 +4633,11 @@
   "domain": "www.amazon.com",
   "method": "curl_cffi",
   "checked_at": "2026-10-11T14:39:58+09:00",
+  "tries": 1
+ },
+ "B0H84FYLBM": {
+  "error": "status=None",
+  "checked_at": "2026-12-01T11:42:53+09:00",
   "tries": 1
  },
  "B0HDZMW9BS": {
