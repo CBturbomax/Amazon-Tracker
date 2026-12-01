@@ -30,10 +30,31 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Collection runs where config/collect_runner.txt says (e.g. "amazon-pc" = the
+  # user's own PC runner). Empty/missing = GitHub-hosted. Build-only runs stay on GitHub.
+  pick:
+    runs-on: ubuntu-latest
+    outputs:
+      runner: ${{ steps.r.outputs.runner }}
+    env:
+      DO_COLLECT: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.collect) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: config
+      - id: r
+        run: |
+          r=ubuntu-latest
+          if [ "$DO_COLLECT" = "true" ] && [ -s config/collect_runner.txt ]; then
+            r=$(tr -d '[:space:]' < config/collect_runner.txt)
+          fi
+          echo "runner=${r:-ubuntu-latest}" >> "$GITHUB_OUTPUT"
+          echo "수집 위치: ${r:-ubuntu-latest}"
+
   run:
-    # Repository variable COLLECT_RUNNER (e.g. "self-hosted") moves collection to the
-    # user's own PC runner; unset = GitHub-hosted. Build-only runs stay on GitHub.
-    runs-on: ${{ ((github.event_name == 'push') || (github.event_name == 'workflow_dispatch' && !inputs.collect)) && 'ubuntu-latest' || vars.COLLECT_RUNNER || 'ubuntu-latest' }}
+    needs: pick
+    runs-on: ${{ needs.pick.outputs.runner }}
     timeout-minutes: 90
     defaults:
       run:

@@ -233,6 +233,6 @@ python -m build.build_site                     # data/ → docs/data/*.json
 ## 수집 위치 전환 (2026-12-01)
 
 - 원인: GitHub Actions(데이터센터 IP)에서 유럽 5개국이 CAPTCHA로 자주 막힘. 2026-10-15 이후 요청 성공률 DE 22%·IT 25%·FR 33%·UK 39%·ES 48%·US 88%, 6개국 모두 정상인 날 64일 중 11일.
-- 대응: 저장소 변수 `COLLECT_RUNNER`(예: `self-hosted`)를 두면 예약 수집이 사용자 PC의 셀프호스티드 러너에서 돈다. 변수가 없으면 기존처럼 GitHub 러너. 빌드만 하는 실행은 항상 GitHub 러너.
+- 대응: `config/collect_runner.txt`에 `amazon-pc`를 쓰면 예약 수집이 사용자 PC 러너(라벨 amazon-pc)에서 돈다. `ubuntu-latest`(기본)면 GitHub 러너. 빌드만 하는 실행은 항상 GitHub 러너. PC 등록은 `tools/setup-runner-windows.ps1`(관리자 PowerShell, 토큰은 실행 시 입력).
 - 러너가 꺼져 있으면 작업이 대기열에 남는다(최대 24시간). 차단 우회(CAPTCHA 풀기·프록시 회전)는 하지 않는다.
 - 브랜드 랭킹 화면: 각 섹션은 그 섹션 자료가 정상인 날만 보여 준다(총합계=6개국 모두 정상, 국가=그 나라 정상). 제외 일수는 섹션 위에 표시하고 전체 CSV에는 모든 날과 수집 상태가 남는다.
