@@ -1,1 +1,1 @@
-ubuntu-latest
+amazon-pc
