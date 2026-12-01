@@ -18,6 +18,7 @@ on:
     branches: [main]
     paths:
       - "docs/index.html"
+      - "docs/brand-ranking.js"
       - "build/**"
       - "config/**"
 
@@ -30,8 +31,13 @@ concurrency:
 
 jobs:
   run:
-    runs-on: ubuntu-latest
+    # Repository variable COLLECT_RUNNER (e.g. "self-hosted") moves collection to the
+    # user's own PC runner; unset = GitHub-hosted. Build-only runs stay on GitHub.
+    runs-on: ${{ ((github.event_name == 'push') || (github.event_name == 'workflow_dispatch' && !inputs.collect)) && 'ubuntu-latest' || vars.COLLECT_RUNNER || 'ubuntu-latest' }}
     timeout-minutes: 90
+    defaults:
+      run:
+        shell: bash
     env:
       DO_COLLECT: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.collect) }}
     steps:
@@ -46,7 +52,12 @@ jobs:
 
       - name: Install Chromium
         if: env.DO_COLLECT == 'true'
-        run: python -m playwright install --with-deps chromium
+        run: |
+          if [ "$RUNNER_ENVIRONMENT" = "github-hosted" ]; then
+            python -m playwright install --with-deps chromium
+          else
+            python -m playwright install chromium
+          fi
 
       - name: Collect Beauty Top 100 (6 countries)
         if: env.DO_COLLECT == 'true'

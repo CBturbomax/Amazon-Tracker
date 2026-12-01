@@ -2,7 +2,7 @@
    데이터: data/brands.json (build/brands.py). 숫자는 모두 빌드에서 계산된 값이다. */
 (function () {
   "use strict";
-  var BR = null, VIEW = null, locked = null, range = 0;
+  var BR = null, VIEW = null, VIEWS = {}, locked = null, range = 0;
   var CCOL = ["#FFCB05", "#5B9BD5", "#ED7D31", "#FFFFFF", "#3f6f9e", "#a4611d"];
   var C = { g: "#2a3540", m: "#8b98a5", gray: "#323f4c" };
   var SHORT = {"L'Oréal Paris": "L'Oréal", "Maybelline New York": "Maybelline", "La Roche-Posay": "La Roche-P",
@@ -17,9 +17,17 @@
   function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;"); }
 
   /* ---- 기간 선택: 보이는 시점만 잘라낸 뷰 ---- */
-  function makeView() {
-    var n = BR.points.length, from = range ? Math.max(0, n - range) : 0;
-    var sl = function (a) { return a.slice(from); };
+  /* k = 섹션("total" 또는 국가). 그 섹션 자료가 정상인 시점만 남긴다 (k 없으면 전체 시점). */
+  function usable(p, k) {
+    if (!k || p.source === "capture") return true;
+    return k === "total" ? !!(p.coverage && p.coverage.complete) : p.status[k] === "ok";
+  }
+  function makeView(k) {
+    var idx = [];
+    BR.points.forEach(function (p, i) { if (usable(p, k)) idx.push(i); });
+    var skipped = BR.points.length - idx.length;
+    if (range) idx = idx.slice(-range);
+    var sl = function (a) { return idx.map(function (i) { return a[i]; }); };
     var series = {};
     Object.keys(BR.series).forEach(function (b) {
       var s = BR.series[b], v = {}, r = {};
@@ -29,7 +37,8 @@
     var ranks = {};
     Object.keys(BR.ranks).forEach(function (k) { ranks[k] = sl(BR.ranks[k]); });
     var pts = sl(BR.points);
-    VIEW = {
+    return {
+      skipped: skipped,
       pts: pts, n: pts.length, series: series, ranks: ranks, names: Object.keys(series),
       labels: pts.map(function (p) { return (+p.date.slice(5, 7)) + "/" + (+p.date.slice(8, 10)); }),
       firstAuto: pts.findIndex(function (p) { return p.source === "auto"; })
@@ -186,13 +195,16 @@
       .concat(BR.countries.map(function (c) { return { k: c.cc, name: c.name, short: c.name, id: "br-" + c.cc }; }));
   }
   function render() {
-    makeView();
+    VIEWS = { all: makeView(null) };
+    secs().forEach(function (s) { VIEWS[s.k] = makeView(s.k); });
     var out = "";
     secs().forEach(function (s, si) {
+      VIEW = VIEWS[s.k];
+      var skipNote = VIEW.skipped ? '<p class="chart-note">수집이 불완전한 ' + VIEW.skipped + "일은 빼고 정상 수집일만 표시 (빠진 날은 전체 데이터 CSV에 수집 상태와 함께 있음)</p>" : "";
       var unit = s.k === "total" ? "6개국 모두 정상인 날만 합산" : s.name;
       out += '<section id="' + s.id + '">' +
         '<h2><span class="n">0' + (si + 1) + "</span>" + esc(s.name) + "</h2>" +
-        '<p class="h2sub">브랜드 랭킹 → 추이 차트 → 브랜드별 값</p>' +
+        '<p class="h2sub">브랜드 랭킹 → 추이 차트 → 브랜드별 값</p>' + skipNote +
         '<div class="bcard"><p class="chart-title">브랜드 랭킹</p>' +
         '<p class="chart-note">단위: ' + unit + " 진입 개수 · 칸 아래 작은 숫자가 값 · 색칠된 칸 = K뷰티</p>" +
         '<div class="scroll"><table class="gridtbl">' + rankGrid(s.k) + "</table></div></div>" +
@@ -212,7 +224,7 @@
     showSel(locked);
     setHL(locked);
   }
-  function drawCharts(hi) { secs().forEach(function (s) { $("#ch-" + s.id).innerHTML = chart(s.k, hi); }); }
+  function drawCharts(hi) { secs().forEach(function (s) { VIEW = VIEWS[s.k]; $("#ch-" + s.id).innerHTML = chart(s.k, hi); }); }
 
   /* ---- 하이라이트 · 툴팁 ---- */
   var hlStyle = document.createElement("style"); document.head.appendChild(hlStyle);
@@ -227,14 +239,15 @@
   }
   function showSel(n) {
     var c = $("#br-sel-card");
-    if (!n || !VIEW.series[n]) { c.style.display = "none"; return; }
-    c.style.display = "block";
+    if (!n || !VIEWS.all.series[n]) { c.style.display = "none"; return; }
+    c.style.display = "block"; VIEW = VIEWS.all;
     $("#br-sel-title").innerHTML = '<span style="color:' + (isKB(n) ? BC[n].fg : "#fff") + '">' + esc(n) + "</span>" + (isKB(n) ? " · K뷰티" : "");
     $("#br-ch-sel").innerHTML = countryChart(n);
   }
   function lock(n) { locked = (locked === n ? null : n); setHL(locked); showSel(locked); drawCharts(locked); }
   var tip = $("#br-tip");
   function tipFor(n, t, k) {
+    VIEW = VIEWS[k];
     var where = k === "total" ? "6개국 합계" : BR.countries.find(function (c) { return c.cc === k; }).name;
     var r = rankOf(n, t, k), v = val(n, t, k), tot = val(n, t, "total"), p = VIEW.pts[t];
     var col = isKB(n) ? BC[n].fg : "#fff";
@@ -293,6 +306,7 @@
     return rows.join("\n");
   }
   function csvSection(k) {
+    VIEW = VIEWS[k];
     var rows = ["브랜드," + VIEW.pts.map(function (p) { return p.date; }).join(","), "수집 상태," + VIEW.pts.map(function(p){return qq(coverage(p,k));}).join(",")];
     namesFor(k).forEach(function (n) {
       rows.push([qq(n)].concat(VIEW.pts.map(function (_, t) { var v = val(n, t, k); return v == null ? "" : v; })).join(","));
