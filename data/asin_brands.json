@@ -1565,6 +1565,14 @@
   "checked_at": "2026-12-02T01:12:33+09:00",
   "tries": 1
  },
+ "B074PTZCNX": {
+  "brand": "L'Oreal Paris",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-03T06:26:45+09:00",
+  "tries": 1
+ },
  "B074PVTPBW": {
   "brand": "Mighty Patch",
   "source": "po-brand",
@@ -1813,6 +1821,14 @@
   "domain": "www.amazon.com",
   "method": "playwright",
   "checked_at": "2026-11-29T16:11:46+09:00",
+  "tries": 1
+ },
+ "B07H3GBSC3": {
+  "brand": "Amika",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-03T06:26:30+09:00",
   "tries": 1
  },
  "B07HLD2HC4": {
@@ -2763,6 +2779,14 @@
   "checked_at": "2026-10-11T14:40:10+09:00",
   "tries": 1
  },
+ "B09ZM939Y4": {
+  "brand": "Neutrogena",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-03T06:26:13+09:00",
+  "tries": 1
+ },
  "B0B1PDDLGZ": {
   "brand": "Naturium",
   "source": "po-brand",
@@ -3017,8 +3041,8 @@
  },
  "B0BNSF38C9": {
   "error": "no_brand",
-  "checked_at": "2026-12-02T00:56:33+09:00",
-  "tries": 2
+  "checked_at": "2026-12-03T06:26:59+09:00",
+  "tries": 3
  },
  "B0BP8BXZ8M": {
   "brand": "Nizoral",
@@ -4455,6 +4479,11 @@
   "checked_at": "2026-11-24T18:47:41+09:00",
   "tries": 1
  },
+ "B0FQPJ1MW7": {
+  "error": "captcha",
+  "checked_at": "2026-12-03T06:27:51+09:00",
+  "tries": 0
+ },
  "B0FRFMNKYZ": {
   "brand": "UNA GELLA",
   "source": "po-brand",
@@ -4696,6 +4725,11 @@
   "method": "playwright",
   "checked_at": "2026-10-08T15:06:13+09:00",
   "tries": 1
+ },
+ "B0GKWRPLVT": {
+  "error": "captcha",
+  "checked_at": "2026-12-03T06:27:35+09:00",
+  "tries": 0
  },
  "B0GL9993SM": {
   "brand": "P.Louise",
