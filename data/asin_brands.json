@@ -248,6 +248,11 @@
   "domain": "www.amazon.co.uk",
   "method": "curl_cffi"
  },
+ "B001EYA1XM": {
+  "error": "captcha",
+  "checked_at": "2026-12-05T16:32:09+09:00",
+  "tries": 0
+ },
  "B001GWWDJM": {
   "brand": "FAITH IN NATURE",
   "source": "po-brand",
@@ -1940,6 +1945,14 @@
   "checked_at": "2026-11-29T16:17:35+09:00",
   "tries": 1
  },
+ "B07DBNWPBN": {
+  "brand": "Chicco",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-05T16:32:45+09:00",
+  "tries": 1
+ },
  "B07DY2QRF6": {
   "brand": "LANEIGE",
   "source": "po-brand",
@@ -2706,6 +2719,14 @@
   "domain": "www.amazon.com",
   "method": "playwright",
   "checked_at": "2026-11-28T16:36:43+09:00",
+  "tries": 1
+ },
+ "B096YCW214": {
+  "brand": "UNA GELLA",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-05T16:31:18+09:00",
   "tries": 1
  },
  "B0977D6R6W": {
@@ -3746,6 +3767,14 @@
   "checked_at": "2026-11-29T16:13:56+09:00",
   "tries": 1
  },
+ "B0CL8W1HZQ": {
+  "brand": "e.l.f.",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-05T16:31:33+09:00",
+  "tries": 1
+ },
  "B0CLD1T6MB": {
   "brand": "Illiyoon",
   "source": "po-brand",
@@ -3870,6 +3899,14 @@
   "domain": "www.amazon.co.uk",
   "method": "curl_cffi",
   "checked_at": "2026-11-30T17:01:11+09:00",
+  "tries": 1
+ },
+ "B0CQKGG6DS": {
+  "brand": "Essence Cosmetics",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-05T16:32:26+09:00",
   "tries": 1
  },
  "B0CQKGGSXJ": {
@@ -5236,6 +5273,11 @@
   "checked_at": "2026-10-08T14:57:15+09:00",
   "tries": 1
  },
+ "B0GX2DWPJ1": {
+  "error": "captcha",
+  "checked_at": "2026-12-05T16:33:22+09:00",
+  "tries": 0
+ },
  "B0GXQHSZSS": {
   "brand": "GLOW RIOT",
   "source": "po-brand",
@@ -5411,6 +5453,11 @@
   "method": "playwright",
   "checked_at": "2026-11-29T16:12:07+09:00",
   "tries": 1
+ },
+ "B0H3ZY9H2M": {
+  "error": "captcha",
+  "checked_at": "2026-12-05T16:33:06+09:00",
+  "tries": 0
  },
  "B0H42QXXWG": {
   "checked_at": "2026-11-14T15:13:24+09:00",
