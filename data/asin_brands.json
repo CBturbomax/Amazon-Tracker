@@ -15,6 +15,14 @@
   "checked_at": "2026-10-16T13:35:48+09:00",
   "tries": 1
  },
+ "B0009OAHEQ": {
+  "brand": "Joop!",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-10T23:21:38+09:00",
+  "tries": 1
+ },
  "B000C21014": {
   "brand": "Cacharel",
   "source": "po-brand",
@@ -522,6 +530,14 @@
   "checked_at": "2026-09-30T14:38:48+09:00",
   "tries": 1
  },
+ "B0045X6AR0": {
+  "brand": "Equilibra",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-10T23:21:54+09:00",
+  "tries": 1
+ },
  "B0045XDSZM": {
   "brand": "Garnier",
   "source": "po-brand",
@@ -541,6 +557,14 @@
   "domain": "www.amazon.com",
   "method": "curl_cffi",
   "checked_at": "2026-09-30T14:42:30+09:00",
+  "tries": 1
+ },
+ "B0046U6RKC": {
+  "brand": "Rimmel",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:27:50+09:00",
   "tries": 1
  },
  "B0046U7MNI": {
@@ -643,6 +667,14 @@
   "checked_at": "2026-09-28T10:43:39+09:00",
   "tries": 1
  },
+ "B0058CP4ZQ": {
+  "brand": "Rimmel",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:29:54+09:00",
+  "tries": 1
+ },
  "B005KR5R2O": {
   "brand": "Baylis & Harding",
   "source": "po-brand",
@@ -704,6 +736,14 @@
   "domain": "www.amazon.com",
   "method": "curl_cffi",
   "checked_at": "2026-09-30T14:39:54+09:00",
+  "tries": 1
+ },
+ "B007BJEKIQ": {
+  "brand": "BaByliss",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:23:48+09:00",
   "tries": 1
  },
  "B007BJEKKE": {
@@ -1065,6 +1105,14 @@
   "checked_at": "2026-09-28T10:43:30+09:00",
   "tries": 1
  },
+ "B00IOEEOCE": {
+  "brand": "Diesel",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:36:17+09:00",
+  "tries": 1
+ },
  "B00IUY6IXQ": {
   "brand": "TRESemmé",
   "source": "byline",
@@ -1094,6 +1142,14 @@
   "domain": "www.amazon.fr",
   "method": "playwright",
   "checked_at": "2026-12-09T20:12:36+09:00",
+  "tries": 1
+ },
+ "B00JWVCL8C": {
+  "brand": "Garnier",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-10T23:23:00+09:00",
   "tries": 1
  },
  "B00KGYP8CA": {
@@ -1482,6 +1538,14 @@
   "checked_at": "2026-11-30T17:04:46+09:00",
   "tries": 1
  },
+ "B011OJ4RJK": {
+  "brand": "Eucerin",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:25:29+09:00",
+  "tries": 1
+ },
  "B0138MFOEI": {
   "brand": "L'Oreal Paris",
   "source": "byline",
@@ -1608,6 +1672,14 @@
   "checked_at": "2026-12-02T01:03:58+09:00",
   "tries": 1
  },
+ "B017OF39W4": {
+  "brand": "NYX PROFESSIONAL MAKEUP",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:26:35+09:00",
+  "tries": 1
+ },
  "B017PCGABI": {
   "brand": "Garnier",
   "source": "po-brand",
@@ -1725,6 +1797,14 @@
   "domain": "www.amazon.com",
   "method": "curl_cffi",
   "checked_at": "2026-10-11T14:40:40+09:00",
+  "tries": 1
+ },
+ "B01F36JBDM": {
+  "brand": "BEAKEY",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:28:25+09:00",
   "tries": 1
  },
  "B01FTBDBJ6": {
@@ -1957,6 +2037,30 @@
   "domain": "www.amazon.com",
   "method": "playwright",
   "checked_at": "2026-10-14T13:53:07+09:00",
+  "tries": 1
+ },
+ "B06Y1YBBMV": {
+  "brand": "Wella Professionals",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:35:40+09:00",
+  "tries": 1
+ },
+ "B06Y2D2XVW": {
+  "brand": "Wella Professionals",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:35:53+09:00",
+  "tries": 1
+ },
+ "B06Y44SS12": {
+  "brand": "MAYBELLINE",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:30:45+09:00",
   "tries": 1
  },
  "B071914GGL": {
@@ -2204,6 +2308,14 @@
   "domain": "www.amazon.co.uk",
   "method": "playwright",
   "checked_at": "2026-10-16T13:31:36+09:00",
+  "tries": 1
+ },
+ "B078GH2JWW": {
+  "brand": "L'Oreal Paris",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:38:48+09:00",
   "tries": 1
  },
  "B078PPV6SZ": {
@@ -2544,8 +2656,8 @@
  },
  "B07LGCGG6R": {
   "error": "no_brand",
-  "checked_at": "2026-12-09T20:21:04+09:00",
-  "tries": 1
+  "checked_at": "2026-12-10T23:24:37+09:00",
+  "tries": 2
  },
  "B07MSG1HPK": {
   "brand": "La Roche-Posay",
@@ -2824,6 +2936,14 @@
   "checked_at": "2026-11-14T15:16:36+09:00",
   "tries": 1
  },
+ "B07WQHPFNN": {
+  "brand": "Bulldog Skincare for Men",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:33:44+09:00",
+  "tries": 1
+ },
  "B07XD9DH43": {
   "brand": "Fright Fest",
   "source": "po-brand",
@@ -2854,6 +2974,22 @@
   "domain": "www.amazon.co.uk",
   "method": "playwright",
   "checked_at": "2026-11-29T16:26:18+09:00",
+  "tries": 1
+ },
+ "B07YQF8GB3": {
+  "brand": "Le Petit Marseillais",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:27:16+09:00",
+  "tries": 1
+ },
+ "B07YQFGNQQ": {
+  "brand": "Garnier",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:32:39+09:00",
   "tries": 1
  },
  "B07YSFN6ZP": {
@@ -2916,6 +3052,14 @@
   "domain": "www.amazon.com",
   "method": "curl_cffi",
   "checked_at": "2026-09-30T14:41:20+09:00",
+  "tries": 1
+ },
+ "B081SWBSGH": {
+  "brand": "Rimmel",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:28:58+09:00",
   "tries": 1
  },
  "B082DGJQCL": {
@@ -3046,6 +3190,14 @@
   "checked_at": "2026-10-04T14:46:33+09:00",
   "tries": 1
  },
+ "B087KRN9VW": {
+  "brand": "Pantene",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:34:05+09:00",
+  "tries": 1
+ },
  "B0892Q7DB6": {
   "brand": "Paranix",
   "source": "po-brand",
@@ -3101,6 +3253,14 @@
   "checked_at": "2026-10-08T15:05:34+09:00",
   "tries": 1
  },
+ "B08D6D32P1": {
+  "brand": "BIONOBLE",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:23:32+09:00",
+  "tries": 1
+ },
  "B08DDSTMCC": {
   "checked_at": "2026-10-16T13:25:52+09:00",
   "tries": 1,
@@ -3115,6 +3275,14 @@
   "domain": "www.amazon.it",
   "method": "playwright",
   "checked_at": "2026-12-02T01:08:47+09:00",
+  "tries": 1
+ },
+ "B08F72W186": {
+  "brand": "Pantene",
+  "source": "po-brand",
+  "domain": "www.amazon.it",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-10T23:22:14+09:00",
   "tries": 1
  },
  "B08FC4JZFC": {
@@ -3399,6 +3567,14 @@
   "checked_at": "2026-10-16T13:26:37+09:00",
   "tries": 1
  },
+ "B08YF9LZCG": {
+  "brand": "Essence Cosmetics",
+  "source": "byline",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:29:13+09:00",
+  "tries": 1
+ },
  "B08Z15Q8VV": {
   "brand": "Just for men",
   "source": "po-brand",
@@ -3473,12 +3649,28 @@
   "checked_at": "2026-11-28T16:36:43+09:00",
   "tries": 1
  },
+ "B095XSPLVY": {
+  "brand": "Eucerin",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:24:53+09:00",
+  "tries": 1
+ },
  "B096YCW214": {
   "brand": "UNA GELLA",
   "source": "po-brand",
   "domain": "www.amazon.com",
   "method": "curl_cffi",
   "checked_at": "2026-12-05T16:31:18+09:00",
+  "tries": 1
+ },
+ "B09716YCGX": {
+  "brand": "L'Oréal Professionnel Paris",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:32:17+09:00",
   "tries": 1
  },
  "B0977D6R6W": {
@@ -3659,6 +3851,14 @@
   "domain": "www.amazon.com",
   "method": "playwright",
   "checked_at": "2026-12-04T10:20:25+09:00",
+  "tries": 1
+ },
+ "B09NQH1P4S": {
+  "brand": "MAYBELLINE",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:26:20+09:00",
   "tries": 1
  },
  "B09P1Z8TKZ": {
@@ -3921,6 +4121,14 @@
   "domain": "www.amazon.com",
   "method": "curl_cffi"
  },
+ "B0B5RDHJLR": {
+  "brand": "Essence Cosmetics",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:31:22+09:00",
+  "tries": 1
+ },
  "B0B6CL1QHM": {
   "brand": "UNA GELLA",
   "source": "po-brand",
@@ -4030,6 +4238,14 @@
   "domain": "www.amazon.com",
   "method": "playwright",
   "checked_at": "2026-12-07T08:50:59+09:00",
+  "tries": 1
+ },
+ "B0B8ZG7PR5": {
+  "brand": "Essence Cosmetics",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-10T23:22:28+09:00",
   "tries": 1
  },
  "B0B913JC2W": {
@@ -4371,6 +4587,14 @@
   "domain": "www.amazon.co.uk",
   "method": "playwright"
  },
+ "B0BV35SSR3": {
+  "brand": "Erborian",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:33:24+09:00",
+  "tries": 1
+ },
  "B0BVC256Q1": {
   "brand": "Kitsch",
   "source": "po-brand",
@@ -4448,6 +4672,14 @@
   "checked_at": "2026-12-08T20:03:09+09:00",
   "tries": 1
  },
+ "B0BZSWS4PY": {
+  "brand": "Kiko Milano",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:28:07+09:00",
+  "tries": 1
+ },
  "B0BZT18Y7J": {
   "brand": "Kiko Milano",
   "source": "po-brand",
@@ -4510,6 +4742,14 @@
   "domain": "www.amazon.com",
   "method": "curl_cffi",
   "checked_at": "2026-11-24T18:48:46+09:00",
+  "tries": 1
+ },
+ "B0C3VM5KRH": {
+  "brand": "Kiko Milano",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:36:50+09:00",
   "tries": 1
  },
  "B0C42HJRBF": {
@@ -4608,6 +4848,14 @@
   "checked_at": "2026-12-04T10:06:06+09:00",
   "tries": 1
  },
+ "B0C81Z1SQH": {
+  "brand": "HERO COSMETICS",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:35:02+09:00",
+  "tries": 1
+ },
  "B0C8224KK9": {
   "brand": "HERO COSMETICS",
   "source": "po-brand",
@@ -4622,6 +4870,14 @@
   "domain": "www.amazon.co.uk",
   "method": "curl_cffi",
   "checked_at": "2026-09-30T14:36:49+09:00",
+  "tries": 1
+ },
+ "B0C85FDYMR": {
+  "brand": "LALILL",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:26:55+09:00",
   "tries": 1
  },
  "B0C8TNGR3V": {
@@ -4791,12 +5047,28 @@
   "checked_at": "2026-12-02T01:09:00+09:00",
   "tries": 1
  },
+ "B0CGM4J3S1": {
+  "brand": "Manucurist",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:26:02+09:00",
+  "tries": 1
+ },
  "B0CGMBM6D4": {
   "brand": "L'Oreal Paris",
   "source": "po-brand",
   "domain": "www.amazon.it",
   "method": "playwright",
   "checked_at": "2026-10-16T13:37:11+09:00",
+  "tries": 1
+ },
+ "B0CJ5FPMN3": {
+  "brand": "Maybelline",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:37:32+09:00",
   "tries": 1
  },
  "B0CJ5GW8RY": {
@@ -5141,6 +5413,14 @@
   "checked_at": "2026-09-30T14:41:55+09:00",
   "tries": 1
  },
+ "B0CS6MXF5Q": {
+  "brand": "L'Oréal Professionnel Paris",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:37:11+09:00",
+  "tries": 1
+ },
  "B0CS6XD1F1": {
   "brand": "NEUTRO ROBERTS",
   "source": "po-brand",
@@ -5229,6 +5509,14 @@
   "checked_at": "2026-12-07T08:57:45+09:00",
   "tries": 1
  },
+ "B0CZ5HJG9D": {
+  "brand": "NYX PROFESSIONAL MAKEUP",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-10T23:22:42+09:00",
+  "tries": 1
+ },
  "B0CZ5HLDK9": {
   "brand": "NYX PROFESSIONAL MAKEUP",
   "source": "po-brand",
@@ -5243,6 +5531,14 @@
   "domain": "www.amazon.com",
   "method": "playwright",
   "checked_at": "2026-12-09T20:11:33+09:00",
+  "tries": 1
+ },
+ "B0CZ63J96Q": {
+  "brand": "NYX PROFESSIONAL MAKEUP",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:27:32+09:00",
   "tries": 1
  },
  "B0CZF2T7CK": {
@@ -5338,6 +5634,14 @@
   "source": "po-brand",
   "domain": "www.amazon.co.uk",
   "method": "playwright"
+ },
+ "B0D442G15L": {
+  "brand": "e.l.f.",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-10T23:21:19+09:00",
+  "tries": 1
  },
  "B0D45KJ86P": {
   "brand": "Mixa",
@@ -5499,6 +5803,22 @@
   "checked_at": "2026-12-09T20:18:12+09:00",
   "tries": 1
  },
+ "B0D9HSFN4J": {
+  "brand": "BaByliss",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:37:50+09:00",
+  "tries": 1
+ },
+ "B0D9YGG9QY": {
+  "brand": "BaByliss",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:38:11+09:00",
+  "tries": 1
+ },
  "B0DBF65JYY": {
   "brand": "medicube",
   "source": "po-brand",
@@ -5553,6 +5873,14 @@
   "checked_at": "2026-12-09T20:16:58+09:00",
   "tries": 1
  },
+ "B0DDCHNPBR": {
+  "brand": "BaByliss",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:24:21+09:00",
+  "tries": 1
+ },
  "B0DDKCXN2N": {
   "brand": "paminify",
   "source": "po-brand",
@@ -5567,6 +5895,14 @@
   "domain": "www.amazon.com",
   "method": "playwright",
   "checked_at": "2026-10-16T13:23:26+09:00",
+  "tries": 1
+ },
+ "B0DDQ4MSXS": {
+  "brand": "The Ordinary",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:32:55+09:00",
   "tries": 1
  },
  "B0DDYD6RNH": {
@@ -5692,6 +6028,14 @@
   "domain": "www.amazon.com",
   "method": "playwright",
   "checked_at": "2026-11-29T16:12:20+09:00",
+  "tries": 1
+ },
+ "B0DJWFLRFC": {
+  "brand": "Urgo",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:30:32+09:00",
   "tries": 1
  },
  "B0DK3111J9": {
@@ -5880,6 +6224,14 @@
   "domain": "www.amazon.it",
   "method": "playwright",
   "checked_at": "2026-12-07T08:57:13+09:00",
+  "tries": 1
+ },
+ "B0DQL9YY2B": {
+  "brand": "L'Oreal Paris",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:36:34+09:00",
   "tries": 1
  },
  "B0DQLMXW1C": {
@@ -6096,6 +6448,14 @@
   "checked_at": "2026-10-16T13:37:53+09:00",
   "tries": 1
  },
+ "B0F2TR72BP": {
+  "brand": "BIONOBLE",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:31:42+09:00",
+  "tries": 1
+ },
  "B0F3DJ5QCG": {
   "brand": "CeraVe",
   "source": "po-brand",
@@ -6117,6 +6477,14 @@
   "source": "po-brand",
   "domain": "www.amazon.com",
   "checked_at": "2026-09-28T10:45:17+09:00",
+  "tries": 1
+ },
+ "B0F3P3X66C": {
+  "brand": "Garnier",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:34:43+09:00",
   "tries": 1
  },
  "B0F3P44LFH": {
@@ -6159,6 +6527,14 @@
   "checked_at": "2026-10-16T13:23:39+09:00",
   "tries": 1
  },
+ "B0F69BVF6G": {
+  "brand": "Essence Cosmetics",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:31:58+09:00",
+  "tries": 1
+ },
  "B0F6YST2VD": {
   "brand": "Essence Cosmetics",
   "source": "po-brand",
@@ -6191,12 +6567,28 @@
   "checked_at": "2026-10-16T13:34:07+09:00",
   "tries": 1
  },
+ "B0F99L61JF": {
+  "brand": "Dessange",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:31:06+09:00",
+  "tries": 1
+ },
  "B0F99M3N8L": {
   "brand": "L'Oreal Paris",
   "source": "po-brand",
   "domain": "www.amazon.fr",
   "method": "playwright",
   "checked_at": "2026-12-09T20:19:08+09:00",
+  "tries": 1
+ },
+ "B0F99MLPQN": {
+  "brand": "Dessange",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:25:45+09:00",
   "tries": 1
  },
  "B0F9DYCLL8": {
@@ -6349,6 +6741,14 @@
   "domain": "www.amazon.it",
   "method": "curl_cffi",
   "checked_at": "2026-12-07T16:52:46+09:00",
+  "tries": 1
+ },
+ "B0FHBQB9R8": {
+  "brand": "Erborian",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:28:40+09:00",
   "tries": 1
  },
  "B0FHBRTYQT": {
@@ -6575,6 +6975,14 @@
   "checked_at": "2026-12-08T20:00:46+09:00",
   "tries": 1
  },
+ "B0FPX87BRC": {
+  "brand": "L'Oreal Paris",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:25:08+09:00",
+  "tries": 1
+ },
  "B0FQBL8S3K": {
   "brand": "EQQUALBERRY",
   "source": "po-brand",
@@ -6691,6 +7099,14 @@
   "domain": "www.amazon.co.uk",
   "method": "playwright",
   "checked_at": "2026-10-14T13:56:03+09:00",
+  "tries": 1
+ },
+ "B0FY7675PG": {
+  "brand": "L'Oreal Paris",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:38:28+09:00",
   "tries": 1
  },
  "B0FY7963T5": {
@@ -6835,6 +7251,14 @@
   "checked_at": "2026-12-04T10:17:45+09:00",
   "tries": 1
  },
+ "B0G83VCPWW": {
+  "brand": "Cool Maker",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:24:06+09:00",
+  "tries": 1
+ },
  "B0GCC2JV65": {
   "brand": "medicube",
   "source": "po-brand",
@@ -6864,6 +7288,11 @@
   "domain": "www.amazon.com",
   "method": "playwright",
   "checked_at": "2026-12-08T19:58:12+09:00",
+  "tries": 1
+ },
+ "B0GF9MLZ9H": {
+  "error": "no_brand",
+  "checked_at": "2026-12-10T23:35:20+09:00",
   "tries": 1
  },
  "B0GF9QF3SK": {
@@ -6943,6 +7372,14 @@
   "domain": "www.amazon.it",
   "method": "playwright",
   "checked_at": "2026-12-08T20:07:49+09:00",
+  "tries": 1
+ },
+ "B0GMY2J41T": {
+  "brand": "Essence Cosmetics",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:34:26+09:00",
   "tries": 1
  },
  "B0GN4SRW45": {
@@ -7097,6 +7534,14 @@
   "checked_at": "2026-12-09T20:07:03+09:00",
   "tries": 1
  },
+ "B0GY61ZPM2": {
+  "brand": "Gold Bond",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-10T23:21:03+09:00",
+  "tries": 1
+ },
  "B0GYDSN3FK": {
   "brand": "YKHSIY",
   "source": "po-brand",
@@ -7111,6 +7556,14 @@
   "domain": "www.amazon.com",
   "method": "curl_cffi",
   "checked_at": "2026-11-24T18:50:15+09:00",
+  "tries": 1
+ },
+ "B0GYZ4YQYK": {
+  "brand": "Kiko Milano",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:29:32+09:00",
   "tries": 1
  },
  "B0GYZ6FLL3": {
@@ -7248,6 +7701,22 @@
   "source": "po-brand",
   "domain": "www.amazon.com",
   "method": "playwright"
+ },
+ "B0H37CK69L": {
+  "brand": "L'Oreal Paris",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:30:15+09:00",
+  "tries": 1
+ },
+ "B0H37K91VN": {
+  "brand": "Maybelline",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "playwright",
+  "checked_at": "2026-12-10T23:33:11+09:00",
+  "tries": 1
  },
  "B0H38V8YHY": {
   "brand": "Revolution Beauty London",
