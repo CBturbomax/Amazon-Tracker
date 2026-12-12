@@ -1,0 +1,1794 @@
+{
+ "schema": 1,
+ "layer": "kbeauty",
+ "country": "US",
+ "domain": "www.amazon.com",
+ "category": "beauty",
+ "date": "2026-12-13",
+ "collected_at": "2026-12-13T00:11:28+09:00",
+ "method": "playwright",
+ "status": "ok",
+ "error": null,
+ "pages": [
+  {
+   "url": "https://www.amazon.com/gp/bestsellers/beauty",
+   "method": "playwright",
+   "fetched_at": "2026-12-13T00:11:29+09:00",
+   "status": 200,
+   "final_url": "https://www.amazon.com/gp/bestsellers/beauty",
+   "elapsed_s": 4.47,
+   "error": null,
+   "block": null,
+   "html_bytes": 784154,
+   "page": 1,
+   "attempt": 1,
+   "outcome": "ok",
+   "complete": true,
+   "response_issue": null,
+   "rendered_count": 50,
+   "recs_count": 50,
+   "attempts": [
+    {
+     "url": "https://www.amazon.com/gp/bestsellers/beauty",
+     "method": "playwright",
+     "fetched_at": "2026-12-13T00:11:29+09:00",
+     "status": 200,
+     "final_url": "https://www.amazon.com/gp/bestsellers/beauty",
+     "elapsed_s": 4.47,
+     "error": null,
+     "block": null,
+     "html_bytes": 784154,
+     "page": 1,
+     "attempt": 1,
+     "outcome": "ok",
+     "complete": true,
+     "response_issue": null,
+     "rendered_count": 50,
+     "recs_count": 50
+    }
+   ]
+  },
+  {
+   "url": "https://www.amazon.com/gp/bestsellers/beauty/ref=zg_bs_pg_2_beauty?ie=UTF8&pg=2",
+   "method": "playwright",
+   "fetched_at": "2026-12-13T00:11:39+09:00",
+   "status": 200,
+   "final_url": "https://www.amazon.com/gp/bestsellers/beauty/ref=zg_bs_pg_2_beauty?ie=UTF8&pg=2",
+   "elapsed_s": 4.61,
+   "error": null,
+   "block": null,
+   "html_bytes": 800675,
+   "page": 2,
+   "attempt": 1,
+   "outcome": "ok",
+   "complete": true,
+   "response_issue": null,
+   "rendered_count": 50,
+   "recs_count": 50,
+   "attempts": [
+    {
+     "url": "https://www.amazon.com/gp/bestsellers/beauty/ref=zg_bs_pg_2_beauty?ie=UTF8&pg=2",
+     "method": "playwright",
+     "fetched_at": "2026-12-13T00:11:39+09:00",
+     "status": 200,
+     "final_url": "https://www.amazon.com/gp/bestsellers/beauty/ref=zg_bs_pg_2_beauty?ie=UTF8&pg=2",
+     "elapsed_s": 4.61,
+     "error": null,
+     "block": null,
+     "html_bytes": 800675,
+     "page": 2,
+     "attempt": 1,
+     "outcome": "ok",
+     "complete": true,
+     "response_issue": null,
+     "rendered_count": 50,
+     "recs_count": 50
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "asin": "B08KT2Z93D",
+   "title": "eos Shea Better Body Lotion- Vanilla Cashmere, 24-Hour Moisture, 16 fl oz | Natural Shea Butter & Oil, Whipped Vanilla & Caramel, Lasting Hydration, 100% Vegan & Cruelty-Free, Apply to Dry Skin",
+   "price_text": "KRW 13,171",
+   "price": 13171.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "96,760",
+   "rating_count": 96760,
+   "page": 1
+  },
+  {
+   "rank": 2,
+   "asin": "B09V7Z4TJG",
+   "title": "medicube Toner Pads Zero Pore Pad 2.0 for Exfoliation and Pore Care | Dual-Textured Facial Pad with 4.5% AHA Lactic Acid, 0.45% BHA Salicylic Acid - For All, Korean Skin Care, 70 Pads, 1 Pack",
+   "price_text": "KRW19,287",
+   "price": 19287.0,
+   "rating_text": "4.6 out of 5 stars",
+   "rating": 4.6,
+   "rating_count_text": "39,148",
+   "rating_count": 39148,
+   "page": 1
+  },
+  {
+   "rank": 3,
+   "asin": "B074PVTPBW",
+   "title": "Mighty Patch Hero Cosmetics Original Nighttime Acne Pimple Patches, 36 Ct | #1 Hydrocolloid Acne Patches, Shrinking Zits & Whiteheads in 1 Use, Spot Treatment, Pimple Stickers for Face",
+   "price_text": "KRW13,673",
+   "price": 13673.0,
+   "rating_text": "4.6 out of 5 stars",
+   "rating": 4.6,
+   "rating_count_text": "187,945",
+   "rating_count": 187945,
+   "page": 1
+  },
+  {
+   "rank": 4,
+   "asin": "B0BJYCRS51",
+   "title": "Body Restore Shower Steamers Aromatherapy, Gifts for Women, Bloom 6 Pack | Stocking Stuffers & Birthday Gifts for Women & Men, Spa Stress Relief & Relaxation, 6 Scent Essential Oil Tablets",
+   "price_text": "KRW 18,481",
+   "price": 18481.0,
+   "rating_text": "4.5 out of 5 stars",
+   "rating": 4.5,
+   "rating_count_text": "5,573",
+   "rating_count": 5573,
+   "page": 1
+  },
+  {
+   "rank": 5,
+   "asin": "B0DGTMR754",
+   "title": "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen, Plump & Hydrate | Overnight Face Mask for Glass Glow Skin - Hydration, Firming, Moisturizing & Elasticity Care, Korean Skincare, 28g x 4ea",
+   "price_text": "KRW19,287",
+   "price": 19287.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "16,032",
+   "rating_count": 16032,
+   "page": 1
+  },
+  {
+   "rank": 6,
+   "asin": "B0B2RM68G2",
+   "title": "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea) | Overnight Hydrogel Hydrating Face Masks, Glass Skin, Gifts for Women, Travel Essentials, Stocking Stuffers, Korean Skin Care",
+   "price_text": "KRW 25,100",
+   "price": 25100.0,
+   "rating_text": "4.5 out of 5 stars",
+   "rating": 4.5,
+   "rating_count_text": "54,474",
+   "rating_count": 54474,
+   "page": 1
+  },
+  {
+   "rank": 7,
+   "asin": "B0BJS1NVKM",
+   "title": "Kitsch Satin Scrunchies for Women - Softer Than Silk, No-Damage Ponytail Holders for Hair | Eucalyptus, 6pcs",
+   "price_text": "KRW 9,234",
+   "price": 9234.0,
+   "rating_text": "4.6 out of 5 stars",
+   "rating": 4.6,
+   "rating_count_text": "3,080",
+   "rating_count": 3080,
+   "page": 1
+  },
+  {
+   "rank": 8,
+   "asin": "B0054LHI5A",
+   "title": "Burt's Bees 100% Natural Moisturizing Lip Balm (Original Beeswax) | Lip Moisturizer with Beeswax, Tint-Free, 100 Percent Natural Origin Conditioning Treatment, Easy to Take Anywhere",
+   "price_text": "KRW 13,197",
+   "price": 13197.0,
+   "rating_text": "4.8 out of 5 stars",
+   "rating": 4.8,
+   "rating_count_text": "122,634",
+   "rating_count": 122634,
+   "page": 1
+  },
+  {
+   "rank": 9,
+   "asin": "B014E2D6BY",
+   "title": "grace & stella Award Winning Eye Patches for Women (24 Pairs, Gold) - Vegan | Gold Under Eye Mask for Dark Circles, Puffy Eyes & Bags - Stocking Stuffers for Women, Gifts for Women, Gifts for Mom - Vegan",
+   "price_text": "KRW 26,883",
+   "price": 26883.0,
+   "rating_text": "4.3 out of 5 stars",
+   "rating": 4.3,
+   "rating_count_text": "31,536",
+   "rating_count": 31536,
+   "page": 1
+  },
+  {
+   "rank": 10,
+   "asin": "B07PBXXNCY",
+   "title": "Clean Skin Club Clean Towels XL®, 100% USDA Biobased Face Towel, Disposable Face Towelette, Eczema Association Accepted, Makeup Remover Dry Wipes, Ultra Soft, 1 Pack, 50 Ct",
+   "price_text": "KRW 23,713",
+   "price": 23713.0,
+   "rating_text": "4.8 out of 5 stars",
+   "rating": 4.8,
+   "rating_count_text": "41,798",
+   "rating_count": 41798,
+   "page": 1
+  },
+  {
+   "rank": 11,
+   "asin": "B0BX2TZZWG",
+   "title": "Tree Hut Vanilla Body Scrub, Exfoliating Sugar Scrub, Vegan, 18 Oz | Exfoliating & Nourishing with Shea Butter & Essential Oils, Body Exfoliator for All Skin Types, Self Care Gifts for Women",
+   "price_text": "KRW 11,810",
+   "price": 11810.0,
+   "rating_text": "4.8 out of 5 stars",
+   "rating": 4.8,
+   "rating_count_text": "8,256",
+   "rating_count": 8256,
+   "page": 1
+  },
+  {
+   "rank": 12,
+   "asin": "B00U2VQZDS",
+   "title": "Neutrogena Makeup Remover Wipes, 2 Pack of 25 Ct | Daily Ultra-Soft Face Cleansing Towelettes, Gently Remove Oil & Waterproof Makeup, No Alcohol & Plant-Based Cloth, Twin Pack",
+   "price_text": "KRW 13,171",
+   "price": 13171.0,
+   "rating_text": "4.8 out of 5 stars",
+   "rating": 4.8,
+   "rating_count_text": "123,632",
+   "rating_count": 123632,
+   "page": 1
+  },
+  {
+   "rank": 13,
+   "asin": "B09541P9WH",
+   "title": "Amazon Essentials Cotton Swabs, 500 Count (Previously Amazon Basics)",
+   "price_text": "KRW 3,382",
+   "price": 3382.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "86,114",
+   "rating_count": 86114,
+   "page": 1
+  },
+  {
+   "rank": 14,
+   "asin": "B0DGPSZVW3",
+   "title": "medicube Collagen Jelly Cream, Moisturizing Cream for Plump Skin, 1.69fl.oz | medicube Collagen Jelly Cream for Skin Barrier, Hydration & Plumping, 1.69 fl.oz",
+   "price_text": "KRW13,316",
+   "price": 13316.0,
+   "rating_text": "4.5 out of 5 stars",
+   "rating": 4.5,
+   "rating_count_text": "46,268",
+   "rating_count": 46268,
+   "page": 1
+  },
+  {
+   "rank": 15,
+   "asin": "B07L5QGF38",
+   "title": "Cleverfy Shower Steamers, Stocking Stuffers for Women and Men, 6 Pack | Aromatherapy, Christmas & Birthday Gifts | for Teens, Mom, Adults, Wife, Sister, Best Friend, Kids | Self-Care & Relaxation",
+   "price_text": "KRW 13,197",
+   "price": 13197.0,
+   "rating_text": "4.4 out of 5 stars",
+   "rating": 4.4,
+   "rating_count_text": "40,862",
+   "rating_count": 40862,
+   "page": 1
+  },
+  {
+   "rank": 16,
+   "asin": "B0GD6R7CFJ",
+   "title": "BIODANCE Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 Count) | Under Eye Patches for Wrinkles, Smile Line Patches, Depuffing Eye Mask, Stocking Stuffers, Gifts for Women, Korean Skin Care",
+   "price_text": "KRW 30,384",
+   "price": 30384.0,
+   "rating_text": "4.6 out of 5 stars",
+   "rating": 4.6,
+   "rating_count_text": "7,493",
+   "rating_count": 7493,
+   "page": 1
+  },
+  {
+   "rank": 17,
+   "asin": "B08H3JPH74",
+   "title": "Maybelline Lash Sensational Sky High Mascara, Volumizing, Blackest Black | Lengthening, Defining, Curling, Multiplying, Buildable Mascara Formula, Up to 24HR Wear",
+   "price_text": "KRW 14,294",
+   "price": 14294.0,
+   "rating_text": "4.5 out of 5 stars",
+   "rating": 4.5,
+   "rating_count_text": "193,922",
+   "rating_count": 193922,
+   "page": 1
+  },
+  {
+   "rank": 18,
+   "asin": "B0GHMZXX8Y",
+   "title": "medicube Multi Balm Stick PDRN Collagen Volume, Firming Face & Body Blam | Volufiline, NAD Stick Balm for the Look of Fine Lines, Under-Eyes, Neck, Plumping & Radiance for Line Care, Korean Skincare",
+   "price_text": "KRW17,306",
+   "price": 17306.0,
+   "rating_text": "4.1 out of 5 stars",
+   "rating": 4.1,
+   "rating_count_text": "9,313",
+   "rating_count": 9313,
+   "page": 1
+  },
+  {
+   "rank": 19,
+   "asin": "B09GYRBHBP",
+   "title": "Kitsch Elastic Hair Ties for Women - Black No-Damage Rubber Bands | Small Thick Hair Ponytail Holders and Hair Elastics, 12pcs",
+   "price_text": "KRW 7,913",
+   "price": 7913.0,
+   "rating_text": "4.6 out of 5 stars",
+   "rating": 4.6,
+   "rating_count_text": "10,780",
+   "rating_count": 10780,
+   "page": 1
+  },
+  {
+   "rank": 20,
+   "asin": "B01N9SPQHQ",
+   "title": "La Roche-Posay Toleriane Double Repair Face Moisturizer | Daily face cream with glycerin, niacinamide and ceramide for all skin types. Oil free and fragrance free.",
+   "price_text": "KRW33,013",
+   "price": 33013.0,
+   "rating_text": "4.6 out of 5 stars",
+   "rating": 4.6,
+   "rating_count_text": "53,476",
+   "rating_count": 53476,
+   "page": 1
+  },
+  {
+   "rank": 21,
+   "asin": "B0DPHQRLJC",
+   "title": "eos Cashmere Body Wash- Vanilla Cashmere, Creamy Gel with Shea Butter, 16 fl oz",
+   "price_text": "KRW 13,184",
+   "price": 13184.0,
+   "rating_text": "4.8 out of 5 stars",
+   "rating": 4.8,
+   "rating_count_text": "27,918",
+   "rating_count": 27918,
+   "page": 1
+  },
+  {
+   "rank": 22,
+   "asin": "B0G38FGSKL",
+   "title": "medicube Hydrogel Eye Patches with PDRN, Caffeine & Collagen (60 Counts) | PDRN Retinol & Collagen Gel Mask - Eye Patches for the appearance of Dark Circles, Undereye Bags & Firming, Korean Skincare",
+   "price_text": "KRW22,326",
+   "price": 22326.0,
+   "rating_text": "4.5 out of 5 stars",
+   "rating": 4.5,
+   "rating_count_text": "3,254",
+   "rating_count": 3254,
+   "page": 1
+  },
+  {
+   "rank": 23,
+   "asin": "B09W18N3GT",
+   "title": "Sol de Janeiro Cheirosa Hair & Body Perfume Mist | Hair & Body Spray for Women",
+   "price_text": "KRW27,478",
+   "price": 27478.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "53,935",
+   "rating_count": 53935,
+   "page": 1
+  },
+  {
+   "rank": 24,
+   "asin": "B09542G9ZN",
+   "title": "Amazon Essentials 100% Cotton Rounds, 100 Count (Previously Amazon Basics)",
+   "price_text": "KRW 3,910",
+   "price": 3910.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "56,798",
+   "rating_count": 56798,
+   "page": 1
+  },
+  {
+   "rank": 25,
+   "asin": "B0FM2CCBS1",
+   "title": "eos Cashmere Body Mist- Vanilla, Body Spray for Women, Vegan, 6 fl oz",
+   "price_text": "KRW17,147",
+   "price": 17147.0,
+   "rating_text": "4.6 out of 5 stars",
+   "rating": 4.6,
+   "rating_count_text": "4,372",
+   "rating_count": 4372,
+   "page": 1
+  },
+  {
+   "rank": 26,
+   "asin": "B0DP542W7G",
+   "title": "TYMO Automatic Rotating Curling Iron, TYMO CURLPRO Beach Waves Hair Curler | 500 Million Ionic Curling Wand, Dual Voltage, Portable Lightweight for Travel, Ceramic Coating, 1 Inch, Pink",
+   "price_text": "KRW 65,867",
+   "price": 65867.0,
+   "rating_text": "4.2 out of 5 stars",
+   "rating": 4.2,
+   "rating_count_text": "20,495",
+   "rating_count": 20495,
+   "page": 1
+  },
+  {
+   "rank": 27,
+   "asin": "B00T0C9XRK",
+   "title": "essence Lash Princess False Lash Effect Mascara, Black (Pack of 1) | Volumizing & Lengthening, Clump-Free Fiber Brush, Defines and Separates; Vegan, Cruelty Free, Paraben Free, Oil Free",
+   "price_text": "KRW16,473",
+   "price": 16473.0,
+   "rating_text": "4.3 out of 5 stars",
+   "rating": 4.3,
+   "rating_count_text": "421,411",
+   "rating_count": 421411,
+   "page": 1
+  },
+  {
+   "rank": 28,
+   "asin": "B07GB3NVN1",
+   "title": "Native Aluminum-Free Deodorant for Women & Men, Coconut & Vanilla, 2.65oz | Contains Naturally Derived Ingredients | 100-Hour Odor Protection | Clinically Proven | Smooth Glide | Vegan & Cruelty-Free",
+   "price_text": "KRW 13,356",
+   "price": 13356.0,
+   "rating_text": "4.4 out of 5 stars",
+   "rating": 4.4,
+   "rating_count_text": "138,852",
+   "rating_count": 138852,
+   "page": 1
+  },
+  {
+   "rank": 29,
+   "asin": "B0C42HJRBF",
+   "title": "Summer Fridays Lip Butter Balm - Moisturizing Lip Gloss for Instant Shine + Sheer Color - With Nourishing Shea Butter - Everyday Makeup + Skin Care Summer Essentials - Vegan - Pink Sugar (.5 Oz)",
+   "price_text": "KRW 31,705",
+   "price": 31705.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "11,413",
+   "rating_count": 11413,
+   "page": 1
+  },
+  {
+   "rank": 30,
+   "asin": "B0DBF65JYY",
+   "title": "medicube PDRN Pink Peptide Serum with Salmon DNA, Firmer, Even-Looking Skin | Pink Glow Serum with Peptides & Niacinamide for Hydration, Firm-Looking Skin & Uneven Tone Care, Korean Skincare, 1.01 fl.oz.",
+   "price_text": "KRW 24,968",
+   "price": 24968.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "29,537",
+   "rating_count": 29537,
+   "page": 1
+  },
+  {
+   "rank": 31,
+   "asin": "B0BRMYHMS5",
+   "title": "medicube Wrapping Mask Collagen - Overnight Peel Off Facial Mask | Elasticity & Hydration Care, Reduces Sagging & Dullness - Hydrolyzed Collagen For Glowing Skin, Korean Skin Care, 2.53 fl.oz",
+   "price_text": "KRW44,849",
+   "price": 44849.0,
+   "rating_text": "4.5 out of 5 stars",
+   "rating": 4.5,
+   "rating_count_text": "27,767",
+   "rating_count": 27767,
+   "page": 1
+  },
+  {
+   "rank": 32,
+   "asin": "B08TPCHYLW",
+   "title": "Lancôme Lash Idôle Mascara - Lash-Lifting & Volumizing Mascara - Black | Lash-Lifting Mascara for Instant Volume, Length & Lift - With Smudge-Proof Formula - 24H Wear Lengthening",
+   "price_text": "KRW19,816",
+   "price": 19816.0,
+   "rating_text": "4.4 out of 5 stars",
+   "rating": 4.4,
+   "rating_count_text": "11,572",
+   "rating_count": 11572,
+   "page": 1
+  },
+  {
+   "rank": 33,
+   "asin": "B0DFRL3GHB",
+   "title": "EADEM Tinted Lip Balm, Moisturizing Lip Gloss Tube for Women, Butter Mochi | Le Chouchou, Lip Softening Balm with Cooling Metal Applicator, Plumps & Smoothes Lips, Infused with Acai & Mongongo Butter",
+   "price_text": "KRW 31,705",
+   "price": 31705.0,
+   "rating_text": "4.6 out of 5 stars",
+   "rating": 4.6,
+   "rating_count_text": "4,172",
+   "rating_count": 4172,
+   "page": 1
+  },
+  {
+   "rank": 34,
+   "asin": "B00262227E",
+   "title": "Mrs. Meyer's Clean Day, Hand Soap Refill, Lavender Scent, 33 Fl Oz",
+   "price_text": "KRW5,271",
+   "price": 5271.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "55,600",
+   "rating_count": 55600,
+   "page": 1
+  },
+  {
+   "rank": 35,
+   "asin": "B07GKVBQDG",
+   "title": "Neutrogena Makeup Remover Towelettes, Daily Single Face Towelettes, 20 Ct | Makeup Remover, Makeup Removing Cleansing Wipes, Suitable for Dirt & Oil Removal, Alcohol-Free",
+   "price_text": "KRW 7,887",
+   "price": 7887.0,
+   "rating_text": "4.8 out of 5 stars",
+   "rating": 4.8,
+   "rating_count_text": "76,347",
+   "rating_count": 76347,
+   "page": 1
+  },
+  {
+   "rank": 36,
+   "asin": "B071914GGL",
+   "title": "The Ordinary Glycolic Acid 7% Exfoliating Toner, Brightening and Smoothing Daily Toner for More Even-Looking Skin Tone",
+   "price_text": "KRW17,834",
+   "price": 17834.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "73,379",
+   "rating_count": 73379,
+   "page": 1
+  },
+  {
+   "rank": 37,
+   "asin": "B081KL2QYJ",
+   "title": "PanOxyl Acne Foaming Wash, 10% Benzoyl Peroxide, For Face & Body, 5.5 oz | Maximum Strength, Antibacterial Daily Cleanser, Treats & Prevents Acne, Non-Comedogenic, Vegan, Unscented, All Skin Types",
+   "price_text": "KRW13,052",
+   "price": 13052.0,
+   "rating_text": "4.6 out of 5 stars",
+   "rating": 4.6,
+   "rating_count_text": "85,435",
+   "rating_count": 85435,
+   "page": 1
+  },
+  {
+   "rank": 38,
+   "asin": "B0BNSF38C9",
+   "title": "Kitsch Zig Zag Headbands for Women - Black and Tortoise, 2 pcs | Fashion Accessories for Slicked Back Styles | Comfortable Wavy Headbands | Comb Headband with Teeth",
+   "price_text": "KRW 10,555",
+   "price": 10555.0,
+   "rating_text": "3.9 out of 5 stars",
+   "rating": 3.9,
+   "rating_count_text": "8,375",
+   "rating_count": 8375,
+   "page": 1
+  },
+  {
+   "rank": 39,
+   "asin": "B0DYTQ5GYQ",
+   "title": "medicube Facial Cleanser Zero Pore Capsule Foam Cleanser | Daily Gentle Face Wash for Pore, Skin Texture Care, AHA BHA PHA for Deep Cleansing, Korean Skincare, 4.23 oz",
+   "price_text": "KRW 22,418",
+   "price": 22418.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "5,520",
+   "rating_count": 5520,
+   "page": 1
+  },
+  {
+   "rank": 40,
+   "asin": "B00AINMFAC",
+   "title": "Nizoral Anti-Dandruff Shampoo with 1% Ketoconazole, Fresh Scent, 7 Fl Oz | Anti-Fungal Shampoo, Dandruff Shampoo for Dandruff Relief, Ketoconazole Shampoo, Dandruff Treatment, 1% Ketoconazole",
+   "price_text": "KRW22,299",
+   "price": 22299.0,
+   "rating_text": "4.6 out of 5 stars",
+   "rating": 4.6,
+   "rating_count_text": "114,782",
+   "rating_count": 114782,
+   "page": 1
+  },
+  {
+   "rank": 41,
+   "asin": "B07GGR1N4Y",
+   "title": "Aceoce Manicure Set Nail Clippers Set Gifts for Men Manicure Pedicure Kit | Stainless Steel Finger Toe Nail Clippers,Mens Accessories,Personal Care Tools,Travel Nail Care Tools Kit,Gifts for Men Women",
+   "price_text": "KRW 13,197",
+   "price": 13197.0,
+   "rating_text": "4.5 out of 5 stars",
+   "rating": 4.5,
+   "rating_count_text": "30,995",
+   "rating_count": 30995,
+   "page": 1
+  },
+  {
+   "rank": 42,
+   "asin": "B0D5YQV86X",
+   "title": "grace & stella Retinol Under Eye Patches for Puffy Eyes | Restoring Gel Under Eye Masks with Hyaluronic Acid - Birthday Gifts for Women, Bachelorette Party Favors (Purple, 6 Pairs)",
+   "price_text": "KRW 13,012",
+   "price": 13012.0,
+   "rating_text": "4.3 out of 5 stars",
+   "rating": 4.3,
+   "rating_count_text": "8,007",
+   "rating_count": 8007,
+   "page": 1
+  },
+  {
+   "rank": 43,
+   "asin": "B0DG1DQ2S7",
+   "title": "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum, 1.01 fl oz | Facial Serum for Blemish-Prone & Oily-Prone Skin, Lightweight & Hydrating Care, Hyaluronic Acid, Korean Skincare",
+   "price_text": "KRW29,063",
+   "price": 29063.0,
+   "rating_text": "4.6 out of 5 stars",
+   "rating": 4.6,
+   "rating_count_text": "8,759",
+   "rating_count": 8759,
+   "page": 1
+  },
+  {
+   "rank": 44,
+   "asin": "B0DXWP12C8",
+   "title": "Kitsch Hair Perfume for Women – Hair Spray & Body Mist – Warm Sugar, 50mL | Clean, Deodorizing & Patented Odor-Eliminating Technology – Freshen Hair, Body & Pillows – Made in USA",
+   "price_text": "KRW26,408",
+   "price": 26408.0,
+   "rating_text": "4.5 out of 5 stars",
+   "rating": 4.5,
+   "rating_count_text": "3,044",
+   "rating_count": 3044,
+   "page": 1
+  },
+  {
+   "rank": 45,
+   "asin": "B0060OUV5Y",
+   "title": "La Roche-Posay Cicaplast Balm B5, Barrier Repair Cream for Dry Skin | Skin healing cream with centella asiatica, shea butter & panthenol. Multi-purpose face, body & hand balm. Baby safe.",
+   "price_text": "KRW25,087",
+   "price": 25087.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "24,371",
+   "rating_count": 24371,
+   "page": 1
+  },
+  {
+   "rank": 46,
+   "asin": "B07SRRLVQ1",
+   "title": "Aquaphor Lip Repair Stick, Value Pack, 2 x 0.17 OZ | Lip Balm Moisturizers with Jojoba Oil and Shea Butter, Immediate Dry Lip Relief, Paraben and Fragrance Free",
+   "price_text": "KRW 11,084",
+   "price": 11084.0,
+   "rating_text": "4.6 out of 5 stars",
+   "rating": 4.6,
+   "rating_count_text": "34,712",
+   "rating_count": 34712,
+   "page": 1
+  },
+  {
+   "rank": 47,
+   "asin": "B08V3JGB1F",
+   "title": "Kitsch Dermaplane Razor for Women Face – Terracotta, 12 pcs | Face Razors for Women & Men, Eyebrow Razor & Face Shaver – Exfoliating Facial Razor & Dermaplaner as Tool for Smoother Skin",
+   "price_text": "KRW 8,904",
+   "price": 8904.0,
+   "rating_text": "4.3 out of 5 stars",
+   "rating": 4.3,
+   "rating_count_text": "39,983",
+   "rating_count": 39983,
+   "page": 1
+  },
+  {
+   "rank": 48,
+   "asin": "B011KMZ2WW",
+   "title": "O'Keeffe's Working Hands Hand Cream, 3 oz Travel Size Tube, 1 Pack | Extreme Dryness, Repairing Skincare, Cracked, Dry Hands",
+   "price_text": "KRW9,181",
+   "price": 9181.0,
+   "rating_text": "4.8 out of 5 stars",
+   "rating": 4.8,
+   "rating_count_text": "51,620",
+   "rating_count": 51620,
+   "page": 1
+  },
+  {
+   "rank": 49,
+   "asin": "B0CL8W1HZQ",
+   "title": "e.l.f. Glow Reviver Lip Oil, Tinted, Hydrating & Non-Sticky, Pink Quartz | High-Shine Tinted Lip Oil, Hydrating, Infused with Jojoba & Nourishing Oils, Glossy Formula, Vegan & Cruelty-Free",
+   "price_text": "KRW 11,889",
+   "price": 11889.0,
+   "rating_text": "4.6 out of 5 stars",
+   "rating": 4.6,
+   "rating_count_text": "38,152",
+   "rating_count": 38152,
+   "page": 1
+  },
+  {
+   "rank": 50,
+   "asin": "B09QP658PT",
+   "title": "eos Shea Better Hand Cream - Vanilla Cashmere, Instant Hydration, 2.5 oz | Blend of Nourishing Butters & Oils, 100% Vegan & Cruelty-Free, Fast-Absoring Cream with 24 Hour Hydration for Smooth Skin",
+   "price_text": "KRW 5,245",
+   "price": 5245.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "22,048",
+   "rating_count": 22048,
+   "page": 1
+  },
+  {
+   "rank": 51,
+   "asin": "B0DTKCN3Z4",
+   "title": "medicube Capsule Cream with Salmon DNA PDRN, Glow & Firming Moisturizer | Lightweight Daily Cream with Pink PDRN & Collagen Capsules for Hydration, Glow & Uneven Tone Care, 1.94 oz.",
+   "price_text": "KRW21,269",
+   "price": 21269.0,
+   "rating_text": "4.6 out of 5 stars",
+   "rating": 4.6,
+   "rating_count_text": "34,197",
+   "rating_count": 34197,
+   "page": 2
+  },
+  {
+   "rank": 52,
+   "asin": "B0CMYR1CNK",
+   "title": "e.l.f. Cream Glide Lip Liner, Highly-Pigmented Pencil For Shaping & Sculpting Lips, Semi-Matte Finish, Vegan & Cruelty-Free",
+   "price_text": "KRW 2,642",
+   "price": 2642.0,
+   "rating_text": "4.6 out of 5 stars",
+   "rating": 4.6,
+   "rating_count_text": "23,133",
+   "rating_count": 23133,
+   "page": 2
+  },
+  {
+   "rank": 53,
+   "asin": "B000P22TIY",
+   "title": "Nautica Voyage Eau de Toilette, Men's Fragrance, 3.3 fl oz",
+   "price_text": "KRW21,137",
+   "price": 21137.0,
+   "rating_text": "4.6 out of 5 stars",
+   "rating": 4.6,
+   "rating_count_text": "159,548",
+   "rating_count": 159548,
+   "page": 2
+  },
+  {
+   "rank": 54,
+   "asin": "B00TTD9BRC",
+   "title": "CeraVe Moisturizing Cream, Face & Body Moisturizer for Dry Skin, 19oz | Skin Care with Hyaluronic Acid, Skin Barrier Repair, Ceramide Moisturizer, Fragrance Free, Non-Comedogenic, Daily Use",
+   "price_text": "KRW 25,047",
+   "price": 25047.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "150,370",
+   "rating_count": 150370,
+   "page": 2
+  },
+  {
+   "rank": 55,
+   "asin": "B00IGJ1XOO",
+   "title": "Goody Ouchless Elastic Hair Ties, 30 Ct, Black, 4MM Rubber Bands, Pain-Free | Hair Styling Accessories for Women & Men, Made for Long-Lasting Braids, Ponytails & More, No Pull or Damage, All Hair Types",
+   "price_text": "KRW 3,923",
+   "price": 3923.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "21,907",
+   "rating_count": 21907,
+   "page": 2
+  },
+  {
+   "rank": 56,
+   "asin": "B017PCGABI",
+   "title": "Garnier Micellar Water, Facial Cleanser & Makeup Remover, 13.5 Fl Oz | All-in-1 Hydrating Cleanser, No Rinse Formula, Suitable for Sensitive Skin, Vegan & Cruelty Free",
+   "price_text": "KRW 11,652",
+   "price": 11652.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "79,959",
+   "rating_count": 79959,
+   "page": 2
+  },
+  {
+   "rank": 57,
+   "asin": "B0GYDSN3FK",
+   "title": "Bedazzling Kit 48000Pcs 60 Colors 3mm Resin Jelly Rhinestones - Diamond Art | Multicolor Flatback Gems Nail Crafting Makeup, with 4Pcs 10ml B7000 Jewelry Glue & Tools - Christmas Birthday Gifts for Women",
+   "price_text": "KRW 42,260",
+   "price": 42260.0,
+   "rating_text": "4.6 out of 5 stars",
+   "rating": 4.6,
+   "rating_count_text": "805",
+   "rating_count": 805,
+   "page": 2
+  },
+  {
+   "rank": 58,
+   "asin": "B07BRDVQ4B",
+   "title": "Amlactin Daily Nourish Body Lotion, 12% Lactic Acid, 14.1 oz | 12% lactic acid body lotion exfoliates and moisturizes dry skin to help reveal softer, smoother daily hydration.",
+   "price_text": "KRW 21,097",
+   "price": 21097.0,
+   "rating_text": "4.4 out of 5 stars",
+   "rating": 4.4,
+   "rating_count_text": "38,733",
+   "rating_count": 38733,
+   "page": 2
+  },
+  {
+   "rank": 59,
+   "asin": "B0FKGJYFC8",
+   "title": "Dr.Althea 345 Relief Cream, 1.69 Fl Oz (Ver.2 - Pack of 1) | Instant Hydration, Blemish & Post-Acne Vegan Face Moisturizer for Sensitive Skin",
+   "price_text": "KRW24,968",
+   "price": 24968.0,
+   "rating_text": "4.6 out of 5 stars",
+   "rating": 4.6,
+   "rating_count_text": "26,621",
+   "rating_count": 26621,
+   "page": 2
+  },
+  {
+   "rank": 60,
+   "asin": "B08SNSSTPZ",
+   "title": "L3 Level 3 Hair Texture Powder for Men, Volume, Natural Look, 30 g | Styling powder, hair texturizer, non-greasy finish, buildable hold, easy application, small 30 g size",
+   "price_text": "KRW 13,197",
+   "price": 13197.0,
+   "rating_text": "4.5 out of 5 stars",
+   "rating": 4.5,
+   "rating_count_text": "32,110",
+   "rating_count": 32110,
+   "page": 2
+  },
+  {
+   "rank": 61,
+   "asin": "B0CZJMQXSY",
+   "title": "NOONI Korean Lip Oil - Applewine - pH Color-Changing Plumping Lip Gloss | 24HR Hydration, Moisturizing Formula, Natural Plumping Effect, Waterproof, Glossy Finish, Gifts for Women, Stocking Stuffers",
+   "price_text": "KRW13,197",
+   "price": 13197.0,
+   "rating_text": "4.0 out of 5 stars",
+   "rating": 4.0,
+   "rating_count_text": "26,224",
+   "rating_count": 26224,
+   "page": 2
+  },
+  {
+   "rank": 62,
+   "asin": "B0G1VBDXYF",
+   "title": "Luxe Color Changing Foundation for Mature Skin, Color Matching, Medium | Color Matching, Adapts to Your Skin Tone, Lightweight, Hydrating Hyaluronic Acid & Peptides, Natural Matte Finish",
+   "price_text": "KRW 39,618",
+   "price": 39618.0,
+   "rating_text": "4.0 out of 5 stars",
+   "rating": 4.0,
+   "rating_count_text": "14,306",
+   "rating_count": 14306,
+   "page": 2
+  },
+  {
+   "rank": 63,
+   "asin": "B06XDCPYYL",
+   "title": "Aquaphor Lip Repair Ointment, Value Pack, 2 x 0.35 FL OZ | Lip Balm Moisturizer with Vitamins and Shea Butter, Immediate Severely Dry Lip Relief, Paraben and Fragrance Free",
+   "price_text": "KRW11,044",
+   "price": 11044.0,
+   "rating_text": "4.8 out of 5 stars",
+   "rating": 4.8,
+   "rating_count_text": "17,529",
+   "rating_count": 17529,
+   "page": 2
+  },
+  {
+   "rank": 64,
+   "asin": "B0BYBHRZ7T",
+   "title": "Dr. Scholl's® Tired, Achy Feet Soothing & Reviving Foot Mask, 3 Pair, Warming Booties",
+   "price_text": "KRW14,228",
+   "price": 14228.0,
+   "rating_text": "4.4 out of 5 stars",
+   "rating": 4.4,
+   "rating_count_text": "4,616",
+   "rating_count": 4616,
+   "page": 2
+  },
+  {
+   "rank": 65,
+   "asin": "B0FPPRT165",
+   "title": "Kitsch African Net Sponge – Exfoliating Body Scrubber – Berry Pink, 3 Pcs | for Cleansing & Gentle Daily Exfoliation – Stretchable Bath Sponge for Hard-to-Reach Areas – Long-Lasting Shower Essential",
+   "price_text": "KRW 9,895",
+   "price": 9895.0,
+   "rating_text": "4.4 out of 5 stars",
+   "rating": 4.4,
+   "rating_count_text": "2,647",
+   "rating_count": 2647,
+   "page": 2
+  },
+  {
+   "rank": 66,
+   "asin": "B0CZF2T7CK",
+   "title": "L'Oreal Paris Infallible 3-Second Setting Spray, Up to 36HR Wear, 1.76 oz | Microfine Mist Dries Instantly to Lock in Makeup, Waterproof, Non-Sticky, Transfer and Smudge-Resistant Finish",
+   "price_text": "KRW14,505",
+   "price": 14505.0,
+   "rating_text": "4.5 out of 5 stars",
+   "rating": 4.5,
+   "rating_count_text": "16,576",
+   "rating_count": 16576,
+   "page": 2
+  },
+  {
+   "rank": 67,
+   "asin": "B0D442G15L",
+   "title": "e.l.f. Squeeze Me More Lip Balm Duo, Mango, Watermelon | Moisturizing Balm For A Sheer Tint Of Color, Made With Hyaluronic Acid, Vegan & Cruelty-Free, Mango & Watermelon",
+   "price_text": "KRW 11,889",
+   "price": 11889.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "6,232",
+   "rating_count": 6232,
+   "page": 2
+  },
+  {
+   "rank": 68,
+   "asin": "B0014CZ16Q",
+   "title": "Q-tips Cotton Swabs, Original, For Home, First Aid and Beauty, 100% Cotton, 500 Count",
+   "price_text": "KRW 5,099",
+   "price": 5099.0,
+   "rating_text": "4.8 out of 5 stars",
+   "rating": 4.8,
+   "rating_count_text": "21,232",
+   "rating_count": 21232,
+   "page": 2
+  },
+  {
+   "rank": 69,
+   "asin": "B096YCW214",
+   "title": "UNA GELLA Almond Gel Nail Tips 504PCS Pre-Etched Clear Fake Nails Tips | Medium Almond Shape 12 Sizes Full Cover Soft Acrylic Press On Nail Extensions No C Curve Gift for Diy at Home",
+   "price_text": "KRW 18,468",
+   "price": 18468.0,
+   "rating_text": "4.4 out of 5 stars",
+   "rating": 4.4,
+   "rating_count_text": "27,358",
+   "rating_count": 27358,
+   "page": 2
+  },
+  {
+   "rank": 70,
+   "asin": "B09F2J4SX1",
+   "title": "HUONUL 2X/3X/10X Magnifying Vanity Mirror with Light, Trifold Makeup Mirror | Touch Dimming, Dual Power, Clear View for Makeup, Skincare. Dorm Room Essentials. Birthday Gifts for Women, Mom, Wife, Girls",
+   "price_text": "KRW 35,655",
+   "price": 35655.0,
+   "rating_text": "4.3 out of 5 stars",
+   "rating": 4.3,
+   "rating_count_text": "22,178",
+   "rating_count": 22178,
+   "page": 2
+  },
+  {
+   "rank": 71,
+   "asin": "B07QZ5CTTF",
+   "title": "Nutrafol Women's Balance Hair Growth Supplement | #1 Dermatologist-Recommended Hair Growth Supplement Brand, Clinically Tested for Visibly Thicker Hair and Scalp Coverage",
+   "price_text": "KRW116,251",
+   "price": 116251.0,
+   "rating_text": "4.1 out of 5 stars",
+   "rating": 4.1,
+   "rating_count_text": "17,111",
+   "rating_count": 17111,
+   "page": 2
+  },
+  {
+   "rank": 72,
+   "asin": "B08TLC9W4T",
+   "title": "DOVE MEN + CARE Body and Face Wash, Refreshing Extra Fresh for Men, 30 oz | 24-Hour Micromoisture Technology, Washes Away Bacteria, Hydrates Dry Skin, Mandarin and Sandalwood Scent",
+   "price_text": "KRW14,492",
+   "price": 14492.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "69,002",
+   "rating_count": 69002,
+   "page": 2
+  },
+  {
+   "rank": 73,
+   "asin": "B0DHLR2TJM",
+   "title": "DAE Cactus Fruit 3-in1 Styling Cream & Taming Wand - Tames Flyaways | Style edges, Defines curls, Adds shine, Hydrates & moisturizes, Built-in taming wand, Convenient on-the-go purse size",
+   "price_text": "KRW 21,137",
+   "price": 21137.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "2,235",
+   "rating_count": 2235,
+   "page": 2
+  },
+  {
+   "rank": 74,
+   "asin": "B00CXK623E",
+   "title": "Lip Smacker Coca-Cola Flavored Balm, 8 Count, Flavors Coke, Cherry Vanilla Sprite, Root Beer, Orange Fanta, Grape Strawberry Fanta",
+   "price_text": "KRW 11,612",
+   "price": 11612.0,
+   "rating_text": "4.8 out of 5 stars",
+   "rating": 4.8,
+   "rating_count_text": "40,615",
+   "rating_count": 40615,
+   "page": 2
+  },
+  {
+   "rank": 75,
+   "asin": "B07PBQZ3KF",
+   "title": "e.l.f. Instant Lift Brow Pencil, Dual-Sided, Blonde | Retractable Precision-Tip Brow Pencil with Grooming Spoolie for Buildable Natural-Looking Color, Vegan & Cruelty-Free",
+   "price_text": "KRW 5,284",
+   "price": 5284.0,
+   "rating_text": "4.6 out of 5 stars",
+   "rating": 4.6,
+   "rating_count_text": "78,735",
+   "rating_count": 78735,
+   "page": 2
+  },
+  {
+   "rank": 76,
+   "asin": "B004BD107O",
+   "title": "L’Oreal Paris Original Telescopic Mascara, Lengthening, Blackest Black | Extreme Lengthening Mascara For Lash By Lash Separation, Clump-Free, Smooth Formula, Up to 24HR Wear",
+   "price_text": "KRW 15,813",
+   "price": 15813.0,
+   "rating_text": "4.5 out of 5 stars",
+   "rating": 4.5,
+   "rating_count_text": "84,357",
+   "rating_count": 84357,
+   "page": 2
+  },
+  {
+   "rank": 77,
+   "asin": "B01N34XW93",
+   "title": "La Roche-Posay Toleriane Purifying Foaming Facial Cleanser with Niacinamide | Oil free face wash for sensitive skin with niacinamide and ceramides. Pore cleanser that won’t dry out skin and is soap free.",
+   "price_text": "KRW26,394",
+   "price": 26394.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "47,373",
+   "rating_count": 47373,
+   "page": 2
+  },
+  {
+   "rank": 78,
+   "asin": "B0034E103K",
+   "title": "OPI Nail Lacquer Classic Nail Polish Colors | Crème, Shimmer, and Glitter | Chip Resistant Nail-Polish | Fast Drying, Streak-free Formula | 0.5 Fl Oz",
+   "price_text": "KRW15,839",
+   "price": 15839.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "29,853",
+   "rating_count": 29853,
+   "page": 2
+  },
+  {
+   "rank": 79,
+   "asin": "B0FJSNWNLW",
+   "title": "grace & stella Under Eye Serum Roller with Cooling Metal Ball (15ml) | Brightening Caffeine Eye Serum For Puffy Eyes Treatment - Stocking Stuffers for Women - Cooling Under Eye Cream (0.51floz)",
+   "price_text": "KRW 11,361",
+   "price": 11361.0,
+   "rating_text": "4.3 out of 5 stars",
+   "rating": 4.3,
+   "rating_count_text": "2,687",
+   "rating_count": 2687,
+   "page": 2
+  },
+  {
+   "rank": 80,
+   "asin": "B07RK4HST7",
+   "title": "CeraVe Daily Moisturizing Lotion, Face and Body Lotion, Skin care, 19oz | Hyaluronic Acid, Lotion For Dry Skin, Skin Barrier Repair, Ceramide Moisturizer, For Men and Women, Fragrance Free, Oil-Free",
+   "price_text": "KRW 23,964",
+   "price": 23964.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "156,241",
+   "rating_count": 156241,
+   "page": 2
+  },
+  {
+   "rank": 81,
+   "asin": "B07RL88DD2",
+   "title": "CeraVe Hydrating Cleanser with Hyaluronic Acid, Gentle Face Cleanser,19oz | Daily Face Wash & Makeup Remover with Glycerin, Skin Care for Men and Women, National Eczema Association Certified",
+   "price_text": "KRW 22,418",
+   "price": 22418.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "134,633",
+   "rating_count": 134633,
+   "page": 2
+  },
+  {
+   "rank": 82,
+   "asin": "B08WYXNVQ7",
+   "title": "Salt & Stone Aluminum-Free Deodorant, Women & Men Santal & Vetiver 2.6 oz | Extra Strength 48 Hour Protection, Gender Neutral Scent, Made with Niacinamide, Spirulina, Magnesium & Antioxidants",
+   "price_text": "KRW25,100",
+   "price": 25100.0,
+   "rating_text": "4.1 out of 5 stars",
+   "rating": 4.1,
+   "rating_count_text": "21,595",
+   "rating_count": 21595,
+   "page": 2
+  },
+  {
+   "rank": 83,
+   "asin": "B0GCC2JV65",
+   "title": "medicube NAD EGF Firming Serum for Face & Body, Elasticity & Anti-Aging | NAD, EGF Peptide & Collagen - Wrinkle Appearance, Elasticity & Pore Care for Neck & Face, Korean Skincare, 1.01 fl.oz",
+   "price_text": "KRW21,665",
+   "price": 21665.0,
+   "rating_text": "4.6 out of 5 stars",
+   "rating": 4.6,
+   "rating_count_text": "7,186",
+   "rating_count": 7186,
+   "page": 2
+  },
+  {
+   "rank": 84,
+   "asin": "B01MDTVZTZ",
+   "title": "The Ordinary Niacinamide 10% + Zinc 1%, Smoothing Serum for Blemish-Prone Skin",
+   "price_text": "KRW7,926",
+   "price": 7926.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "73,335",
+   "rating_count": 73335,
+   "page": 2
+  },
+  {
+   "rank": 85,
+   "asin": "B0F2GSXSHJ",
+   "title": "Kitsch Hair Taming Wand – With Biotin, Aloe & Vitamin E - 18mL | Fly Away Stick For Hair – Clear Hair Mascara for Flyaways, Baby Hair, Slick Back – Travel Size Hair Styling Products",
+   "price_text": "KRW 11,876",
+   "price": 11876.0,
+   "rating_text": "4.4 out of 5 stars",
+   "rating": 4.4,
+   "rating_count_text": "2,512",
+   "rating_count": 2512,
+   "page": 2
+  },
+  {
+   "rank": 86,
+   "asin": "B07XXPHQZK",
+   "title": "LANEIGE Lip Sleeping Mask, Overnight Care for Dry, Flaky Lips, 0.7 oz/20 g | Clinically tested Korean Overnight Lip Mask with Berry Fruit Complex, Vitamin C, Shea and Murumuru Seed Butters",
+   "price_text": "KRW 31,705",
+   "price": 31705.0,
+   "rating_text": "4.6 out of 5 stars",
+   "rating": 4.6,
+   "rating_count_text": "38,044",
+   "rating_count": 38044,
+   "page": 2
+  },
+  {
+   "rank": 87,
+   "asin": "B075JRT85B",
+   "title": "Degree Men UltraClear Antiperspirant Deodorant, 2 Count, 2.7 oz | For long days, provides 72-hour sweat and odor protection with MotionSense Technology.",
+   "price_text": "KRW 10,542",
+   "price": 10542.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "44,447",
+   "rating_count": 44447,
+   "page": 2
+  },
+  {
+   "rank": 88,
+   "asin": "B00365DABC",
+   "title": "CeraVe PM Daily Facial Moisturizer, Skin Care for Dry Skin, Oil-Free, 3oz | Travel Sized Face Lotion with Hyaluronic Acid, Niacinamide & Ceramides, Face Moisturizer for Men & Women, Skin Barrier Repair",
+   "price_text": "KRW 17,993",
+   "price": 17993.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "64,710",
+   "rating_count": 64710,
+   "page": 2
+  },
+  {
+   "rank": 89,
+   "asin": "B09X5BQ969",
+   "title": "Bellavita Luxury Honey Oud Eau de Parfum Unisex, 3.38 fl oz (100 ml) | Sweet Arabic Perfume for Women & Cologne for Men, Bergamot, Rose, Amber & Vanilla Notes, Oriental Woody, Holiday Gift",
+   "price_text": "KRW27,729",
+   "price": 27729.0,
+   "rating_text": "3.9 out of 5 stars",
+   "rating": 3.9,
+   "rating_count_text": "20,761",
+   "rating_count": 20761,
+   "page": 2
+  },
+  {
+   "rank": 90,
+   "asin": "B077RTL1HJ",
+   "title": "Illiyoon Ceramide Ato Concentrate Cream | Moisturizer for Dry & Sensitive Skin, 100hr Lasting Hydration, For Face & Body, Gentle for Infants, Moisture Barrier Repair, Vegan Certified, 6.76 fl.oz.",
+   "price_text": "KRW 33,026",
+   "price": 33026.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "11,918",
+   "rating_count": 11918,
+   "page": 2
+  },
+  {
+   "rank": 91,
+   "asin": "B01N1LL62W",
+   "title": "CeraVe Foaming Facial Cleanser, Gentle Cleanser for Oily Skin, 16fl oz | Skin Care with Hyaluronic Acid & Niacinamide, Makeup Remover, Daily Face Wash For Men & Women, Fragrance Free, Oil Control",
+   "price_text": "KRW 21,097",
+   "price": 21097.0,
+   "rating_text": "4.8 out of 5 stars",
+   "rating": 4.8,
+   "rating_count_text": "105,979",
+   "rating_count": 105979,
+   "page": 2
+  },
+  {
+   "rank": 92,
+   "asin": "B0CNCL35CH",
+   "title": "Dr.Melaxin Calcium Collagen Multi Balm Stick for Eye, Neck & Face, 0.31oz | Adenosine Firming Stick for Wrinkles, Under Eye Balm for Dark Circles, Hollow Under Eyes & Smile Lines, Korean Skin Care",
+   "price_text": "KRW 15,060",
+   "price": 15060.0,
+   "rating_text": "4.1 out of 5 stars",
+   "rating": 4.1,
+   "rating_count_text": "13,787",
+   "rating_count": 13787,
+   "page": 2
+  },
+  {
+   "rank": 93,
+   "asin": "B0BVPNQW1C",
+   "title": "Sacheu Lip Liner STAY-N Peel Off Lip Stain, Longwear, p-INKED | Water-resistant, transfer & smudge-proof, lip tint with hyaluronic acid & vitamin E for conditioning benefits, matte finish",
+   "price_text": "KRW13,858",
+   "price": 13858.0,
+   "rating_text": "4.0 out of 5 stars",
+   "rating": 4.0,
+   "rating_count_text": "24,395",
+   "rating_count": 24395,
+   "page": 2
+  },
+  {
+   "rank": 94,
+   "asin": "B08NYHVJ5N",
+   "title": "Old Spice Deodorant for Men, Aluminum Free, Sport Scent, 3.0 oz Pack of 3 | 24/7 Odor Protection | 24/7 Freshness & Long-Lasting Scent | Goes on Clean | Citrus & Amber Notes | High Endurance Collection",
+   "price_text": "KRW 12,457",
+   "price": 12457.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "35,655",
+   "rating_count": 35655,
+   "page": 2
+  },
+  {
+   "rank": 95,
+   "asin": "B07JRG42D9",
+   "title": "Victoria's Secret Body Fragrance Mist, Bare Vanilla - 8.4 fl oz",
+   "price_text": "KRW27,781",
+   "price": 27781.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "17,236",
+   "rating_count": 17236,
+   "page": 2
+  },
+  {
+   "rank": 96,
+   "asin": "B00VK5SG46",
+   "title": "Burt's Bees Classics Gift Set, 6 Products in Giftable Tin | Cuticle Cream, Hand Salve, Lip Balm, Res-Q Ointment, Hand Repair and Foot Cream, Skin Care Essentials",
+   "price_text": "KRW 23,118",
+   "price": 23118.0,
+   "rating_text": "4.7 out of 5 stars",
+   "rating": 4.7,
+   "rating_count_text": "19,689",
+   "rating_count": 19689,
+   "page": 2
+  },
+  {
+   "rank": 97,
+   "asin": "B0DPZLWX8J",
+   "title": "TYMO CurlPro Plus Automatic Rotating Curling Iron - Upgraded Long Barrel Curling Wand for Beach Waves & Long Hair, Ceramic Hair Curler for Women, Anti-Scald, 600M Ionic, Dual Voltage, Gold, 1 Inch",
+   "price_text": "KRW 94,309",
+   "price": 94309.0,
+   "rating_text": "4.4 out of 5 stars",
+   "rating": 4.4,
+   "rating_count_text": "12,786",
+   "rating_count": 12786,
+   "page": 2
+  },
+  {
+   "rank": 98,
+   "asin": "B00MEDOY2G",
+   "title": "Dove Deep Moisture Body Wash, 30.6 oz Pump, Sulfate Free | Dove Deep Moisture Body Wash hydrates dry skin for 24 hours with a sulfate-free formula and MicroMoisture technology.",
+   "price_text": "KRW 17,134",
+   "price": 17134.0,
+   "rating_text": "4.8 out of 5 stars",
+   "rating": 4.8,
+   "rating_count_text": "86,601",
+   "rating_count": 86601,
+   "page": 2
+  },
+  {
+   "rank": 99,
+   "asin": "B0DK8DCVK7",
+   "title": "Goddvenus Lash Clusters Kit Wispy Eyelash Clusters Lashes Natural DIY Lash Extension Kit 10-16mm Cluster Eyelash Extensions Kit 300pcs C Curl Individual Lashes Cluster Eyelash (No Tweezers)",
+   "price_text": "KRW 19,802",
+   "price": 19802.0,
+   "rating_text": "4.4 out of 5 stars",
+   "rating": 4.4,
+   "rating_count_text": "4,337",
+   "rating_count": 4337,
+   "page": 2
+  },
+  {
+   "rank": 100,
+   "asin": "B06WD5J8KY",
+   "title": "The Ordinary Azelaic Acid Suspension 10%, Formula for Uneven and Blemish-Prone Skin",
+   "price_text": "KRW16,117",
+   "price": 16117.0,
+   "rating_text": "4.5 out of 5 stars",
+   "rating": 4.5,
+   "rating_count_text": "11,138",
+   "rating_count": 11138,
+   "page": 2
+  }
+ ],
+ "recs": [
+  {
+   "asin": "B08KT2Z93D",
+   "rank": 1,
+   "page": 1
+  },
+  {
+   "asin": "B09V7Z4TJG",
+   "rank": 2,
+   "page": 1
+  },
+  {
+   "asin": "B074PVTPBW",
+   "rank": 3,
+   "page": 1
+  },
+  {
+   "asin": "B0BJYCRS51",
+   "rank": 4,
+   "page": 1
+  },
+  {
+   "asin": "B0DGTMR754",
+   "rank": 5,
+   "page": 1
+  },
+  {
+   "asin": "B0B2RM68G2",
+   "rank": 6,
+   "page": 1
+  },
+  {
+   "asin": "B0BJS1NVKM",
+   "rank": 7,
+   "page": 1
+  },
+  {
+   "asin": "B0054LHI5A",
+   "rank": 8,
+   "page": 1
+  },
+  {
+   "asin": "B014E2D6BY",
+   "rank": 9,
+   "page": 1
+  },
+  {
+   "asin": "B07PBXXNCY",
+   "rank": 10,
+   "page": 1
+  },
+  {
+   "asin": "B0BX2TZZWG",
+   "rank": 11,
+   "page": 1
+  },
+  {
+   "asin": "B00U2VQZDS",
+   "rank": 12,
+   "page": 1
+  },
+  {
+   "asin": "B09541P9WH",
+   "rank": 13,
+   "page": 1
+  },
+  {
+   "asin": "B0DGPSZVW3",
+   "rank": 14,
+   "page": 1
+  },
+  {
+   "asin": "B07L5QGF38",
+   "rank": 15,
+   "page": 1
+  },
+  {
+   "asin": "B0GD6R7CFJ",
+   "rank": 16,
+   "page": 1
+  },
+  {
+   "asin": "B08H3JPH74",
+   "rank": 17,
+   "page": 1
+  },
+  {
+   "asin": "B0GHMZXX8Y",
+   "rank": 18,
+   "page": 1
+  },
+  {
+   "asin": "B09GYRBHBP",
+   "rank": 19,
+   "page": 1
+  },
+  {
+   "asin": "B01N9SPQHQ",
+   "rank": 20,
+   "page": 1
+  },
+  {
+   "asin": "B0DPHQRLJC",
+   "rank": 21,
+   "page": 1
+  },
+  {
+   "asin": "B0G38FGSKL",
+   "rank": 22,
+   "page": 1
+  },
+  {
+   "asin": "B09W18N3GT",
+   "rank": 23,
+   "page": 1
+  },
+  {
+   "asin": "B09542G9ZN",
+   "rank": 24,
+   "page": 1
+  },
+  {
+   "asin": "B0FM2CCBS1",
+   "rank": 25,
+   "page": 1
+  },
+  {
+   "asin": "B0DP542W7G",
+   "rank": 26,
+   "page": 1
+  },
+  {
+   "asin": "B00T0C9XRK",
+   "rank": 27,
+   "page": 1
+  },
+  {
+   "asin": "B07GB3NVN1",
+   "rank": 28,
+   "page": 1
+  },
+  {
+   "asin": "B0C42HJRBF",
+   "rank": 29,
+   "page": 1
+  },
+  {
+   "asin": "B0DBF65JYY",
+   "rank": 30,
+   "page": 1
+  },
+  {
+   "asin": "B0BRMYHMS5",
+   "rank": 31,
+   "page": 1
+  },
+  {
+   "asin": "B08TPCHYLW",
+   "rank": 32,
+   "page": 1
+  },
+  {
+   "asin": "B0DFRL3GHB",
+   "rank": 33,
+   "page": 1
+  },
+  {
+   "asin": "B00262227E",
+   "rank": 34,
+   "page": 1
+  },
+  {
+   "asin": "B07GKVBQDG",
+   "rank": 35,
+   "page": 1
+  },
+  {
+   "asin": "B071914GGL",
+   "rank": 36,
+   "page": 1
+  },
+  {
+   "asin": "B081KL2QYJ",
+   "rank": 37,
+   "page": 1
+  },
+  {
+   "asin": "B0BNSF38C9",
+   "rank": 38,
+   "page": 1
+  },
+  {
+   "asin": "B0DYTQ5GYQ",
+   "rank": 39,
+   "page": 1
+  },
+  {
+   "asin": "B00AINMFAC",
+   "rank": 40,
+   "page": 1
+  },
+  {
+   "asin": "B07GGR1N4Y",
+   "rank": 41,
+   "page": 1
+  },
+  {
+   "asin": "B0D5YQV86X",
+   "rank": 42,
+   "page": 1
+  },
+  {
+   "asin": "B0DG1DQ2S7",
+   "rank": 43,
+   "page": 1
+  },
+  {
+   "asin": "B0DXWP12C8",
+   "rank": 44,
+   "page": 1
+  },
+  {
+   "asin": "B0060OUV5Y",
+   "rank": 45,
+   "page": 1
+  },
+  {
+   "asin": "B07SRRLVQ1",
+   "rank": 46,
+   "page": 1
+  },
+  {
+   "asin": "B08V3JGB1F",
+   "rank": 47,
+   "page": 1
+  },
+  {
+   "asin": "B011KMZ2WW",
+   "rank": 48,
+   "page": 1
+  },
+  {
+   "asin": "B0CL8W1HZQ",
+   "rank": 49,
+   "page": 1
+  },
+  {
+   "asin": "B09QP658PT",
+   "rank": 50,
+   "page": 1
+  },
+  {
+   "asin": "B0DTKCN3Z4",
+   "rank": 51,
+   "page": 2
+  },
+  {
+   "asin": "B0CMYR1CNK",
+   "rank": 52,
+   "page": 2
+  },
+  {
+   "asin": "B000P22TIY",
+   "rank": 53,
+   "page": 2
+  },
+  {
+   "asin": "B00TTD9BRC",
+   "rank": 54,
+   "page": 2
+  },
+  {
+   "asin": "B00IGJ1XOO",
+   "rank": 55,
+   "page": 2
+  },
+  {
+   "asin": "B017PCGABI",
+   "rank": 56,
+   "page": 2
+  },
+  {
+   "asin": "B0GYDSN3FK",
+   "rank": 57,
+   "page": 2
+  },
+  {
+   "asin": "B07BRDVQ4B",
+   "rank": 58,
+   "page": 2
+  },
+  {
+   "asin": "B0FKGJYFC8",
+   "rank": 59,
+   "page": 2
+  },
+  {
+   "asin": "B08SNSSTPZ",
+   "rank": 60,
+   "page": 2
+  },
+  {
+   "asin": "B0CZJMQXSY",
+   "rank": 61,
+   "page": 2
+  },
+  {
+   "asin": "B0G1VBDXYF",
+   "rank": 62,
+   "page": 2
+  },
+  {
+   "asin": "B06XDCPYYL",
+   "rank": 63,
+   "page": 2
+  },
+  {
+   "asin": "B0BYBHRZ7T",
+   "rank": 64,
+   "page": 2
+  },
+  {
+   "asin": "B0FPPRT165",
+   "rank": 65,
+   "page": 2
+  },
+  {
+   "asin": "B0CZF2T7CK",
+   "rank": 66,
+   "page": 2
+  },
+  {
+   "asin": "B0D442G15L",
+   "rank": 67,
+   "page": 2
+  },
+  {
+   "asin": "B0014CZ16Q",
+   "rank": 68,
+   "page": 2
+  },
+  {
+   "asin": "B096YCW214",
+   "rank": 69,
+   "page": 2
+  },
+  {
+   "asin": "B09F2J4SX1",
+   "rank": 70,
+   "page": 2
+  },
+  {
+   "asin": "B07QZ5CTTF",
+   "rank": 71,
+   "page": 2
+  },
+  {
+   "asin": "B08TLC9W4T",
+   "rank": 72,
+   "page": 2
+  },
+  {
+   "asin": "B0DHLR2TJM",
+   "rank": 73,
+   "page": 2
+  },
+  {
+   "asin": "B00CXK623E",
+   "rank": 74,
+   "page": 2
+  },
+  {
+   "asin": "B07PBQZ3KF",
+   "rank": 75,
+   "page": 2
+  },
+  {
+   "asin": "B004BD107O",
+   "rank": 76,
+   "page": 2
+  },
+  {
+   "asin": "B01N34XW93",
+   "rank": 77,
+   "page": 2
+  },
+  {
+   "asin": "B0034E103K",
+   "rank": 78,
+   "page": 2
+  },
+  {
+   "asin": "B0FJSNWNLW",
+   "rank": 79,
+   "page": 2
+  },
+  {
+   "asin": "B07RK4HST7",
+   "rank": 80,
+   "page": 2
+  },
+  {
+   "asin": "B07RL88DD2",
+   "rank": 81,
+   "page": 2
+  },
+  {
+   "asin": "B08WYXNVQ7",
+   "rank": 82,
+   "page": 2
+  },
+  {
+   "asin": "B0GCC2JV65",
+   "rank": 83,
+   "page": 2
+  },
+  {
+   "asin": "B01MDTVZTZ",
+   "rank": 84,
+   "page": 2
+  },
+  {
+   "asin": "B0F2GSXSHJ",
+   "rank": 85,
+   "page": 2
+  },
+  {
+   "asin": "B07XXPHQZK",
+   "rank": 86,
+   "page": 2
+  },
+  {
+   "asin": "B075JRT85B",
+   "rank": 87,
+   "page": 2
+  },
+  {
+   "asin": "B00365DABC",
+   "rank": 88,
+   "page": 2
+  },
+  {
+   "asin": "B09X5BQ969",
+   "rank": 89,
+   "page": 2
+  },
+  {
+   "asin": "B077RTL1HJ",
+   "rank": 90,
+   "page": 2
+  },
+  {
+   "asin": "B01N1LL62W",
+   "rank": 91,
+   "page": 2
+  },
+  {
+   "asin": "B0CNCL35CH",
+   "rank": 92,
+   "page": 2
+  },
+  {
+   "asin": "B0BVPNQW1C",
+   "rank": 93,
+   "page": 2
+  },
+  {
+   "asin": "B08NYHVJ5N",
+   "rank": 94,
+   "page": 2
+  },
+  {
+   "asin": "B07JRG42D9",
+   "rank": 95,
+   "page": 2
+  },
+  {
+   "asin": "B00VK5SG46",
+   "rank": 96,
+   "page": 2
+  },
+  {
+   "asin": "B0DPZLWX8J",
+   "rank": 97,
+   "page": 2
+  },
+  {
+   "asin": "B00MEDOY2G",
+   "rank": 98,
+   "page": 2
+  },
+  {
+   "asin": "B0DK8DCVK7",
+   "rank": 99,
+   "page": 2
+  },
+  {
+   "asin": "B06WD5J8KY",
+   "rank": 100,
+   "page": 2
+  }
+ ]
+}
