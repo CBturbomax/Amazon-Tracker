@@ -3764,6 +3764,14 @@
   "checked_at": "2026-09-28T10:42:38+09:00",
   "tries": 1
  },
+ "B09F2J4SX1": {
+  "brand": "HUONUL",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-12T23:44:09+09:00",
+  "tries": 1
+ },
  "B09FTBMDBS": {
   "brand": "Aveeno",
   "source": "po-brand",
@@ -4149,6 +4157,14 @@
   "source": "po-brand",
   "domain": "www.amazon.com",
   "method": "playwright"
+ },
+ "B0B6LJ9SWM": {
+  "brand": "TANGLE TEEZER",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-12T23:45:11+09:00",
+  "tries": 1
  },
  "B0B6NBZP6T": {
   "brand": "Go Ho",
@@ -5942,6 +5958,11 @@
   "domain": "www.amazon.com",
   "method": "curl_cffi"
  },
+ "B0DFZ2TSX8": {
+  "error": "captcha",
+  "checked_at": "2026-12-12T23:45:43+09:00",
+  "tries": 0
+ },
  "B0DG1DQ2S7": {
   "brand": "ANUA",
   "source": "po-brand",
@@ -6804,6 +6825,14 @@
   "checked_at": "2026-10-08T14:55:57+09:00",
   "tries": 1
  },
+ "B0FJSNWNLW": {
+  "brand": "grace & stella",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-12T23:44:31+09:00",
+  "tries": 1
+ },
  "B0FJYJRPBM": {
   "brand": "Starface World",
   "source": "po-brand",
@@ -6962,6 +6991,14 @@
   "domain": "www.amazon.com",
   "method": "playwright",
   "checked_at": "2026-12-09T20:07:18+09:00",
+  "tries": 1
+ },
+ "B0FPPRT165": {
+  "brand": "Kitsch",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-12T23:44:51+09:00",
   "tries": 1
  },
  "B0FPQ3Z16S": {
@@ -7650,6 +7687,11 @@
   "method": "playwright",
   "checked_at": "2026-12-04T10:08:31+09:00",
   "tries": 1
+ },
+ "B0H29VBLNQ": {
+  "error": "captcha",
+  "checked_at": "2026-12-12T23:45:59+09:00",
+  "tries": 0
  },
  "B0H29VSDR9": {
   "brand": "Lynx",
