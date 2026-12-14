@@ -941,6 +941,14 @@
   "checked_at": "2026-12-07T08:45:11+09:00",
   "tries": 1
  },
+ "B00D2I503O": {
+  "brand": "Mugler",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-14T22:55:02+09:00",
+  "tries": 1
+ },
  "B00D3HXR98": {
   "brand": "RestivOil",
   "source": "po-brand",
@@ -4920,6 +4928,14 @@
   "checked_at": "2026-12-04T10:20:37+09:00",
   "tries": 1
  },
+ "B0C37FH3ZC": {
+  "brand": "ghd",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-14T22:54:44+09:00",
+  "tries": 1
+ },
  "B0C37H7WXS": {
   "brand": "Essence Cosmetics",
   "source": "po-brand",
@@ -5295,6 +5311,14 @@
   "checked_at": "2026-10-16T13:38:15+09:00",
   "tries": 1
  },
+ "B0CK4H9VLV": {
+  "brand": "Kiko Milano",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-14T22:54:27+09:00",
+  "tries": 1
+ },
  "B0CKLR95PH": {
   "brand": "NIVEA",
   "source": "po-brand",
@@ -5396,6 +5420,11 @@
   "method": "curl_cffi",
   "checked_at": "2026-11-24T18:47:22+09:00",
   "tries": 1
+ },
+ "B0CND6ZQG3": {
+  "error": "captcha",
+  "checked_at": "2026-12-14T22:56:09+09:00",
+  "tries": 0
  },
  "B0CNL19TQG": {
   "brand": "DOVE MEN + CARE",
@@ -6722,8 +6751,8 @@
  },
  "B0F2GSXSHJ": {
   "error": "no_brand",
-  "checked_at": "2026-12-13T22:12:41+09:00",
-  "tries": 1
+  "checked_at": "2026-12-14T22:54:14+09:00",
+  "tries": 2
  },
  "B0F2HMMNZQ": {
   "brand": "Rilastil",
@@ -7538,6 +7567,14 @@
   "checked_at": "2026-12-02T01:12:54+09:00",
   "tries": 1
  },
+ "B0FZT1MWT8": {
+  "brand": "POFIBO",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-14T22:55:35+09:00",
+  "tries": 1
+ },
  "B0G11L8F7C": {
   "brand": "medicube",
   "source": "po-brand",
@@ -7689,8 +7726,8 @@
  },
  "B0GF9MLZ9H": {
   "error": "no_brand",
-  "checked_at": "2026-12-13T22:19:07+09:00",
-  "tries": 2
+  "checked_at": "2026-12-14T22:55:20+09:00",
+  "tries": 3
  },
  "B0GF9QF3SK": {
   "brand": "DOVE MEN + CARE",
@@ -7834,6 +7871,11 @@
   "source": "po-brand",
   "domain": "www.amazon.com",
   "method": "curl_cffi"
+ },
+ "B0GS27Y6LK": {
+  "error": "captcha",
+  "checked_at": "2026-12-14T22:56:21+09:00",
+  "tries": 0
  },
  "B0GS8BWDZ3": {
   "brand": "medicube",
