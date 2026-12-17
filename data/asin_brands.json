@@ -24,9 +24,12 @@
   "tries": 1
  },
  "B000C1UBRE": {
-  "error": "captcha",
-  "checked_at": "2026-12-16T20:42:13+09:00",
-  "tries": 0
+  "checked_at": "2026-12-17T14:44:33+09:00",
+  "tries": 1,
+  "brand": "Calvin Klein",
+  "source": "po-brand",
+  "domain": "www.amazon.co.uk",
+  "method": "curl_cffi"
  },
  "B000C21014": {
   "brand": "Cacharel",
@@ -42,6 +45,14 @@
   "domain": "www.amazon.com",
   "method": "playwright",
   "checked_at": "2026-11-14T15:15:37+09:00",
+  "tries": 1
+ },
+ "B000GG64O4": {
+  "brand": "ChapStick",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-17T14:43:53+09:00",
   "tries": 1
  },
  "B000GHWSG6": {
@@ -1134,6 +1145,11 @@
   "domain": "www.amazon.com",
   "checked_at": "2026-09-28T10:40:10+09:00",
   "tries": 1
+ },
+ "B00IGB86YC": {
+  "error": "captcha",
+  "checked_at": "2026-12-17T14:45:18+09:00",
+  "tries": 0
  },
  "B00IGJ1XOO": {
   "brand": "GOODY",
@@ -3647,6 +3663,14 @@
   "checked_at": "2026-09-28T10:41:43+09:00",
   "tries": 1
  },
+ "B08T7DSZYD": {
+  "brand": "e.l.f.",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-17T14:42:38+09:00",
+  "tries": 1
+ },
  "B08TLC9W4T": {
   "brand": "DOVE MEN + CARE",
   "source": "po-brand",
@@ -3947,6 +3971,14 @@
   "domain": "www.amazon.com",
   "method": "playwright",
   "checked_at": "2026-10-14T13:57:19+09:00",
+  "tries": 1
+ },
+ "B09CLLD99K": {
+  "brand": "Mrs. MEYER'S",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-17T14:41:44+09:00",
   "tries": 1
  },
  "B09DDD6YGJ": {
@@ -4686,8 +4718,8 @@
  },
  "B0BNLWJ6QJ": {
   "error": "no_brand",
-  "checked_at": "2026-12-16T20:41:43+09:00",
-  "tries": 2
+  "checked_at": "2026-12-17T14:44:14+09:00",
+  "tries": 3
  },
  "B0BNNSYYY5": {
   "brand": "Hugo Boss",
@@ -5337,6 +5369,14 @@
   "checked_at": "2026-10-16T13:37:11+09:00",
   "tries": 1
  },
+ "B0CHMDT2FM": {
+  "brand": "BLRIET",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-17T14:43:37+09:00",
+  "tries": 1
+ },
  "B0CJ5FPMN3": {
   "brand": "Maybelline",
   "source": "po-brand",
@@ -5538,6 +5578,14 @@
   "domain": "www.amazon.com",
   "method": "playwright",
   "checked_at": "2026-10-16T13:30:46+09:00",
+  "tries": 1
+ },
+ "B0CPT8W3RV": {
+  "brand": "grace & stella",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-17T14:42:01+09:00",
   "tries": 1
  },
  "B0CQ2ZJMP5": {
@@ -5952,6 +6000,14 @@
   "domain": "www.amazon.com",
   "method": "curl_cffi",
   "checked_at": "2026-12-07T17:03:13+09:00",
+  "tries": 1
+ },
+ "B0D4F9D79T": {
+  "brand": "Kitsch",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-17T14:43:18+09:00",
   "tries": 1
  },
  "B0D4QKQ9R2": {
@@ -7387,6 +7443,14 @@
   "checked_at": "2026-12-13T22:17:31+09:00",
   "tries": 1
  },
+ "B0FPPNLYHZ": {
+  "brand": "Kitsch",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-17T14:43:00+09:00",
+  "tries": 1
+ },
  "B0FPPRT165": {
   "brand": "Kitsch",
   "source": "po-brand",
@@ -8407,6 +8471,14 @@
   "checked_at": "2026-12-16T04:28:57+09:00",
   "tries": 1
  },
+ "B0H5MMYNWM": {
+  "brand": "Kitsch",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-17T14:42:19+09:00",
+  "tries": 1
+ },
  "B0H5W743CH": {
   "checked_at": "2026-11-24T18:50:32+09:00",
   "tries": 1,
@@ -8425,7 +8497,7 @@
  },
  "B0H6Y3Y4C4": {
   "error": "captcha",
-  "checked_at": "2026-12-16T20:42:31+09:00",
+  "checked_at": "2026-12-17T14:45:05+09:00",
   "tries": 0
  },
  "B0H6Y6L127": {
