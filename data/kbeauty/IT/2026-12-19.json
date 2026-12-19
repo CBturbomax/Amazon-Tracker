@@ -5,50 +5,1790 @@
  "domain": "www.amazon.it",
  "category": "beauty",
  "date": "2026-12-19",
- "collected_at": "2026-12-19T13:58:01+09:00",
+ "collected_at": "2026-12-19T14:43:47+09:00",
  "method": "playwright",
- "status": "failed",
+ "status": "ok",
  "error": null,
  "pages": [
   {
    "url": "https://www.amazon.it/gp/bestsellers/beauty",
    "method": "playwright",
-   "fetched_at": "2026-12-19T13:58:02+09:00",
+   "fetched_at": "2026-12-19T14:43:48+09:00",
    "status": 200,
    "final_url": "https://www.amazon.it/gp/bestsellers/beauty",
-   "elapsed_s": 8.62,
+   "elapsed_s": 4.84,
    "error": null,
-   "block": "captcha",
-   "html_bytes": 3696,
+   "block": null,
+   "html_bytes": 703519,
    "page": 1,
    "attempt": 1,
-   "outcome": "captcha",
-   "complete": false,
+   "outcome": "ok",
+   "complete": true,
    "response_issue": null,
-   "rendered_count": 0,
-   "recs_count": 0,
+   "rendered_count": 50,
+   "recs_count": 50,
    "attempts": [
     {
      "url": "https://www.amazon.it/gp/bestsellers/beauty",
      "method": "playwright",
-     "fetched_at": "2026-12-19T13:58:02+09:00",
+     "fetched_at": "2026-12-19T14:43:48+09:00",
      "status": 200,
      "final_url": "https://www.amazon.it/gp/bestsellers/beauty",
-     "elapsed_s": 8.62,
+     "elapsed_s": 4.84,
      "error": null,
-     "block": "captcha",
-     "html_bytes": 3696,
+     "block": null,
+     "html_bytes": 703519,
      "page": 1,
      "attempt": 1,
-     "outcome": "captcha",
-     "complete": false,
+     "outcome": "ok",
+     "complete": true,
      "response_issue": null,
-     "rendered_count": 0,
-     "recs_count": 0
+     "rendered_count": 50,
+     "recs_count": 50
+    }
+   ]
+  },
+  {
+   "url": "https://www.amazon.it/gp/bestsellers/beauty/ref=zg_bs_pg_2_beauty?ie=UTF8&pg=2",
+   "method": "playwright",
+   "fetched_at": "2026-12-19T14:43:59+09:00",
+   "status": 200,
+   "final_url": "https://www.amazon.it/gp/bestsellers/beauty/ref=zg_bs_pg_2_beauty?ie=UTF8&pg=2",
+   "elapsed_s": 4.42,
+   "error": null,
+   "block": null,
+   "html_bytes": 760208,
+   "page": 2,
+   "attempt": 1,
+   "outcome": "ok",
+   "complete": true,
+   "response_issue": null,
+   "rendered_count": 50,
+   "recs_count": 50,
+   "attempts": [
+    {
+     "url": "https://www.amazon.it/gp/bestsellers/beauty/ref=zg_bs_pg_2_beauty?ie=UTF8&pg=2",
+     "method": "playwright",
+     "fetched_at": "2026-12-19T14:43:59+09:00",
+     "status": 200,
+     "final_url": "https://www.amazon.it/gp/bestsellers/beauty/ref=zg_bs_pg_2_beauty?ie=UTF8&pg=2",
+     "elapsed_s": 4.42,
+     "error": null,
+     "block": null,
+     "html_bytes": 760208,
+     "page": 2,
+     "attempt": 1,
+     "outcome": "ok",
+     "complete": true,
+     "response_issue": null,
+     "rendered_count": 50,
+     "recs_count": 50
     }
    ]
   }
  ],
- "items": [],
- "recs": []
+ "items": [
+  {
+   "rank": 1,
+   "asin": "B0DGPSZVW3",
+   "title": "medicube Collagen Jelly Cream | Crema Viso con Collagene Idrolizzato, Effetto Idratazione & Glow 24 Ore, Pelle Più Voluminosa e Compatta, 50ml",
+   "price_text": "2495€",
+   "price": 2495.0,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "46.335",
+   "rating_count": 46335,
+   "page": 1
+  },
+  {
+   "rank": 2,
+   "asin": "B0DBF65JYY",
+   "title": "medicube PDRN Pink Peptide Serum with Salmon DNA | Siero con Peptidi e Niacinamide per Idratazione e Pelle dall'Aspetto Più Compatto, Migliora Tono della Pelle, 30ml",
+   "price_text": "20,08 €",
+   "price": 20.08,
+   "rating_text": "4,6 su 5 stelle",
+   "rating": 4.6,
+   "rating_count_text": "29.861",
+   "rating_count": 29861,
+   "page": 1
+  },
+  {
+   "rank": 3,
+   "asin": "B09V7Z4TJG",
+   "title": "medicube Toner Pads Zero Pore Pad 2.0 | Toner Pads Doppia Texture per Esfoliazione & Pori con 4,5% AHA & 0,45% BHA, Tutti Tipi di Pelle, Skincare Coreana, 70 Pads",
+   "price_text": "1034€",
+   "price": 1034.0,
+   "rating_text": "4,6 su 5 stelle",
+   "rating": 4.6,
+   "rating_count_text": "38.841",
+   "rating_count": 38841,
+   "page": 1
+  },
+  {
+   "rank": 4,
+   "asin": "B0G38FGSKL",
+   "title": "medicube Eye Patch PDRN Caffeine Collagen - Firming Gel Patches, 30 Pairs | Age-Defying Care with Retinol & Collagen - Gel Patches for the appearance of Dark Circles, Undereye Bags, Korean Skincare",
+   "price_text": "1267€",
+   "price": 1267.0,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "3.429",
+   "rating_count": 3429,
+   "page": 1
+  },
+  {
+   "rank": 5,
+   "asin": "B0DFHQTDL2",
+   "title": "Fidia Farmaceutici ConnettivinaStick Labbra - Stick da 3g a Base di Acido Ialuronico 0,2%, per Labbra Danneggiate, Secche e Screpolate",
+   "price_text": "4,09 €",
+   "price": 4.09,
+   "rating_text": "4,7 su 5 stelle",
+   "rating": 4.7,
+   "rating_count_text": "3.270",
+   "rating_count": 3270,
+   "page": 1
+  },
+  {
+   "rank": 6,
+   "asin": "B0GHMZXX8Y",
+   "title": "medicube PDRN Pink Collagen Volume Multi Balm Stick | PDRN, NAD e Collagene, Balsamo Multiuso Stick per Viso, Occhi & Collo, Effetto Volumizzante e Rassodante, Skincare Coreana",
+   "price_text": "2749€",
+   "price": 2749.0,
+   "rating_text": "4,1 su 5 stelle",
+   "rating": 4.1,
+   "rating_count_text": "9.798",
+   "rating_count": 9798,
+   "page": 1
+  },
+  {
+   "rank": 7,
+   "asin": "B0D1G7XF9X",
+   "title": "medicube Zero Pore Blackhead Mud Facial Mask | Maschera all'Argilla Coreanaz Rinfrescante, Restringe i Pori, Formula Rapida 3 Minuti con AHA, BHA, PHA & Argilla, 100 g",
+   "price_text": "15,16 €",
+   "price": 15.16,
+   "rating_text": "4,5 su 5 stelle",
+   "rating": 4.5,
+   "rating_count_text": "9.936",
+   "rating_count": 9936,
+   "page": 1
+  },
+  {
+   "rank": 8,
+   "asin": "B0GCC2JV65",
+   "title": "medicube NAD EGF Firming Serum for Face & Neck | Siero Anti-Età con Peptide & Collagene, Riduce Le Linee dell'Età, Migliora Elasticità & Pori, Skincare Coreana, 30ml",
+   "price_text": "1390€",
+   "price": 1390.0,
+   "rating_text": "4,6 su 5 stelle",
+   "rating": 4.6,
+   "rating_count_text": "7.597",
+   "rating_count": 7597,
+   "page": 1
+  },
+  {
+   "rank": 9,
+   "asin": "B08CFSS35N",
+   "title": "Rimmel London Lasting Finish 1000 Kisses Matita Labbra, Lunga Durata e Colore Intenso, 705 Cappuccino, 1.2 g",
+   "price_text": "2,38 €",
+   "price": 2.38,
+   "rating_text": "4,5 su 5 stelle",
+   "rating": 4.5,
+   "rating_count_text": "22.754",
+   "rating_count": 22754,
+   "page": 1
+  },
+  {
+   "rank": 10,
+   "asin": "B0DK4Y2YP3",
+   "title": "celimax The Vita A Retinal Shot Tightening Booster, 15ml | 0,1% Retinal, 3% Matryxyl, Retinoide ad Alta Potenza, Anti-Età, Minimizzatore di Pori, Linee Sottili, Skincare Coreana",
+   "price_text": "11,48 €",
+   "price": 11.48,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "36.818",
+   "rating_count": 36818,
+   "page": 1
+  },
+  {
+   "rank": 11,
+   "asin": "B0DTKCN3Z4",
+   "title": "medicube Capsule Cream with Salmon DNA PDRN Pink Collagen | Crema Idratante Leggera con PDRN e Niacinamide, Migliora Tono e Texture Pelle, Idratazione Glow, Skincare Coreana, 55g",
+   "price_text": "1490€",
+   "price": 1490.0,
+   "rating_text": "4,5 su 5 stelle",
+   "rating": 4.5,
+   "rating_count_text": "34.193",
+   "rating_count": 34193,
+   "page": 1
+  },
+  {
+   "rank": 12,
+   "asin": "B0DGTMR754",
+   "title": "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen | Maschera da notte, effetto pelle di vetro, idratazione, elasticità, fermezza, collagene, cura coreana, 28 g x 4",
+   "price_text": "2995€",
+   "price": 2995.0,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "16.091",
+   "rating_count": 16091,
+   "page": 1
+  },
+  {
+   "rank": 13,
+   "asin": "B0DWMSM6Y9",
+   "title": "medicube Eye Serum with Salmon DNA PDRN & Pink Peptides | Retinolo al 99% per Linee Sottili, PDRN e Niacinamide per Tono della Pelle Non Uniforme, Skincare Coreana, 30 ml",
+   "price_text": "13,84 €",
+   "price": 13.84,
+   "rating_text": "4,5 su 5 stelle",
+   "rating": 4.5,
+   "rating_count_text": "9.177",
+   "rating_count": 9177,
+   "page": 1
+  },
+  {
+   "rank": 14,
+   "asin": "B017NHI25M",
+   "title": "ghd bodyguard, Spray Termoprotettore | Formula leggera invisibile, strato protettivo termico, aiuta a prevenire il sollevamento delle cuticole per capelli lisci e",
+   "price_text": "2600€",
+   "price": 2600.0,
+   "rating_text": "4,5 su 5 stelle",
+   "rating": 4.5,
+   "rating_count_text": "20.134",
+   "rating_count": 20134,
+   "page": 1
+  },
+  {
+   "rank": 15,
+   "asin": "B00ST2GSRK",
+   "title": "La Roche-Posay Cicaplast Baume B5+ Balsamo Viso e Corpo Riparatore, 40 ml | Adatto a Pelli Secche e Sensibili, Azione Anti-rossore, Effetto Lenitivo, Adatto Anche a Pelle con Tatuaggi",
+   "price_text": "1229€",
+   "price": 1229.0,
+   "rating_text": "4,7 su 5 stelle",
+   "rating": 4.7,
+   "rating_count_text": "27.013",
+   "rating_count": 27013,
+   "page": 1
+  },
+  {
+   "rank": 16,
+   "asin": "B0CGMBM6D4",
+   "title": "L'Oréal Paris Spray Fissante per il Make-Up, No Transfer, Ad Asciugatura Rapida, Tenuta Look Fino a 36H, A Prova di Sudore e Umidità, Infaillible 3-Second Face Setting Mist, 75 ml",
+   "price_text": "1457€",
+   "price": 1457.0,
+   "rating_text": "4,5 su 5 stelle",
+   "rating": 4.5,
+   "rating_count_text": "7.582",
+   "rating_count": 7582,
+   "page": 1
+  },
+  {
+   "rank": 17,
+   "asin": "B0G11L8F7C",
+   "title": "medicube PDRN Pink Peptide Ampoule Sheet Mask 6EA | Maschera in Tessuto per Pelle Non Uniforme, Glow e Idratazione, Skincare Coreana, 23 ml x 6 Pezzi",
+   "price_text": "656€",
+   "price": 656.0,
+   "rating_text": "4,7 su 5 stelle",
+   "rating": 4.7,
+   "rating_count_text": "1.039",
+   "rating_count": 1039,
+   "page": 1
+  },
+  {
+   "rank": 18,
+   "asin": "B0007506U2",
+   "title": "Catwalk by TIGI Curls Rock Amplifier, Crema Styling, 150ml | Definente idratante anti-crespo per capelli ricci e mossi naturali, esalta lucentezza e corpo",
+   "price_text": "970€",
+   "price": 970.0,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "40.409",
+   "rating_count": 40409,
+   "page": 1
+  },
+  {
+   "rank": 19,
+   "asin": "B00HAOP8UQ",
+   "title": "Calvin Klein CK One Eau de Toilette Unisex",
+   "price_text": "2120€",
+   "price": 2120.0,
+   "rating_text": "4,5 su 5 stelle",
+   "rating": 4.5,
+   "rating_count_text": "45.871",
+   "rating_count": 45871,
+   "page": 1
+  },
+  {
+   "rank": 20,
+   "asin": "B082XRRXZH",
+   "title": "L'Oréal Paris Siero Revitalift Filler HA + PDRN, Revitalift Filler, 30 ml​ | Azione Rimpolpante, Idratante e Anti-Rughe, Pelle Soda e Levigata, Formula Potenziata Con Acido Ialuronico e PDRN",
+   "price_text": "7,78 €",
+   "price": 7.78,
+   "rating_text": "4,5 su 5 stelle",
+   "rating": 4.5,
+   "rating_count_text": "5.230",
+   "rating_count": 5230,
+   "page": 1
+  },
+  {
+   "rank": 21,
+   "asin": "B001EYA1XM",
+   "title": "Calvin Klein Ck Be Eau De Toilette",
+   "price_text": "1580€",
+   "price": 1580.0,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "3.284",
+   "rating_count": 3284,
+   "page": 1
+  },
+  {
+   "rank": 22,
+   "asin": "B0CCYPDLCQ",
+   "title": "ghd Gold, Piastra Professionale 26 mm, spina EU, tutti i tipi di capelli",
+   "price_text": "119,66 €",
+   "price": 119.66,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "7.159",
+   "rating_count": 7159,
+   "page": 1
+  },
+  {
+   "rank": 23,
+   "asin": "B09C1B7BH5",
+   "title": "medicube Facial Cleanser Zero Foam Cleanser for Pore & Excess Oil Care | Detergente Viso Delicato, Controllo del Sebo, Idratazione e Riduzione dei Pori, Skincare Coreana, Pelle Sensibile, 120 gr",
+   "price_text": "2600€",
+   "price": 2600.0,
+   "rating_text": "4,5 su 5 stelle",
+   "rating": 4.5,
+   "rating_count_text": "5.631",
+   "rating_count": 5631,
+   "page": 1
+  },
+  {
+   "rank": 24,
+   "asin": "B0GVQ6NYR3",
+   "title": "medicube PDRN Collagen Gua Sha Neck Wrinkle Cream - Firming, Contour Care | Built-In Gua Sha Massager with Volufiline 5% - For the Look of Fine Lines, Jawline, Neck, Décolleté, Korean Skincare, 90g",
+   "price_text": "29,13 €",
+   "price": 29.13,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "2.619",
+   "rating_count": 2619,
+   "page": 1
+  },
+  {
+   "rank": 25,
+   "asin": "B00KLXFUW4",
+   "title": "Maybelline New York Correttore Multi-Uso, Idratante e con Coprenza Modulabile, Imperfezioni e Occhiaie Coperte, Con Bacche di Goji e Haloxyl, Cancella Età, Tonalità: 01 Light, 6,8 ml",
+   "price_text": "730€",
+   "price": 730.0,
+   "rating_text": "4,5 su 5 stelle",
+   "rating": 4.5,
+   "rating_count_text": "34.651",
+   "rating_count": 34651,
+   "page": 1
+  },
+  {
+   "rank": 26,
+   "asin": "B0BRMYHMS5",
+   "title": "medicube Wrapping Mask Collagen Overnight Peel Off Facial Mask | Idrata & Rassoda, Aiuta a Migliorare Tonicità e Luminosità della Pelle, Collagene Idrolizzato, Skincare Coreana, 75ml",
+   "price_text": "14,99 €",
+   "price": 14.99,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "27.540",
+   "rating_count": 27540,
+   "page": 1
+  },
+  {
+   "rank": 27,
+   "asin": "B0CQKGL28D",
+   "title": "essence THE slim STICK 102 Over The Nude, lunga durata, carne, 1.7 g | colore intenso, Ultra pigmentato, risultato immediato, risultato istantaneo, curativo, labbra, forma inclinata",
+   "price_text": "2,30 €",
+   "price": 2.3,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "5.952",
+   "rating_count": 5952,
+   "page": 1
+  },
+  {
+   "rank": 28,
+   "asin": "B002SSDHUW",
+   "title": "Elizabeth Arden Green Tea Crema Corpo Idratante 500ml | Crema corpo idratante con miele e tè verde che idrata, rivitalizza e ammorbidisce la pelle secca.",
+   "price_text": "2690€",
+   "price": 2690.0,
+   "rating_text": "4,7 su 5 stelle",
+   "rating": 4.7,
+   "rating_count_text": "22.704",
+   "rating_count": 22704,
+   "page": 1
+  },
+  {
+   "rank": 29,
+   "asin": "B0FQC3MF3Q",
+   "title": "VEGCOO 640 Pezzi Ciglia Finte Extension Ciglia, 30D-40D-50D-60D Curl Ciglia Finte Ciuffetti, 8-16mm Kit di Extension per Ciglia, DIY Eyelash Extension per Ragazze e Donne Principianti",
+   "price_text": "11,99 €",
+   "price": 11.99,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "1.273",
+   "rating_count": 1273,
+   "page": 1
+  },
+  {
+   "rank": 30,
+   "asin": "B0CRSKLX2L",
+   "title": "NYX Professional Makeup Bronzer, Per un Look Abbronzato e Luminoso, Tenuta fino a 12h, Resiste alle Sbavature, No Transfer, Buttermelt, Tonalità: Deserve Butta, 5 g",
+   "price_text": "5,67 €",
+   "price": 5.67,
+   "rating_text": "4,6 su 5 stelle",
+   "rating": 4.6,
+   "rating_count_text": "10.738",
+   "rating_count": 10738,
+   "page": 1
+  },
+  {
+   "rank": 31,
+   "asin": "B07S9JFN7W",
+   "title": "KIKO Milano Lip Volume Tutu Rose - Tonalità Tutu Rose | Crema Labbra | Effetto Volumizzante | Colore Naturale | Lunga Tenuta",
+   "price_text": "4,74 €",
+   "price": 4.74,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "16.038",
+   "rating_count": 16038,
+   "page": 1
+  },
+  {
+   "rank": 32,
+   "asin": "B00GSUCEJ6",
+   "title": "Ess. I Love Extreme Mascara Crazy Volume | Mascara volumizzante con texture cremosa, Con scovolino extra large in plastica, Cosmetica vegana senza profumo, 12 ml",
+   "price_text": "2,13 €",
+   "price": 2.13,
+   "rating_text": "4,6 su 5 stelle",
+   "rating": 4.6,
+   "rating_count_text": "34.545",
+   "rating_count": 34545,
+   "page": 1
+  },
+  {
+   "rank": 33,
+   "asin": "B0CCYNPK3L",
+   "title": "ghd platinum+, Piastra per Capelli Intelligente 26 mm | Styler Intelligente con Predictive Technology, 75% di luminosità in più, Protezione del Colore, Per Tutti i Tipi di Capelli",
+   "price_text": "147,53 €",
+   "price": 147.53,
+   "rating_text": "4,5 su 5 stelle",
+   "rating": 4.5,
+   "rating_count_text": "2.800",
+   "rating_count": 2800,
+   "page": 1
+  },
+  {
+   "rank": 34,
+   "asin": "B08M58SWB1",
+   "title": "NYX Professional Makeup The Brow Glue, Gel Trasparente per Sopracciglia Effetto Laminazione, Per Ciglia Scolpite dal Finish Naturale, Fino a 16 ore di Tenuta, 5 ml",
+   "price_text": "699€",
+   "price": 699.0,
+   "rating_text": "4,3 su 5 stelle",
+   "rating": 4.3,
+   "rating_count_text": "18.016",
+   "rating_count": 18016,
+   "page": 1
+  },
+  {
+   "rank": 35,
+   "asin": "B0759PFNP6",
+   "title": "Rilastil Xerolact Crema Mani Riparatrice, Trattamento Restitutivo, Nutriente e Protettiva con Burro di Karité per Pelli Sensibili, Molto Secche, Confezione da 30ml",
+   "price_text": "850€",
+   "price": 850.0,
+   "rating_text": "4,5 su 5 stelle",
+   "rating": 4.5,
+   "rating_count_text": "5.725",
+   "rating_count": 5725,
+   "page": 1
+  },
+  {
+   "rank": 36,
+   "asin": "B0038E8OOO",
+   "title": "Essence Longlasting - Matita occhi lunga tenuta, 0.28 g, Nero (01 Black Fever), 1 pezzo",
+   "price_text": "1,07 €",
+   "price": 1.07,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "22.177",
+   "rating_count": 22177,
+   "page": 1
+  },
+  {
+   "rank": 37,
+   "asin": "B0B55QPJNR",
+   "title": "Garnier Olia Tinta Capelli, Colorazione Permanente Senza Ammoniaca, Copre il 100% dei Capelli Bianchi, Con Oli di Fiore di Origine Naturale, Formula Vegana, Castano Scuro",
+   "price_text": "562€",
+   "price": 562.0,
+   "rating_text": "4,5 su 5 stelle",
+   "rating": 4.5,
+   "rating_count_text": "4.152",
+   "rating_count": 4152,
+   "page": 1
+  },
+  {
+   "rank": 38,
+   "asin": "B0FDKZ5Z6Z",
+   "title": "L'Oréal Paris Crema Viso Giorno Revitalift Laser, Per Tutti i Tipi di Pelle, Azione Antirughe e Anti-Età, Pelle più Soda e Tonica, Con Acido Ialuronico, Vitamina C e Pro-Retinolo, 50 ml",
+   "price_text": "8,19 €",
+   "price": 8.19,
+   "rating_text": "4,5 su 5 stelle",
+   "rating": 4.5,
+   "rating_count_text": "1.015",
+   "rating_count": 1015,
+   "page": 1
+  },
+  {
+   "rank": 39,
+   "asin": "B0BPXT3GBN",
+   "title": "medicube Triple Collagen Cream | Crema Idratante con Acido Ialuronico & Burro di Karité, Effetto Rassodante contro Segni Del Tempo,Skincare Coreana, 50ml",
+   "price_text": "3195€",
+   "price": 3195.0,
+   "rating_text": "4,6 su 5 stelle",
+   "rating": 4.6,
+   "rating_count_text": "13.555",
+   "rating_count": 13555,
+   "page": 1
+  },
+  {
+   "rank": 40,
+   "asin": "B004E65W36",
+   "title": "Mugler, Alien, Eau de Parfum Donna, Fragranza Ambrata Legnosa e Floreale | Gelsomino Sambac, Cashmeran e Ambra Bianca, Iconica Fragranza Ricaricabile, Solare, Misteriosa, Avvolgente",
+   "price_text": "9399€",
+   "price": 9399.0,
+   "rating_text": "4,6 su 5 stelle",
+   "rating": 4.6,
+   "rating_count_text": "11.362",
+   "rating_count": 11362,
+   "page": 1
+  },
+  {
+   "rank": 41,
+   "asin": "B0CZ5HLDK9",
+   "title": "NYX Professional Makeup Buttermelt Powder Blush fino a 12 ore, miscelazione senza cuciture, resistente allo sbiadimento e al trasferimento, con burro di karitè e mango, formula vegana, tonalità For",
+   "price_text": "7,70 €",
+   "price": 7.7,
+   "rating_text": "4,3 su 5 stelle",
+   "rating": 4.3,
+   "rating_count_text": "11.871",
+   "rating_count": 11871,
+   "page": 1
+  },
+  {
+   "rank": 42,
+   "asin": "B0BSHDHD47",
+   "title": "Lip Smacker, Assortimento Burrocacao Labbra, 6 Gusti Coca-Cola | Balsamo Labbra Idratante Profumato in Lattina da Collezione, Set Regalo Bambina",
+   "price_text": "8,11 €",
+   "price": 8.11,
+   "rating_text": "4,6 su 5 stelle",
+   "rating": 4.6,
+   "rating_count_text": "6.477",
+   "rating_count": 6477,
+   "page": 1
+  },
+  {
+   "rank": 43,
+   "asin": "B0G4D3TNBF",
+   "title": "L'Oréal Paris Glass Skin Maschera in Idrogel, Per Tutti i Tipi di Pelle, Pelle Luminosa e Radiosa, Risultati Istantanei, Trend Coreana, Con Acido Ialuronico e Centella Asiatica, Revitalift, 1x37gr",
+   "price_text": "907€",
+   "price": 907.0,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "2.226",
+   "rating_count": 2226,
+   "page": 1
+  },
+  {
+   "rank": 44,
+   "asin": "B074F18PKB",
+   "title": "Felce Azzurra - Bagnoschiuma Profumato Muschio Bianco, Bagno Schiuma Detergente Delicato Idratante per Pelle Morbida, Note Fiorite di Rosa e Bergamotto, Bagnodoccia Dermatologicamente Testato, 650 ml",
+   "price_text": "186€",
+   "price": 186.0,
+   "rating_text": "4,6 su 5 stelle",
+   "rating": 4.6,
+   "rating_count_text": "10.085",
+   "rating_count": 10085,
+   "page": 1
+  },
+  {
+   "rank": 45,
+   "asin": "B0151NW9EA",
+   "title": "Maybelline New York Mascara Ciglia Sensazionali, Volumizzante, Effetto Ventaglio sulle Ciglia, Intense Black, 9,5 ml",
+   "price_text": "5,53 €",
+   "price": 5.53,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "84.275",
+   "rating_count": 84275,
+   "page": 1
+  },
+  {
+   "rank": 46,
+   "asin": "B000VJXIVI",
+   "title": "Neutrogena Formula Norvegese Balsamo Labbra Stick con Blister, 4.8 g | Burrocacao protettivo e idratante, Per labbra secche e screpolate, Con Glicerina concentrata, Stick incolore e tascabile",
+   "price_text": "2,13 €",
+   "price": 2.13,
+   "rating_text": "4,6 su 5 stelle",
+   "rating": 4.6,
+   "rating_count_text": "9.537",
+   "rating_count": 9537,
+   "page": 1
+  },
+  {
+   "rank": 47,
+   "asin": "B07D395945",
+   "title": "Tangle Teezer Ultimate Detangler - Districa i capelli bagnati e asciutti - Anti-rottura e scioglinodi. Design con setole a doppio livello - Spazzola adatta a tutti i tipi di capelli - Rosa Cipria",
+   "price_text": "13,11 €",
+   "price": 13.11,
+   "rating_text": "4,6 su 5 stelle",
+   "rating": 4.6,
+   "rating_count_text": "80.126",
+   "rating_count": 80126,
+   "page": 1
+  },
+  {
+   "rank": 48,
+   "asin": "B09JCR23LP",
+   "title": "Fria K-Beauty Maschera Viso Giappone con estratto di Zenzero, Cannella e Pimpinella, Effetto Purificante e Sebo Equilibrante sulla Pelle, Dermatologicamente Testata, Confezione da 1 Maschera",
+   "price_text": "1,02 €",
+   "price": 1.02,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "1.711",
+   "rating_count": 1711,
+   "page": 1
+  },
+  {
+   "rank": 49,
+   "asin": "B0H3KJ25GN",
+   "title": "medicube Vita A Retinal Volume Booster Serum, with Volufiline, 4X-Retinoid | Retinal, Volufiline & 4X Retinoid Complex, Pore Refining & Firming for Visible Looks of Fine Lines, Wrinkles & Elasticity",
+   "price_text": "1254€",
+   "price": 1254.0,
+   "rating_text": "4,5 su 5 stelle",
+   "rating": 4.5,
+   "rating_count_text": "699",
+   "rating_count": 699,
+   "page": 1
+  },
+  {
+   "rank": 50,
+   "asin": "B07B4J4RW7",
+   "title": "WALTZ7 - Set di bombe da doccia, 16 pezzi con 8 fragranze, tavolette doccia per l’aromaterapia con oli essenziali naturali, set regalo benessere, marchio di qualità austriaca",
+   "price_text": "18,68 €",
+   "price": 18.68,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "9.315",
+   "rating_count": 9315,
+   "page": 1
+  },
+  {
+   "rank": 51,
+   "asin": "B0B8ZG7PR5",
+   "title": "essence JUICY BOMB shiny lipgloss 104 Poppin' Pomegranate | Lucidalabbra ultra brillante con profumo fruttato, Rugiadosa, Vegano, Texture non appiccicosa, 10 ml",
+   "price_text": "0,98 €",
+   "price": 0.98,
+   "rating_text": "4,5 su 5 stelle",
+   "rating": 4.5,
+   "rating_count_text": "7.314",
+   "rating_count": 7314,
+   "page": 2
+  },
+  {
+   "rank": 52,
+   "asin": "B00YBYMQN0",
+   "title": "Garnier SkinActive Acqua Micellare Tutto in 1, Per Pelli Sensibili, 100% del Trucco Rimosso, Pelle Detersa e Idratata per 12H, Senza Residui e Senza Risciacquo, Con Micelle e Glicerina, 400 ml",
+   "price_text": "2,80 €",
+   "price": 2.8,
+   "rating_text": "4,6 su 5 stelle",
+   "rating": 4.6,
+   "rating_count_text": "8.144",
+   "rating_count": 8144,
+   "page": 2
+  },
+  {
+   "rank": 53,
+   "asin": "B0CJ5GW8RY",
+   "title": "L'Oréal Paris Mascara Volumizzante, Ciglia a Ventaglio, Sguardo più Ampio, Adatto a Occhi Sensibili, Arricchito con 5% Stretchflex Complex, Senza Grumi, Panorama by Volume Million Lashes, Colore: Nero",
+   "price_text": "8,19 €",
+   "price": 8.19,
+   "rating_text": "4,3 su 5 stelle",
+   "rating": 4.3,
+   "rating_count_text": "14.979",
+   "rating_count": 14979,
+   "page": 2
+  },
+  {
+   "rank": 54,
+   "asin": "B0B7RQ46LD",
+   "title": "CeraVe Detergente Controllo Imperfezioni per Pelle Grassa Acneica ml | Azione – Acido Salicilico e Ridotte Con Purificante 236 Argilla Sana",
+   "price_text": "2806€",
+   "price": 2806.0,
+   "rating_text": "4,6 su 5 stelle",
+   "rating": 4.6,
+   "rating_count_text": "38.619",
+   "rating_count": 38619,
+   "page": 2
+  },
+  {
+   "rank": 55,
+   "asin": "B07DBS1RV9",
+   "title": "KIKO Milano 3D Hydra Lipgloss - Tonalità 17 Pearly Mauve | Idratante | Effetto Volume 3D | Non Appiccicoso | Applicatore Floccato | Lunga Tenuta",
+   "price_text": "9,79 €",
+   "price": 9.79,
+   "rating_text": "4,6 su 5 stelle",
+   "rating": 4.6,
+   "rating_count_text": "29.637",
+   "rating_count": 29637,
+   "page": 2
+  },
+  {
+   "rank": 56,
+   "asin": "B082WSYYCX",
+   "title": "Bellissima Imetec K9 2300 – Phon ionico 2300W con diffusore | 8 combinazioni aria/temperatura | Colpo aria fredda | Diffusore per ricci e concentratore inclusi",
+   "price_text": "24,34 €",
+   "price": 24.34,
+   "rating_text": "4,5 su 5 stelle",
+   "rating": 4.5,
+   "rating_count_text": "6.500",
+   "rating_count": 6500,
+   "page": 2
+  },
+  {
+   "rank": 57,
+   "asin": "B0F83N244B",
+   "title": "medicube PDRN Jelly to Foam Cleanser, Gentle Low pH Hydrating Cleanser | Detergente Viso Idratante Quotidiano con PDRN, Collagene e LHA Per Tutti I Tipi Di Pelle, Skincare coreana, 200 ml",
+   "price_text": "1290€",
+   "price": 1290.0,
+   "rating_text": "4,5 su 5 stelle",
+   "rating": 4.5,
+   "rating_count_text": "3.808",
+   "rating_count": 3808,
+   "page": 2
+  },
+  {
+   "rank": 58,
+   "asin": "B0CGJLC8G9",
+   "title": "La Roche Posay - Trattamento correttore viso anti-acne, combatte macchie, punti neri e imperfezioni, con effetto anti-ricaduta, con niacinamide, Effaclar Duo+M",
+   "price_text": "1639€",
+   "price": 1639.0,
+   "rating_text": "4,6 su 5 stelle",
+   "rating": 4.6,
+   "rating_count_text": "7.839",
+   "rating_count": 7839,
+   "page": 2
+  },
+  {
+   "rank": 59,
+   "asin": "B0FFF3757L",
+   "title": "medicube Multi Silicone Jelly Brush, Pore Brush & Face Mask Applicator | Pennello in Silicone 4-1 per Pulizia dei Pori, Applicazione Maschera Viso e Massaggio Facciale, Accessorio K-Beauty, 1 Pezzo",
+   "price_text": "1916€",
+   "price": 1916.0,
+   "rating_text": "4,6 su 5 stelle",
+   "rating": 4.6,
+   "rating_count_text": "2.707",
+   "rating_count": 2707,
+   "page": 2
+  },
+  {
+   "rank": 60,
+   "asin": "B08P4YPB8Q",
+   "title": "Maybelline New York Mascara Ciglia Sensazionali Sky High, Volume Intenso e Lunghezza Senza Limiti, Ciglia Leggere, Definisce, Incurva e Moltiplica, Volumizzante e Allungante, Nero, 7,2 ml",
+   "price_text": "9,75 €",
+   "price": 9.75,
+   "rating_text": "4,3 su 5 stelle",
+   "rating": 4.3,
+   "rating_count_text": "80.655",
+   "rating_count": 80655,
+   "page": 2
+  },
+  {
+   "rank": 61,
+   "asin": "B00M9B66BU",
+   "title": "Revlon Professional UniqOne Classic, Trattamento per Capelli Senza Risciaquo, All in One, Idrata, Protegge e Ripara (150ml)",
+   "price_text": "1390€",
+   "price": 1390.0,
+   "rating_text": "4,5 su 5 stelle",
+   "rating": 4.5,
+   "rating_count_text": "66.581",
+   "rating_count": 66581,
+   "page": 2
+  },
+  {
+   "rank": 62,
+   "asin": "B0CB6T1ZP6",
+   "title": "Wella Professionals Fusion Shampoo - Tecnologia Wella Professionals per capelli setosi - Shampoo professionale per capelli con aloe vera e vitamina E 250ml",
+   "price_text": "655€",
+   "price": 655.0,
+   "rating_text": "4,5 su 5 stelle",
+   "rating": 4.5,
+   "rating_count_text": "17.171",
+   "rating_count": 17171,
+   "page": 2
+  },
+  {
+   "rank": 63,
+   "asin": "B07W3VJQZD",
+   "title": "Bellissima Imetec GH18 1100 – Spazzola ad aria calda 5 in 1 | 5 accessori per styling liscio, onde e ricci | Spazzole rivestite in ceramica | Spazzola ad aria calda",
+   "price_text": "28,61 €",
+   "price": 28.61,
+   "rating_text": "4,2 su 5 stelle",
+   "rating": 4.2,
+   "rating_count_text": "15.792",
+   "rating_count": 15792,
+   "page": 2
+  },
+  {
+   "rank": 64,
+   "asin": "B0CBKDC7JY",
+   "title": "Rilastil Xerolact Olio Detergente Protettivo Pelli Secche, Special Price, 1000 ml",
+   "price_text": "1330€",
+   "price": 1330.0,
+   "rating_text": "4,7 su 5 stelle",
+   "rating": 4.7,
+   "rating_count_text": "1.123",
+   "rating_count": 1123,
+   "page": 2
+  },
+  {
+   "rank": 65,
+   "asin": "B0B2RM68G2",
+   "title": "BIODANCE Bio-Collagen Real Deep Mask, Maschera Viso Notturna in Idrogel, Idratante e Rimpolpante, Minimizza i Pori e Migliora l'Elasticità, K-Beauty Skincare Coreana | 4 Pezzi",
+   "price_text": "18,00 €",
+   "price": 18.0,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "51.922",
+   "rating_count": 51922,
+   "page": 2
+  },
+  {
+   "rank": 66,
+   "asin": "B071914GGL",
+   "title": "The Ordinary Glycolic Acid 7% Exfoliating Toner, Esfoliante Acido Glicolico, Tonico quotidiano illuminante e levigante per un tono della pelle più uniforme",
+   "price_text": "1220€",
+   "price": 1220.0,
+   "rating_text": "4,6 su 5 stelle",
+   "rating": 4.6,
+   "rating_count_text": "72.060",
+   "rating_count": 72060,
+   "page": 2
+  },
+  {
+   "rank": 67,
+   "asin": "B09ZYS9QFW",
+   "title": "WALTZ 7 bombe da doccia originali, 6 pezzi con 6 fragranze, qualità dall'Europa, pastiglie da doccia agli oli essenziali, piccolo regalo donna, uomo, set benessere per il relax",
+   "price_text": "10,01 €",
+   "price": 10.01,
+   "rating_text": "4,2 su 5 stelle",
+   "rating": 4.2,
+   "rating_count_text": "1.392",
+   "rating_count": 1392,
+   "page": 2
+  },
+  {
+   "rank": 68,
+   "asin": "B0FKGJYFC8",
+   "title": "Dr. Althea 345 crema sollievo, crema gel idratante con niacinamide e pantenolo per pelle sensibile, 50 ml",
+   "price_text": "1930€",
+   "price": 1930.0,
+   "rating_text": "4,5 su 5 stelle",
+   "rating": 4.5,
+   "rating_count_text": "9.160",
+   "rating_count": 9160,
+   "page": 2
+  },
+  {
+   "rank": 69,
+   "asin": "B0F19KSR54",
+   "title": "Fria Korean Beauty Kit Doppia Detersione: Burro Struccante Idratante + Mousse Detergente Delicata + Maschera Viso Purificante Giappone in Omaggio",
+   "price_text": "9,57 €",
+   "price": 9.57,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "377",
+   "rating_count": 377,
+   "page": 2
+  },
+  {
+   "rank": 70,
+   "asin": "B09YRRW3MM",
+   "title": "essence 8h MATTE comfort matita labbra lunga durata idratante (0,3 g) | Tenuta a lunga durata, Risultati immediati, Matita labbra, Finish opaco",
+   "price_text": "1,48 €",
+   "price": 1.48,
+   "rating_text": "4,5 su 5 stelle",
+   "rating": 4.5,
+   "rating_count_text": "4.051",
+   "rating_count": 4051,
+   "page": 2
+  },
+  {
+   "rank": 71,
+   "asin": "B0FK5KFVV3",
+   "title": "essence Lash PRINCESS false lash effect mascara burgundy | effetto ciglia finte, rosso, 12 ml, colore intenso, allungamento, volumizzante, definizione, occhio",
+   "price_text": "3,43 €",
+   "price": 3.43,
+   "rating_text": "4,3 su 5 stelle",
+   "rating": 4.3,
+   "rating_count_text": "40.186",
+   "rating_count": 40186,
+   "page": 2
+  },
+  {
+   "rank": 72,
+   "asin": "B07C5WZLWL",
+   "title": "Cera di Cupra, Crema Mani Nutriente Protettiva, Trattamento Quotidiano per le Mani, Nutre e Idrata la Pelle Donando Morbidezza e Comfort, Made in Italy, Dermatologicamente Testato, 75 ml",
+   "price_text": "1,11 €",
+   "price": 1.11,
+   "rating_text": "4,6 su 5 stelle",
+   "rating": 4.6,
+   "rating_count_text": "5.980",
+   "rating_count": 5980,
+   "page": 2
+  },
+  {
+   "rank": 73,
+   "asin": "B083JKPCFB",
+   "title": "Kérastase, Genesis, Siero Fortificante Anti-Caduta, Trattamento Senza Risciacquo, Per Capelli Fini & Indeboliti, Anti-Chute Fortifiant",
+   "price_text": "5500€",
+   "price": 5500.0,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "10.411",
+   "rating_count": 10411,
+   "page": 2
+  },
+  {
+   "rank": 74,
+   "asin": "B0FPCC599C",
+   "title": "medicube Body Peel Shot with Hypochlorous Acid | Siero Esfoliante Delicato Corpo, Esfolia Cellule Morte & Leviga Pelle Ruvida, Con Pantenolo per Pelle Liscia Idratata, 280ml",
+   "price_text": "1416€",
+   "price": 1416.0,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "4.290",
+   "rating_count": 4290,
+   "page": 2
+  },
+  {
+   "rank": 75,
+   "asin": "B08PDPK4B1",
+   "title": "Rimmel London ScandalEyes Exaggerate Eye Definer, Matita Occhi Automatica Waterproof a Lunga Durata dal Colore Intenso e Tratto Ultra Preciso, 001 Intense Black - 0.35g",
+   "price_text": "3,61 €",
+   "price": 3.61,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "14.783",
+   "rating_count": 14783,
+   "page": 2
+  },
+  {
+   "rank": 76,
+   "asin": "B0C94XL5T7",
+   "title": "Lip Smacker Coca Cola Collection, Balsamo Labbra aromatizzato alla Coca Cola, Idratante e Rinfrescante, Confezione Blister Singola",
+   "price_text": "0,98 €",
+   "price": 0.98,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "2.587",
+   "rating_count": 2587,
+   "page": 2
+  },
+  {
+   "rank": 77,
+   "asin": "B0FHBRTYQT",
+   "title": "Erborian - CC Crème alla Centella Asiatica - Crema Viso Illuminante ad Alta Definizione e Trucco - Protezione Solare SPF 30 - Cosmetica Coreana",
+   "price_text": "1790€",
+   "price": 1790.0,
+   "rating_text": "4,5 su 5 stelle",
+   "rating": 4.5,
+   "rating_count_text": "10.142",
+   "rating_count": 10142,
+   "page": 2
+  },
+  {
+   "rank": 78,
+   "asin": "B072C7JZ84",
+   "title": "Neutrogena Formula Norvegese Crema Mani Concentrata Profumata, 75 ml | Ripara, lenisce ed idrata 24h, Per mani secche, sensibili e screpolate, Con Glicerina e Vitamina E, Piacevole profumazione",
+   "price_text": "2,86 €",
+   "price": 2.86,
+   "rating_text": "4,7 su 5 stelle",
+   "rating": 4.7,
+   "rating_count_text": "2.181",
+   "rating_count": 2181,
+   "page": 2
+  },
+  {
+   "rank": 79,
+   "asin": "B0FXGC8H4K",
+   "title": "Garnier Vitamina C Fresh and Bright, Crema Sorbetto Idratante Anti-Macchie, Texture Fresca e Ultra Leggera, Con Niacinamide e Vitamina C, Formula Vegana, 85 ml",
+   "price_text": "4,17 €",
+   "price": 4.17,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "2.185",
+   "rating_count": 2185,
+   "page": 2
+  },
+  {
+   "rank": 80,
+   "asin": "B0C3PCJ6SD",
+   "title": "The Ordinary Salicylic Acid 2% Solution 30ml, Siero Acido Salicilico, Ad azione mirata per pelle soggetta a imperfezioni",
+   "price_text": "702€",
+   "price": 702.0,
+   "rating_text": "4,6 su 5 stelle",
+   "rating": 4.6,
+   "rating_count_text": "16.646",
+   "rating_count": 16646,
+   "page": 2
+  },
+  {
+   "rank": 81,
+   "asin": "B0C23HGXSZ",
+   "title": "Cetaphil Crema Idratante Viso e Corpo 450g + Emulsione Detergente 29ml",
+   "price_text": "1299€",
+   "price": 1299.0,
+   "rating_text": "4,6 su 5 stelle",
+   "rating": 4.6,
+   "rating_count_text": "1.547",
+   "rating_count": 1547,
+   "page": 2
+  },
+  {
+   "rank": 82,
+   "asin": "B07NZ2W5W3",
+   "title": "L'Oréal Paris, Crema Colorata Idratante e Uniformante, Con Vitamine B5 ed E, Pelle Idratata Fino a 24h, Con SPF 20, 03 Medium Light, 30 ml (l'imballaggio può variare)",
+   "price_text": "5,70 €",
+   "price": 5.7,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "3.910",
+   "rating_count": 3910,
+   "page": 2
+  },
+  {
+   "rank": 83,
+   "asin": "B0FYN8HM9V",
+   "title": "medicube Jelly Mist Serum with Kojic Acid Turmeric | Spray Viso e Siero 2 in 1, Vitamina C, Curcuma e Pantenolo per Idratazione e Effetto Lenitivo, Leggero e Rinfrescante, 60 ml",
+   "price_text": "899€",
+   "price": 899.0,
+   "rating_text": "4,6 su 5 stelle",
+   "rating": 4.6,
+   "rating_count_text": "4.446",
+   "rating_count": 4446,
+   "page": 2
+  },
+  {
+   "rank": 84,
+   "asin": "B0BZZJWGPQ",
+   "title": "Kérastase, Nutritive, Siero Notturno Nutriente, Per Capelli Secchi, Azione Rivitalizzante, Con Proteine di Origine Vegetale e Niacinamide, Siero Notturno 8h Magic Night Serum",
+   "price_text": "5126€",
+   "price": 5126.0,
+   "rating_text": "4,5 su 5 stelle",
+   "rating": 4.5,
+   "rating_count_text": "12.519",
+   "rating_count": 12519,
+   "page": 2
+  },
+  {
+   "rank": 85,
+   "asin": "B0CK4H9VLV",
+   "title": "KIKO Milano Everlasting Colour Precision Lip Liner - Tonalità 505 | Matita Automatica | Finish Mat | Temperino Integrato | Waterproof | Tratto Preciso",
+   "price_text": "5,43 €",
+   "price": 5.43,
+   "rating_text": "4,6 su 5 stelle",
+   "rating": 4.6,
+   "rating_count_text": "1.780",
+   "rating_count": 1780,
+   "page": 2
+  },
+  {
+   "rank": 86,
+   "asin": "B0742CVQW4",
+   "title": "Rimmel London ScandalEyes Kohl Kajal Matita Occhi, Waterproof, Nero (001 Black)",
+   "price_text": "3,39 €",
+   "price": 3.39,
+   "rating_text": "4,3 su 5 stelle",
+   "rating": 4.3,
+   "rating_count_text": "38.877",
+   "rating_count": 38877,
+   "page": 2
+  },
+  {
+   "rank": 87,
+   "asin": "B0DHKSF81K",
+   "title": "celimax - Pore + Dark Spot Brightening Cream, 35 ml | Niacinamide, acido tranesamico, crema TXA, perfezionamento dei pori, idratante, anti-macchie pigmentate per il viso",
+   "price_text": "12,46 €",
+   "price": 12.46,
+   "rating_text": "4,5 su 5 stelle",
+   "rating": 4.5,
+   "rating_count_text": "6.418",
+   "rating_count": 6418,
+   "page": 2
+  },
+  {
+   "rank": 88,
+   "asin": "B07C5T3DKW",
+   "title": "CeraVe Crema Contorno Occhi Riparatrice, Borse Ridotte e Occhiaie, 15 ml | Per un Contorno Occhi Idratato a Lungo, Per Tutti i Tipi di Pelle, Con Acido Ialuronico e Ceramidi",
+   "price_text": "2559€",
+   "price": 2559.0,
+   "rating_text": "4,3 su 5 stelle",
+   "rating": 4.3,
+   "rating_count_text": "47.537",
+   "rating_count": 47537,
+   "page": 2
+  },
+  {
+   "rank": 89,
+   "asin": "B0F2TQW9QD",
+   "title": "BIONOBLE Olio di Rosmarino Bio - Crescita Capelli, Pelle e Corpo - 50ml | 100% Naturale e Puro - Olio Rosmarino Capelli Crescita, Rosemary Oil for Hair Growth - Olio Corpo - Vetro, Pipetta, Pompa",
+   "price_text": "1398€",
+   "price": 1398.0,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "67.021",
+   "rating_count": 67021,
+   "page": 2
+  },
+  {
+   "rank": 90,
+   "asin": "B0BZT18Y7J",
+   "title": "KIKO Milano Long Lasting Eyeshadow Stick - Tonalità 14 Rosy Brown | Formato Stick | Cremoso | Olio di Argan | Tenuta 24 Ore | No Transfer",
+   "price_text": "7,40 €",
+   "price": 7.4,
+   "rating_text": "4,3 su 5 stelle",
+   "rating": 4.3,
+   "rating_count_text": "9.010",
+   "rating_count": 9010,
+   "page": 2
+  },
+  {
+   "rank": 91,
+   "asin": "B07C5XD33D",
+   "title": "Schiuma Detergente Viso 473ml con Ceramidi, Niacinamide e Acido Ialuronico - Ipoallergenica e Senza Profumo per una Pelle Pulita e Idratata",
+   "price_text": "3211€",
+   "price": 3211.0,
+   "rating_text": "4,7 su 5 stelle",
+   "rating": 4.7,
+   "rating_count_text": "66.304",
+   "rating_count": 66304,
+   "page": 2
+  },
+  {
+   "rank": 92,
+   "asin": "B077N513Z1",
+   "title": "Maybelline New York Tinta Labbra a Lunga Durata, Effetto Matte e Colore Intenso, Tenuta fino a 16 Ore, No Transfer e Senza Sbavature, SuperStay Matte Ink, Tonalità: Seductress (65), 5 ml",
+   "price_text": "1276€",
+   "price": 1276.0,
+   "rating_text": "4,5 su 5 stelle",
+   "rating": 4.5,
+   "rating_count_text": "157.362",
+   "rating_count": 157362,
+   "page": 2
+  },
+  {
+   "rank": 93,
+   "asin": "B0FPX87BRC",
+   "title": "L'Oréal Paris Telescopic Extensionist Mascara, Ciglia Lunghe e Definite per 24H, Curvatura impeccabile, Formula con Fibre Allunganti e Pigmenti Magnetici, Nero, 9,9 ml",
+   "price_text": "7,70 €",
+   "price": 7.7,
+   "rating_text": "4,3 su 5 stelle",
+   "rating": 4.3,
+   "rating_count_text": "2.594",
+   "rating_count": 2594,
+   "page": 2
+  },
+  {
+   "rank": 94,
+   "asin": "B07MSG1HPK",
+   "title": "La Roche-Posay Cicaplast Balsamo Labbra Barriera Riparatrice, 7,5 ml | Per Pelli a Tendenza Atopica, Nutre, Idrata e Ripristina la Pelle delle Labbra, Con Pantenolo e Lipidi",
+   "price_text": "729€",
+   "price": 729.0,
+   "rating_text": "4,6 su 5 stelle",
+   "rating": 4.6,
+   "rating_count_text": "9.413",
+   "rating_count": 9413,
+   "page": 2
+  },
+  {
+   "rank": 95,
+   "asin": "B0GLR3VWT3",
+   "title": "Sunsilk Kit Liscio Perfetto Set 4 Prodotti Capelli Lisci Anticrespo | Shampoo 250ml + 1 Minute WOW 180ml + Spray Termoprotettore 200ml + Olio Styling 75ml, Protezione Calore da Phon e Piastra",
+   "price_text": "1649€",
+   "price": 1649.0,
+   "rating_text": "4,5 su 5 stelle",
+   "rating": 4.5,
+   "rating_count_text": "90",
+   "rating_count": 90,
+   "page": 2
+  },
+  {
+   "rank": 96,
+   "asin": "B00T0C9XRK",
+   "title": "Essence - Máscara Lash Princess efecto Pestañas Postizas | Mascara volumizzante con scovolino conico in fibra, Cosmetica vegana senza profumo, 12 ml",
+   "price_text": "2,54 €",
+   "price": 2.54,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "375.608",
+   "rating_count": 375608,
+   "page": 2
+  },
+  {
+   "rank": 97,
+   "asin": "B01DIZK1PM",
+   "title": "Vishine Smalto Semipermente per Unghie in Gel UV LED Smalti per Unghie Colori per Soak Off Manicure e Pedicure 8ml 1pzs - Wine Red #1418",
+   "price_text": "4,09 €",
+   "price": 4.09,
+   "rating_text": "4,2 su 5 stelle",
+   "rating": 4.2,
+   "rating_count_text": "22.967",
+   "rating_count": 22967,
+   "page": 2
+  },
+  {
+   "rank": 98,
+   "asin": "B0HJ2CB95C",
+   "title": "SerlinoLab Crema Viso Notte Anti-Età Uomo, acido ialuronico e retinolo | Pelle più elastica meno rughe consigliata dai farmacisti 100% made in italy",
+   "price_text": "4999€",
+   "price": 4999.0,
+   "rating_text": "4,4 su 5 stelle",
+   "rating": 4.4,
+   "rating_count_text": "76",
+   "rating_count": 76,
+   "page": 2
+  },
+  {
+   "rank": 99,
+   "asin": "B00UYJHLFY",
+   "title": "Rimmel 60 Seconds Super Shine Smalto, Smalto asciugatura rapida, Colore vibrante, A lunga tenuta, 8 ml, 315 Queen of Tarts!",
+   "price_text": "200€",
+   "price": 200.0,
+   "rating_text": "4,2 su 5 stelle",
+   "rating": 4.2,
+   "rating_count_text": "62.121",
+   "rating_count": 62121,
+   "page": 2
+  },
+  {
+   "rank": 100,
+   "asin": "B003JSEGNC",
+   "title": "La Roche Posay Effaclar",
+   "price_text": "1946€",
+   "price": 1946.0,
+   "rating_text": "4,6 su 5 stelle",
+   "rating": 4.6,
+   "rating_count_text": "50.572",
+   "rating_count": 50572,
+   "page": 2
+  }
+ ],
+ "recs": [
+  {
+   "asin": "B0DGPSZVW3",
+   "rank": 1,
+   "page": 1
+  },
+  {
+   "asin": "B0DBF65JYY",
+   "rank": 2,
+   "page": 1
+  },
+  {
+   "asin": "B09V7Z4TJG",
+   "rank": 3,
+   "page": 1
+  },
+  {
+   "asin": "B0G38FGSKL",
+   "rank": 4,
+   "page": 1
+  },
+  {
+   "asin": "B0DFHQTDL2",
+   "rank": 5,
+   "page": 1
+  },
+  {
+   "asin": "B0GHMZXX8Y",
+   "rank": 6,
+   "page": 1
+  },
+  {
+   "asin": "B0D1G7XF9X",
+   "rank": 7,
+   "page": 1
+  },
+  {
+   "asin": "B0GCC2JV65",
+   "rank": 8,
+   "page": 1
+  },
+  {
+   "asin": "B08CFSS35N",
+   "rank": 9,
+   "page": 1
+  },
+  {
+   "asin": "B0DK4Y2YP3",
+   "rank": 10,
+   "page": 1
+  },
+  {
+   "asin": "B0DTKCN3Z4",
+   "rank": 11,
+   "page": 1
+  },
+  {
+   "asin": "B0DGTMR754",
+   "rank": 12,
+   "page": 1
+  },
+  {
+   "asin": "B0DWMSM6Y9",
+   "rank": 13,
+   "page": 1
+  },
+  {
+   "asin": "B017NHI25M",
+   "rank": 14,
+   "page": 1
+  },
+  {
+   "asin": "B00ST2GSRK",
+   "rank": 15,
+   "page": 1
+  },
+  {
+   "asin": "B0CGMBM6D4",
+   "rank": 16,
+   "page": 1
+  },
+  {
+   "asin": "B0G11L8F7C",
+   "rank": 17,
+   "page": 1
+  },
+  {
+   "asin": "B0007506U2",
+   "rank": 18,
+   "page": 1
+  },
+  {
+   "asin": "B00HAOP8UQ",
+   "rank": 19,
+   "page": 1
+  },
+  {
+   "asin": "B082XRRXZH",
+   "rank": 20,
+   "page": 1
+  },
+  {
+   "asin": "B001EYA1XM",
+   "rank": 21,
+   "page": 1
+  },
+  {
+   "asin": "B0CCYPDLCQ",
+   "rank": 22,
+   "page": 1
+  },
+  {
+   "asin": "B09C1B7BH5",
+   "rank": 23,
+   "page": 1
+  },
+  {
+   "asin": "B0GVQ6NYR3",
+   "rank": 24,
+   "page": 1
+  },
+  {
+   "asin": "B00KLXFUW4",
+   "rank": 25,
+   "page": 1
+  },
+  {
+   "asin": "B0BRMYHMS5",
+   "rank": 26,
+   "page": 1
+  },
+  {
+   "asin": "B0CQKGL28D",
+   "rank": 27,
+   "page": 1
+  },
+  {
+   "asin": "B002SSDHUW",
+   "rank": 28,
+   "page": 1
+  },
+  {
+   "asin": "B0FQC3MF3Q",
+   "rank": 29,
+   "page": 1
+  },
+  {
+   "asin": "B0CRSKLX2L",
+   "rank": 30,
+   "page": 1
+  },
+  {
+   "asin": "B07S9JFN7W",
+   "rank": 31,
+   "page": 1
+  },
+  {
+   "asin": "B00GSUCEJ6",
+   "rank": 32,
+   "page": 1
+  },
+  {
+   "asin": "B0CCYNPK3L",
+   "rank": 33,
+   "page": 1
+  },
+  {
+   "asin": "B08M58SWB1",
+   "rank": 34,
+   "page": 1
+  },
+  {
+   "asin": "B0759PFNP6",
+   "rank": 35,
+   "page": 1
+  },
+  {
+   "asin": "B0038E8OOO",
+   "rank": 36,
+   "page": 1
+  },
+  {
+   "asin": "B0B55QPJNR",
+   "rank": 37,
+   "page": 1
+  },
+  {
+   "asin": "B0FDKZ5Z6Z",
+   "rank": 38,
+   "page": 1
+  },
+  {
+   "asin": "B0BPXT3GBN",
+   "rank": 39,
+   "page": 1
+  },
+  {
+   "asin": "B004E65W36",
+   "rank": 40,
+   "page": 1
+  },
+  {
+   "asin": "B0CZ5HLDK9",
+   "rank": 41,
+   "page": 1
+  },
+  {
+   "asin": "B0BSHDHD47",
+   "rank": 42,
+   "page": 1
+  },
+  {
+   "asin": "B0G4D3TNBF",
+   "rank": 43,
+   "page": 1
+  },
+  {
+   "asin": "B074F18PKB",
+   "rank": 44,
+   "page": 1
+  },
+  {
+   "asin": "B0151NW9EA",
+   "rank": 45,
+   "page": 1
+  },
+  {
+   "asin": "B000VJXIVI",
+   "rank": 46,
+   "page": 1
+  },
+  {
+   "asin": "B07D395945",
+   "rank": 47,
+   "page": 1
+  },
+  {
+   "asin": "B09JCR23LP",
+   "rank": 48,
+   "page": 1
+  },
+  {
+   "asin": "B0H3KJ25GN",
+   "rank": 49,
+   "page": 1
+  },
+  {
+   "asin": "B07B4J4RW7",
+   "rank": 50,
+   "page": 1
+  },
+  {
+   "asin": "B0B8ZG7PR5",
+   "rank": 51,
+   "page": 2
+  },
+  {
+   "asin": "B00YBYMQN0",
+   "rank": 52,
+   "page": 2
+  },
+  {
+   "asin": "B0CJ5GW8RY",
+   "rank": 53,
+   "page": 2
+  },
+  {
+   "asin": "B0B7RQ46LD",
+   "rank": 54,
+   "page": 2
+  },
+  {
+   "asin": "B07DBS1RV9",
+   "rank": 55,
+   "page": 2
+  },
+  {
+   "asin": "B082WSYYCX",
+   "rank": 56,
+   "page": 2
+  },
+  {
+   "asin": "B0F83N244B",
+   "rank": 57,
+   "page": 2
+  },
+  {
+   "asin": "B0CGJLC8G9",
+   "rank": 58,
+   "page": 2
+  },
+  {
+   "asin": "B0FFF3757L",
+   "rank": 59,
+   "page": 2
+  },
+  {
+   "asin": "B08P4YPB8Q",
+   "rank": 60,
+   "page": 2
+  },
+  {
+   "asin": "B00M9B66BU",
+   "rank": 61,
+   "page": 2
+  },
+  {
+   "asin": "B0CB6T1ZP6",
+   "rank": 62,
+   "page": 2
+  },
+  {
+   "asin": "B07W3VJQZD",
+   "rank": 63,
+   "page": 2
+  },
+  {
+   "asin": "B0CBKDC7JY",
+   "rank": 64,
+   "page": 2
+  },
+  {
+   "asin": "B0B2RM68G2",
+   "rank": 65,
+   "page": 2
+  },
+  {
+   "asin": "B071914GGL",
+   "rank": 66,
+   "page": 2
+  },
+  {
+   "asin": "B09ZYS9QFW",
+   "rank": 67,
+   "page": 2
+  },
+  {
+   "asin": "B0FKGJYFC8",
+   "rank": 68,
+   "page": 2
+  },
+  {
+   "asin": "B0F19KSR54",
+   "rank": 69,
+   "page": 2
+  },
+  {
+   "asin": "B09YRRW3MM",
+   "rank": 70,
+   "page": 2
+  },
+  {
+   "asin": "B0FK5KFVV3",
+   "rank": 71,
+   "page": 2
+  },
+  {
+   "asin": "B07C5WZLWL",
+   "rank": 72,
+   "page": 2
+  },
+  {
+   "asin": "B083JKPCFB",
+   "rank": 73,
+   "page": 2
+  },
+  {
+   "asin": "B0FPCC599C",
+   "rank": 74,
+   "page": 2
+  },
+  {
+   "asin": "B08PDPK4B1",
+   "rank": 75,
+   "page": 2
+  },
+  {
+   "asin": "B0C94XL5T7",
+   "rank": 76,
+   "page": 2
+  },
+  {
+   "asin": "B0FHBRTYQT",
+   "rank": 77,
+   "page": 2
+  },
+  {
+   "asin": "B072C7JZ84",
+   "rank": 78,
+   "page": 2
+  },
+  {
+   "asin": "B0FXGC8H4K",
+   "rank": 79,
+   "page": 2
+  },
+  {
+   "asin": "B0C3PCJ6SD",
+   "rank": 80,
+   "page": 2
+  },
+  {
+   "asin": "B0C23HGXSZ",
+   "rank": 81,
+   "page": 2
+  },
+  {
+   "asin": "B07NZ2W5W3",
+   "rank": 82,
+   "page": 2
+  },
+  {
+   "asin": "B0FYN8HM9V",
+   "rank": 83,
+   "page": 2
+  },
+  {
+   "asin": "B0BZZJWGPQ",
+   "rank": 84,
+   "page": 2
+  },
+  {
+   "asin": "B0CK4H9VLV",
+   "rank": 85,
+   "page": 2
+  },
+  {
+   "asin": "B0742CVQW4",
+   "rank": 86,
+   "page": 2
+  },
+  {
+   "asin": "B0DHKSF81K",
+   "rank": 87,
+   "page": 2
+  },
+  {
+   "asin": "B07C5T3DKW",
+   "rank": 88,
+   "page": 2
+  },
+  {
+   "asin": "B0F2TQW9QD",
+   "rank": 89,
+   "page": 2
+  },
+  {
+   "asin": "B0BZT18Y7J",
+   "rank": 90,
+   "page": 2
+  },
+  {
+   "asin": "B07C5XD33D",
+   "rank": 91,
+   "page": 2
+  },
+  {
+   "asin": "B077N513Z1",
+   "rank": 92,
+   "page": 2
+  },
+  {
+   "asin": "B0FPX87BRC",
+   "rank": 93,
+   "page": 2
+  },
+  {
+   "asin": "B07MSG1HPK",
+   "rank": 94,
+   "page": 2
+  },
+  {
+   "asin": "B0GLR3VWT3",
+   "rank": 95,
+   "page": 2
+  },
+  {
+   "asin": "B00T0C9XRK",
+   "rank": 96,
+   "page": 2
+  },
+  {
+   "asin": "B01DIZK1PM",
+   "rank": 97,
+   "page": 2
+  },
+  {
+   "asin": "B0HJ2CB95C",
+   "rank": 98,
+   "page": 2
+  },
+  {
+   "asin": "B00UYJHLFY",
+   "rank": 99,
+   "page": 2
+  },
+  {
+   "asin": "B003JSEGNC",
+   "rank": 100,
+   "page": 2
+  }
+ ]
 }
