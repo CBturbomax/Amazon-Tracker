@@ -1466,6 +1466,14 @@
   "checked_at": "2026-09-28T10:46:16+09:00",
   "tries": 1
  },
+ "B00UYJHLFY": {
+  "brand": "Rimmel",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-21T14:22:26+09:00",
+  "tries": 1
+ },
  "B00VK5SG46": {
   "brand": "Burt's Bees",
   "source": "po-brand",
@@ -2498,6 +2506,14 @@
   "checked_at": "2026-11-14T15:10:28+09:00",
   "tries": 1
  },
+ "B07C5HVQSL": {
+  "brand": "spa luxetique",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-21T14:22:42+09:00",
+  "tries": 1
+ },
  "B07C5R51Q9": {
   "brand": "CeraVe",
   "source": "po-brand",
@@ -3099,6 +3115,14 @@
   "domain": "www.amazon.fr",
   "method": "playwright",
   "checked_at": "2026-12-10T23:33:44+09:00",
+  "tries": 1
+ },
+ "B07X62WVM4": {
+  "brand": "Cliganic",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-21T14:22:06+09:00",
   "tries": 1
  },
  "B07XD9DH43": {
@@ -3809,6 +3833,14 @@
   "domain": "www.amazon.fr",
   "method": "playwright",
   "checked_at": "2026-12-13T22:28:12+09:00",
+  "tries": 1
+ },
+ "B09231NL5H": {
+  "brand": "Bella Vita Luxury",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-21T14:23:19+09:00",
   "tries": 1
  },
  "B092R2MFBH": {
@@ -4853,6 +4885,14 @@
   "checked_at": "2026-11-30T17:09:10+09:00",
   "tries": 1
  },
+ "B0BT253KPS": {
+  "brand": "ZIMPLI",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-21T14:23:34+09:00",
+  "tries": 1
+ },
  "B0BT4TS9MY": {
   "brand": "Moon Terror",
   "source": "po-brand",
@@ -5201,6 +5241,11 @@
   "source": "po-brand",
   "domain": "www.amazon.co.uk",
   "method": "playwright"
+ },
+ "B0C9G33R77": {
+  "error": "captcha",
+  "checked_at": "2026-12-21T14:24:31+09:00",
+  "tries": 0
  },
  "B0CB6T1ZP6": {
   "brand": "Wella Professionals",
@@ -8540,6 +8585,14 @@
   "checked_at": "2026-11-29T16:22:57+09:00",
   "tries": 1
  },
+ "B0H6Y277D3": {
+  "brand": "SANCTUARY",
+  "source": "po-brand",
+  "domain": "www.amazon.co.uk",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-21T14:23:04+09:00",
+  "tries": 1
+ },
  "B0H6Y3Y4C4": {
   "checked_at": "2026-12-20T13:49:09+09:00",
   "tries": 1,
@@ -8618,6 +8671,11 @@
   "method": "playwright",
   "checked_at": "2026-12-13T22:15:20+09:00",
   "tries": 1
+ },
+ "B0HHDVKLCD": {
+  "error": "captcha",
+  "checked_at": "2026-12-21T14:24:16+09:00",
+  "tries": 0
  },
  "B0HJ2CB95C": {
   "brand": "SERLINOLAB",
