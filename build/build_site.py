@@ -5,6 +5,7 @@
 만드는 파일
 - docs/data/meta.json     마지막 수집 시각, 국가별 수집 성공/실패
 - docs/data/kbeauty.json  탭 1·2용: 날짜별 회사×국가 제품 수, 증감, 신규/이탈, 제품별 순위 추이
+- docs/data/beauty.json   뷰티사무라이 '아마존' 탭이 읽는 가벼운 파일 (아래 두 파일에서 추림)
 - docs/data/brands.json   브랜드 랭킹 탭: 시점·나라별 브랜드 진입 개수와 순위 (과거 캡처 + 자동 수집)
 
 모든 숫자는 여기서 원자료로 계산한다. 페이지는 고르고 그리기만 한다 (원칙 1·6).
@@ -19,6 +20,7 @@ import re
 import sys
 from pathlib import Path
 
+from build.beauty_tab import build_beauty_tab
 from build.brands import BrandResolver, build_brands, load_imported
 from scraper.brand_lookup import load_cache as load_asin_brands
 from scraper.brands import load_companies, match_company
@@ -246,6 +248,8 @@ def main(argv: list[str] | None = None) -> int:
     resolver = BrandResolver(aliases, load_asin_brands(args.data_dir))
     br = build_brands(snaps, load_imported(args.data_dir), resolver)
     write_json(args.out / "brands.json", {"generated_at": generated_at, **br})
+    write_json(args.out / "beauty.json", {"generated_at": generated_at, "collected_at": meta["last_collected_at"],
+                                          **build_beauty_tab(br, kb)})
     print(f"빌드 완료: {len(kb['dates'])}일, K뷰티 제품 {len(kb['products'])}개, "
           f"브랜드 랭킹 {len(br['points'])}개 시점·{len(br['series'])}개 브랜드 → {args.out}")
     return 0

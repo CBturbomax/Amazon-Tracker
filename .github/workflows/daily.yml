@@ -5,9 +5,10 @@ name: daily
 on:
   schedule:
     - cron: "7 0 * * *"
-    # 09:37 / 10:07 KST: collect only countries still incomplete today.
-    - cron: "37 0 * * *"
-    - cron: "7 1 * * *"
+    # 13:07 / 17:07 KST: collect only countries still incomplete today.
+    # 30분 간격이면 한 번 막힌 나라가 계속 막힌다. 횟수는 그대로 두고 간격만 4시간으로 넓혔다.
+    - cron: "7 4 * * *"
+    - cron: "7 8 * * *"
   workflow_dispatch:
     inputs:
       collect:

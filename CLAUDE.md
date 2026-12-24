@@ -1,8 +1,12 @@
 # CLAUDE.md — amazon-tracker
 
-아마존 베스트셀러를 매일 자동으로 수집해서 GitHub Pages 정적 사이트
-(https://cbturbomax.github.io/amazon-tracker)로 변화를 보여준다.
+아마존 베스트셀러를 매일 자동으로 수집해서 뷰티사무라이의 아마존 탭
+(https://cbturbomax.github.io/Beauty-Samurai/#amazon)에 변화를 보여준다.
 **알림 봇은 없다. 웹사이트가 유일한 출력이다.**
+
+> **2026-12-24 화면 합침 (사용자 결정)**: 이 저장소는 수집과 자료(`docs/data/*.json`) 배포만 한다.
+> 화면은 Beauty-Samurai 저장소의 `components/amazon-tracker.tsx`가 `docs/data/beauty.json`(`build/beauty_tab.py`)을 읽어 그린다.
+> 이 저장소의 `docs/index.html`은 그 탭으로 넘기기만 한다. 아래 "웹사이트"·"디자인" 절은 합치기 전 기록이다.
 
 - **레이어 1 (모니터링)**: 6개국 Beauty Top 100을 매일 수집해서
   (a) **브랜드 랭킹** — 모든 브랜드의 Top 100 진입 개수·순위 시계열, K뷰티 브랜드를 색으로 강조 (사이트 첫 탭, 사용자 레퍼런스 디자인)
@@ -236,3 +240,8 @@ python -m build.build_site                     # data/ → docs/data/*.json
 - 대응: `config/collect_runner.txt`에 `amazon-pc`를 쓰면 예약 수집이 사용자 PC 러너(라벨 amazon-pc)에서 돈다. `ubuntu-latest`(기본)면 GitHub 러너. 빌드만 하는 실행은 항상 GitHub 러너. PC 등록은 `tools/setup-runner-windows.ps1`(관리자 PowerShell, 토큰은 실행 시 입력).
 - 러너가 꺼져 있으면 작업이 대기열에 남는다(최대 24시간). 차단 우회(CAPTCHA 풀기·프록시 회전)는 하지 않는다.
 - 브랜드 랭킹 화면: 각 섹션은 그 섹션 자료가 정상인 날만 보여 준다(총합계=6개국 모두 정상, 국가=그 나라 정상). 제외 일수는 섹션 위에 표시하고 전체 CSV에는 모든 날과 수집 상태가 남는다.
+
+## 재시도 간격 (2026-12-24)
+
+- 가정용 회선(amazon-pc)에서도 유럽은 CAPTCHA로 막히는 날이 있다. 30분 간격 재시도는 연달아 막히는 일이 많아, 하루 3번은 그대로 두고 간격만 4시간(00:07·04:07·08:07 UTC, 실제 시작은 몇 시간 늦음)으로 넓혔다.
+- 뷰티사무라이 아마존 탭은 나라마다 마지막으로 온전히 받은 날의 제품 순위를 그 날짜와 함께 남긴다. 6개국 합계는 여섯 나라를 다 받은 날만 쓴다.
