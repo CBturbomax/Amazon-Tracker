@@ -1401,8 +1401,8 @@
  },
  "B00NU9MJYS": {
   "error": "no_brand",
-  "checked_at": "2026-12-24T15:20:03+09:00",
-  "tries": 1
+  "checked_at": "2026-12-25T14:46:36+09:00",
+  "tries": 2
  },
  "B00PBX3L7K": {
   "brand": "COSRX",
@@ -2389,6 +2389,14 @@
   "checked_at": "2026-12-07T08:56:37+09:00",
   "tries": 1
  },
+ "B0742DXFDD": {
+  "brand": "Rimmel London",
+  "source": "po-brand",
+  "domain": "www.amazon.it",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-25T14:47:36+09:00",
+  "tries": 1
+ },
  "B0748GK317": {
   "brand": "WONDERBOX",
   "source": "po-brand",
@@ -2837,6 +2845,14 @@
   "source": "po-brand",
   "domain": "www.amazon.com",
   "checked_at": "2026-09-28T10:39:34+09:00",
+  "tries": 1
+ },
+ "B07GXRJK52": {
+  "brand": "Balance Active Formula",
+  "source": "po-brand",
+  "domain": "www.amazon.co.uk",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-25T14:47:13+09:00",
   "tries": 1
  },
  "B07H349CVV": {
@@ -3721,6 +3737,14 @@
   "checked_at": "2026-09-28T10:33:33+09:00",
   "tries": 1
  },
+ "B08HTG8968": {
+  "brand": "GUESS",
+  "source": "byline",
+  "domain": "www.amazon.com",
+  "method": "playwright",
+  "checked_at": "2026-12-25T14:48:23+09:00",
+  "tries": 1
+ },
  "B08HYW2MKG": {
   "brand": "beetles Gel Polish",
   "source": "po-brand",
@@ -4227,8 +4251,8 @@
   "tries": 1
  },
  "B098SRZ72Z": {
-  "error": "no_brand",
-  "checked_at": "2026-12-24T15:20:47+09:00",
+  "error": "captcha",
+  "checked_at": "2026-12-25T14:48:59+09:00",
   "tries": 1
  },
  "B0996HN6Q9": {
@@ -5697,6 +5721,11 @@
   "checked_at": "2026-12-09T20:22:09+09:00",
   "tries": 1
  },
+ "B0C8TPTWQ1": {
+  "error": "captcha",
+  "checked_at": "2026-12-25T14:48:42+09:00",
+  "tries": 0
+ },
  "B0C94XL5T7": {
   "brand": "Lip Smacker",
   "source": "po-brand",
@@ -5894,6 +5923,14 @@
   "domain": "www.amazon.it",
   "method": "playwright",
   "checked_at": "2026-12-07T08:51:30+09:00",
+  "tries": 1
+ },
+ "B0CGJH56XH": {
+  "brand": "Rimmel",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-25T14:47:52+09:00",
   "tries": 1
  },
  "B0CGJLC8G9": {
@@ -7739,6 +7776,14 @@
   "domain": "www.amazon.it",
   "method": "curl_cffi",
   "checked_at": "2026-12-07T17:04:05+09:00",
+  "tries": 1
+ },
+ "B0F79XWF8H": {
+  "brand": "PHILIPS",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-25T14:46:53+09:00",
   "tries": 1
  },
  "B0F83N244B": {
