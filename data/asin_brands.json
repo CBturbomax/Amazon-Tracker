@@ -3304,6 +3304,14 @@
   "checked_at": "2026-12-23T14:57:10+09:00",
   "tries": 1
  },
+ "B07WC864KV": {
+  "brand": "Afnan",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-28T15:02:44+09:00",
+  "tries": 1
+ },
  "B07WQHPFNN": {
   "brand": "Bulldog Skincare for Men",
   "source": "po-brand",
@@ -4263,7 +4271,7 @@
  },
  "B098SRZ72Z": {
   "error": "captcha",
-  "checked_at": "2026-12-26T14:42:53+09:00",
+  "checked_at": "2026-12-28T15:04:28+09:00",
   "tries": 1
  },
  "B0996HN6Q9": {
@@ -5105,6 +5113,14 @@
   "checked_at": "2026-12-09T20:12:18+09:00",
   "tries": 1
  },
+ "B0BLTC97QG": {
+  "brand": "Billie Eilish",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-28T15:02:29+09:00",
+  "tries": 1
+ },
  "B0BLXZ4YBJ": {
   "brand": "YANIBEST",
   "source": "byline",
@@ -5360,9 +5376,9 @@
   "tries": 1
  },
  "B0BV35TW2Z": {
-  "error": "captcha",
-  "checked_at": "2026-12-27T14:32:52+09:00",
-  "tries": 0
+  "error": "no_brand",
+  "checked_at": "2026-12-28T15:03:05+09:00",
+  "tries": 1
  },
  "B0BVC256Q1": {
   "brand": "Kitsch",
@@ -5420,9 +5436,12 @@
   "tries": 1
  },
  "B0BX2GZ2G4": {
-  "error": "captcha",
-  "checked_at": "2026-12-27T14:33:07+09:00",
-  "tries": 0
+  "checked_at": "2026-12-28T15:03:26+09:00",
+  "tries": 1,
+  "brand": "AliLeader",
+  "source": "byline",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi"
  },
  "B0BX2TZZWG": {
   "brand": "Tree Hut",
@@ -5752,7 +5771,7 @@
  },
  "B0C8TPTWQ1": {
   "error": "captcha",
-  "checked_at": "2026-12-26T14:42:36+09:00",
+  "checked_at": "2026-12-28T15:04:07+09:00",
   "tries": 0
  },
  "B0C94XL5T7": {
