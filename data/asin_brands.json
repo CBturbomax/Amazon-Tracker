@@ -724,6 +724,14 @@
   "checked_at": "2026-09-28T10:42:56+09:00",
   "tries": 1
  },
+ "B004ZWNKFQ": {
+  "brand": "Femfresh",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-29T15:57:30+09:00",
+  "tries": 1
+ },
  "B0054LHI5A": {
   "brand": "Burt's Bees",
   "source": "po-brand",
@@ -4271,7 +4279,7 @@
  },
  "B098SRZ72Z": {
   "error": "captcha",
-  "checked_at": "2026-12-28T15:04:28+09:00",
+  "checked_at": "2026-12-29T15:59:15+09:00",
   "tries": 1
  },
  "B0996HN6Q9": {
@@ -5377,8 +5385,8 @@
  },
  "B0BV35TW2Z": {
   "error": "no_brand",
-  "checked_at": "2026-12-28T15:03:05+09:00",
-  "tries": 1
+  "checked_at": "2026-12-29T15:58:22+09:00",
+  "tries": 2
  },
  "B0BVC256Q1": {
   "brand": "Kitsch",
@@ -5771,7 +5779,7 @@
  },
  "B0C8TPTWQ1": {
   "error": "captcha",
-  "checked_at": "2026-12-28T15:04:07+09:00",
+  "checked_at": "2026-12-29T15:58:57+09:00",
   "tries": 0
  },
  "B0C94XL5T7": {
@@ -6921,6 +6929,14 @@
   "checked_at": "2026-12-13T22:27:01+09:00",
   "tries": 1
  },
+ "B0D8LC78FK": {
+  "brand": "Method",
+  "source": "po-brand",
+  "domain": "www.amazon.co.uk",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-29T15:57:44+09:00",
+  "tries": 1
+ },
  "B0D987NJV6": {
   "brand": "Agocap",
   "source": "po-brand",
@@ -7912,6 +7928,14 @@
   "domain": "www.amazon.com",
   "method": "curl_cffi",
   "checked_at": "2026-12-19T13:58:54+09:00",
+  "tries": 1
+ },
+ "B0FBTRMZLJ": {
+  "brand": "JODSONE",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-29T15:58:05+09:00",
   "tries": 1
  },
  "B0FC5TQ7Y8": {
