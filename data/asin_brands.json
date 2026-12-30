@@ -1895,6 +1895,11 @@
   "checked_at": "2026-12-09T20:15:41+09:00",
   "tries": 1
  },
+ "B018FZNQ4I": {
+  "error": "captcha",
+  "checked_at": "2026-12-30T15:01:41+09:00",
+  "tries": 0
+ },
  "B019W17SXO": {
   "brand": "L'Oreal Paris",
   "source": "po-brand",
@@ -3755,6 +3760,14 @@
   "domain": "www.amazon.com",
   "method": "playwright",
   "checked_at": "2026-12-13T22:24:38+09:00",
+  "tries": 1
+ },
+ "B08GSTPT8Y": {
+  "brand": "AOA STUDIO",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2026-12-30T15:00:54+09:00",
   "tries": 1
  },
  "B08H3JPH74": {
@@ -6020,6 +6033,11 @@
   "method": "playwright",
   "checked_at": "2026-12-22T15:42:10+09:00",
   "tries": 1
+ },
+ "B0CHB8NXYP": {
+  "error": "captcha",
+  "checked_at": "2026-12-30T15:01:29+09:00",
+  "tries": 0
  },
  "B0CHMDT2FM": {
   "brand": "BLRIET",
