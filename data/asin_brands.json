@@ -166,9 +166,12 @@
   "tries": 1
  },
  "B000Q6KKSA": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:51:12+09:00",
-  "tries": 1
+  "checked_at": "2027-01-02T15:03:17+09:00",
+  "tries": 2,
+  "brand": "Calvin Klein",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi"
  },
  "B000SDQ224": {
   "brand": "Eylure",
@@ -839,6 +842,14 @@
   "checked_at": "2026-11-30T17:07:48+09:00",
   "tries": 1
  },
+ "B006WZ9YI6": {
+  "brand": "Rimmel",
+  "source": "byline",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T15:08:09+09:00",
+  "tries": 1
+ },
  "B006Z79SBE": {
   "brand": "URBAN DECAY",
   "source": "po-brand",
@@ -1420,6 +1431,14 @@
   "checked_at": "2026-12-23T15:02:40+09:00",
   "tries": 1
  },
+ "B00N9506RA": {
+  "brand": "Olivia Garden",
+  "source": "byline",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T15:07:16+09:00",
+  "tries": 1
+ },
  "B00NIAHX86": {
   "brand": "TRESemmé",
   "source": "po-brand",
@@ -1552,9 +1571,12 @@
   "tries": 1
  },
  "B00STBW4R4": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:41:52+09:00",
-  "tries": 1
+  "checked_at": "2027-01-02T14:58:45+09:00",
+  "tries": 2,
+  "brand": "L'Oreal Men Expert",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi"
  },
  "B00SXKWB42": {
   "brand": "L'Oreal Paris",
@@ -1718,13 +1740,27 @@
   "tries": 1
  },
  "B00X9W8Y18": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:48:22+09:00",
-  "tries": 1
+  "checked_at": "2027-01-02T15:03:35+09:00",
+  "tries": 2,
+  "brand": "L'Oreal Men Expert",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi"
  },
  "B00X9WCH9S": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:42:56+09:00",
+  "checked_at": "2027-01-02T14:59:28+09:00",
+  "tries": 2,
+  "brand": "L'Oreal Paris",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi"
+ },
+ "B00X9WY1II": {
+  "brand": "L'Oreal Paris",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T15:07:32+09:00",
   "tries": 1
  },
  "B00XAFFABQ": {
@@ -2272,9 +2308,12 @@
   "tries": 1
  },
  "B01MDOJGDK": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:49:16+09:00",
-  "tries": 1
+  "checked_at": "2027-01-02T15:03:53+09:00",
+  "tries": 2,
+  "brand": "Neutrogena",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi"
  },
  "B01MDTVZTZ": {
   "error": "no_brand",
@@ -2282,9 +2321,12 @@
   "tries": 3
  },
  "B01MF9YDQN": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:47:48+09:00",
-  "tries": 1
+  "checked_at": "2027-01-02T15:02:35+09:00",
+  "tries": 2,
+  "brand": "Neutrogena",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi"
  },
  "B01MRH7MR4": {
   "brand": "Burt's Bees",
@@ -2405,6 +2447,14 @@
   "checked_at": "2026-10-08T15:03:39+09:00",
   "tries": 1
  },
+ "B06XDS7J69": {
+  "brand": "L'Oreal Paris",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T15:11:50+09:00",
+  "tries": 1
+ },
  "B06XGH5HLZ": {
   "brand": "Maybelline",
   "source": "po-brand",
@@ -2459,6 +2509,14 @@
   "domain": "www.amazon.com",
   "method": "playwright",
   "checked_at": "2026-12-10T23:30:45+09:00",
+  "tries": 1
+ },
+ "B06Y5P4Z5M": {
+  "brand": "Lancaster",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T15:04:28+09:00",
   "tries": 1
  },
  "B071914GGL": {
@@ -2851,6 +2909,14 @@
   "checked_at": "2026-11-14T15:10:28+09:00",
   "tries": 1
  },
+ "B07BYNMFJR": {
+  "brand": "L'ORÉAL",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T15:09:23+09:00",
+  "tries": 1
+ },
  "B07C5HVQSL": {
   "brand": "spa luxetique",
   "source": "po-brand",
@@ -2956,8 +3022,8 @@
  },
  "B07CYSL86Y": {
   "error": "no_brand",
-  "checked_at": "2027-01-01T15:37:02+09:00",
-  "tries": 2
+  "checked_at": "2027-01-02T14:55:28+09:00",
+  "tries": 3
  },
  "B07CZL6Z7Z": {
   "brand": "wet n wild",
@@ -3031,12 +3097,28 @@
   "checked_at": "2026-10-08T15:00:08+09:00",
   "tries": 1
  },
+ "B07FF3D7YB": {
+  "brand": "Garnier",
+  "source": "po-brand",
+  "domain": "www.amazon.it",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T14:54:32+09:00",
+  "tries": 1
+ },
  "B07FTXBNVL": {
   "brand": "Real Techniques",
   "source": "po-brand",
   "domain": "www.amazon.com",
   "method": "playwright",
   "checked_at": "2026-11-29T16:16:56+09:00",
+  "tries": 1
+ },
+ "B07G56NP3M": {
+  "brand": "KHADI",
+  "source": "byline",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T15:06:41+09:00",
   "tries": 1
  },
  "B07GB3NVN1": {
@@ -3147,9 +3229,12 @@
   "tries": 1
  },
  "B07KXVYL62": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:47:17+09:00",
-  "tries": 1
+  "checked_at": "2027-01-02T15:01:21+09:00",
+  "tries": 2,
+  "brand": "Heliocare",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi"
  },
  "B07L1PHSY9": {
   "brand": "Differin",
@@ -3159,9 +3244,12 @@
   "tries": 1
  },
  "B07L41H7SN": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:45:07+09:00",
-  "tries": 1
+  "checked_at": "2027-01-02T15:01:01+09:00",
+  "tries": 2,
+  "brand": "Eucerin",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi"
  },
  "B07L5QGF38": {
   "brand": "CLEVERFY",
@@ -3382,9 +3470,12 @@
   "tries": 1
  },
  "B07SBS14T3": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:46:09+09:00",
-  "tries": 1
+  "checked_at": "2027-01-02T15:00:38+09:00",
+  "tries": 2,
+  "brand": "Garnier",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi"
  },
  "B07SCZTBBC": {
   "brand": "Salt Of the Earth",
@@ -3667,9 +3758,12 @@
   "tries": 1
  },
  "B07ZRR8LJF": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:41:03+09:00",
-  "tries": 1
+  "checked_at": "2027-01-02T14:57:03+09:00",
+  "tries": 2,
+  "brand": "Cecotec",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi"
  },
  "B081FFRGZB": {
   "brand": "Softsoap",
@@ -3965,6 +4059,14 @@
   "checked_at": "2026-12-08T19:54:00+09:00",
   "tries": 1
  },
+ "B089BNVYKW": {
+  "brand": "Just for men",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T15:04:45+09:00",
+  "tries": 1
+ },
  "B089QQBDPD": {
   "brand": "Acnecide",
   "source": "po-brand",
@@ -3974,9 +4076,12 @@
   "tries": 1
  },
  "B08B21PRLM": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:49:31+09:00",
-  "tries": 1
+  "checked_at": "2027-01-02T15:02:56+09:00",
+  "tries": 2,
+  "brand": "L'Oréal Paris",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi"
  },
  "B08B5WL7VD": {
   "brand": "ManCave",
@@ -4183,6 +4288,14 @@
   "checked_at": "2026-12-02T01:10:27+09:00",
   "tries": 1
  },
+ "B08LVXG2V1": {
+  "brand": "BELLISSIMA",
+  "source": "byline",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T15:05:04+09:00",
+  "tries": 1
+ },
  "B08M4GF2QW": {
   "brand": "Luxéol",
   "source": "po-brand",
@@ -4309,6 +4422,14 @@
   "domain": "www.amazon.it",
   "method": "playwright",
   "checked_at": "2026-12-08T20:04:40+09:00",
+  "tries": 1
+ },
+ "B08R9NZ65K": {
+  "brand": "AXE",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T15:04:06+09:00",
   "tries": 1
  },
  "B08SNSSTPZ": {
@@ -4475,9 +4596,12 @@
   "tries": 1
  },
  "B0921CWGM3": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:42:05+09:00",
-  "tries": 1
+  "checked_at": "2027-01-02T14:58:04+09:00",
+  "tries": 2,
+  "brand": "Olivia Garden",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi"
  },
  "B09231NL5H": {
   "brand": "Bella Vita Luxury",
@@ -4525,9 +4649,12 @@
   "method": "playwright"
  },
  "B094TYNC9T": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:44:38+09:00",
-  "tries": 1
+  "checked_at": "2027-01-02T15:00:22+09:00",
+  "tries": 2,
+  "brand": "L'Oreal Paris",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi"
  },
  "B09541P9WH": {
   "brand": "Amazon Essentials",
@@ -4573,6 +4700,14 @@
   "domain": "www.amazon.com",
   "method": "curl_cffi",
   "checked_at": "2026-12-20T13:48:29+09:00",
+  "tries": 1
+ },
+ "B09697WX16": {
+  "brand": "Just for men",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T15:06:26+09:00",
   "tries": 1
  },
  "B096YCW214": {
@@ -4621,6 +4756,14 @@
   "domain": "www.amazon.com",
   "method": "curl_cffi",
   "checked_at": "2027-01-01T15:39:52+09:00",
+  "tries": 1
+ },
+ "B097WL6QWT": {
+  "brand": "L'Oreal Paris",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T15:11:13+09:00",
   "tries": 1
  },
  "B097YXF931": {
@@ -4876,9 +5019,12 @@
   "tries": 1
  },
  "B09NQGG934": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:51:50+09:00",
-  "tries": 1
+  "checked_at": "2027-01-02T15:06:07+09:00",
+  "tries": 2,
+  "brand": "MAYBELLINE",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi"
  },
  "B09NQH1P4S": {
   "brand": "MAYBELLINE",
@@ -5166,9 +5312,12 @@
   "tries": 1
  },
  "B0B2912ZZ5": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:43:46+09:00",
-  "tries": 1
+  "checked_at": "2027-01-02T15:00:00+09:00",
+  "tries": 2,
+  "brand": "IROHA NATURE",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi"
  },
  "B0B2RM68G2": {
   "brand": "BIODANCE",
@@ -5199,6 +5348,11 @@
   "domain": "www.amazon.it",
   "method": "playwright",
   "checked_at": "2026-12-02T01:09:16+09:00",
+  "tries": 1
+ },
+ "B0B5DYY1HQ": {
+  "error": "no_brand",
+  "checked_at": "2027-01-02T14:54:48+09:00",
   "tries": 1
  },
  "B0B5MG6PHQ": {
@@ -5666,13 +5820,27 @@
   "tries": 1
  },
  "B0BPZT9BLL": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:43:32+09:00",
-  "tries": 1
+  "checked_at": "2027-01-02T14:59:44+09:00",
+  "tries": 2,
+  "brand": "Cecotec",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi"
  },
  "B0BQ19Y53N": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:48:41+09:00",
+  "checked_at": "2027-01-02T15:02:14+09:00",
+  "tries": 2,
+  "brand": "Cecotec",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi"
+ },
+ "B0BQ28V9FV": {
+  "brand": "Cecotec",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T14:56:46+09:00",
   "tries": 1
  },
  "B0BQ6TBD3Z": {
@@ -5697,6 +5865,14 @@
   "domain": "www.amazon.co.uk",
   "method": "playwright",
   "checked_at": "2026-10-14T13:47:20+09:00",
+  "tries": 1
+ },
+ "B0BRCRKBCK": {
+  "brand": "L'Oreal Paris",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T15:07:53+09:00",
   "tries": 1
  },
  "B0BRL5M6F9": {
@@ -6069,6 +6245,14 @@
   "domain": "www.amazon.com",
   "method": "curl_cffi",
   "checked_at": "2026-12-07T16:57:23+09:00",
+  "tries": 1
+ },
+ "B0C37HPN5F": {
+  "brand": "Catrice Cosmetics",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T15:06:59+09:00",
   "tries": 1
  },
  "B0C3H3NF1J": {
@@ -6495,9 +6679,12 @@
   "tries": 1
  },
  "B0CDHCWD7M": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:36:42+09:00",
-  "tries": 1
+  "checked_at": "2027-01-02T14:55:07+09:00",
+  "tries": 2,
+  "brand": "Garnier",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "curl_cffi"
  },
  "B0CDQFVY1J": {
   "brand": "Norelco",
@@ -6834,9 +7021,12 @@
   "tries": 1
  },
  "B0CQ2RYSRZ": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:37:39+09:00",
-  "tries": 1
+  "checked_at": "2027-01-02T14:56:10+09:00",
+  "tries": 2,
+  "brand": "Garnier",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "curl_cffi"
  },
  "B0CQ2S1T9Q": {
   "brand": "Garnier",
@@ -7151,9 +7341,12 @@
   "tries": 1
  },
  "B0CYQ32KBN": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:36:07+09:00",
-  "tries": 2
+  "checked_at": "2027-01-02T14:54:16+09:00",
+  "tries": 3,
+  "brand": "ghd",
+  "source": "po-brand",
+  "domain": "www.amazon.it",
+  "method": "curl_cffi"
  },
  "B0CZ3WQRP7": {
   "brand": "La Roche-Posay",
@@ -7490,9 +7683,12 @@
   "tries": 1
  },
  "B0D79G6RDY": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:38:12+09:00",
-  "tries": 1
+  "checked_at": "2027-01-02T15:05:24+09:00",
+  "tries": 2,
+  "brand": "Cecotec",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi"
  },
  "B0D7PDGQXL": {
   "brand": "COKTAK",
@@ -7621,6 +7817,22 @@
   "checked_at": "2026-10-19T13:31:38+09:00",
   "tries": 1
  },
+ "B0DC72VG9Q": {
+  "brand": "PHILIPS",
+  "source": "byline",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T15:12:11+09:00",
+  "tries": 1
+ },
+ "B0DCFP3Z14": {
+  "brand": "PHILIPS",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T15:10:50+09:00",
+  "tries": 1
+ },
  "B0DCL275RK": {
   "brand": "Carpe",
   "source": "po-brand",
@@ -7694,8 +7906,8 @@
  },
  "B0DFMGBZ9Z": {
   "error": "no_brand",
-  "checked_at": "2027-01-01T15:35:29+09:00",
-  "tries": 1
+  "checked_at": "2027-01-02T14:53:55+09:00",
+  "tries": 2
  },
  "B0DFRL3GHB": {
   "brand": "EADEM",
@@ -7989,9 +8201,12 @@
   "tries": 1
  },
  "B0DN1S758K": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:37:20+09:00",
-  "tries": 1
+  "checked_at": "2027-01-02T14:55:49+09:00",
+  "tries": 2,
+  "brand": "Pantene",
+  "source": "po-brand",
+  "domain": "www.amazon.fr",
+  "method": "curl_cffi"
  },
  "B0DNG295SL": {
   "brand": "Cecotec",
@@ -8159,6 +8374,14 @@
   "checked_at": "2026-10-14T13:44:42+09:00",
   "tries": 1
  },
+ "B0DQWQJ1MY": {
+  "brand": "Braun",
+  "source": "byline",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T15:11:35+09:00",
+  "tries": 1
+ },
  "B0DQWSW8QB": {
   "brand": "wavytalk",
   "source": "po-brand",
@@ -8255,9 +8478,12 @@
   "tries": 1
  },
  "B0DWFSJ9Y4": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:41:38+09:00",
-  "tries": 1
+  "checked_at": "2027-01-02T14:57:25+09:00",
+  "tries": 2,
+  "brand": "L'Oreal Paris",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi"
  },
  "B0DWMSM6Y9": {
   "brand": "medicube",
@@ -8281,6 +8507,14 @@
   "domain": "www.amazon.fr",
   "method": "playwright",
   "checked_at": "2026-12-09T20:14:17+09:00",
+  "tries": 1
+ },
+ "B0DXLBZF4Q": {
+  "brand": "PHILIPS",
+  "source": "po-brand",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T15:10:33+09:00",
   "tries": 1
  },
  "B0DXTLWVBL": {
@@ -8532,6 +8766,14 @@
   "domain": "www.amazon.com",
   "method": "playwright",
   "checked_at": "2026-12-02T01:11:56+09:00",
+  "tries": 1
+ },
+ "B0F84455ZV": {
+  "brand": "Cecotec",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T14:58:24+09:00",
   "tries": 1
  },
  "B0F8HHJG25": {
@@ -8886,6 +9128,14 @@
   "checked_at": "2026-10-08T14:55:57+09:00",
   "tries": 1
  },
+ "B0FJLNLKSJ": {
+  "brand": "d'alba Piedmont",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T15:10:04+09:00",
+  "tries": 1
+ },
  "B0FJM24KXM": {
   "brand": "PHILIPS",
   "source": "po-brand",
@@ -8900,6 +9150,14 @@
   "domain": "www.amazon.com",
   "method": "curl_cffi",
   "checked_at": "2027-01-01T15:44:21+09:00",
+  "tries": 1
+ },
+ "B0FJM3ZVLJ": {
+  "brand": "PHILIPS",
+  "source": "byline",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T15:10:21+09:00",
   "tries": 1
  },
  "B0FJSNWNLW": {
@@ -8999,14 +9257,28 @@
   "method": "playwright"
  },
  "B0FKT4NWH9": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:40:11+09:00",
+  "checked_at": "2027-01-02T14:57:46+09:00",
+  "tries": 2,
+  "brand": "Cecotec",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi"
+ },
+ "B0FKT66G9M": {
+  "brand": "Cecotec",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T15:02:00+09:00",
   "tries": 1
  },
  "B0FKT92G21": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:46:58+09:00",
-  "tries": 1
+  "checked_at": "2027-01-02T15:05:54+09:00",
+  "tries": 2,
+  "brand": "Cecotec",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi"
  },
  "B0FLK45SF7": {
   "brand": "Dyson",
@@ -9294,6 +9566,14 @@
   "checked_at": "2026-09-28T10:43:55+09:00",
   "tries": 1
  },
+ "B0FVY91T1Q": {
+  "brand": "CENTELLIAN 24",
+  "source": "byline",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T15:08:51+09:00",
+  "tries": 1
+ },
  "B0FX24L481": {
   "brand": "POFIBO",
   "source": "po-brand",
@@ -9556,10 +9836,21 @@
   "checked_at": "2026-12-04T10:17:45+09:00",
   "tries": 1
  },
- "B0G6KDLWKQ": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:48:08+09:00",
+ "B0G6F3BV8J": {
+  "brand": "Garnier",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T15:09:42+09:00",
   "tries": 1
+ },
+ "B0G6KDLWKQ": {
+  "checked_at": "2027-01-02T15:01:39+09:00",
+  "tries": 2,
+  "brand": "Garnier",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi"
  },
  "B0G83VCPWW": {
   "brand": "Cool Maker",
@@ -9630,9 +9921,12 @@
   "method": "playwright"
  },
  "B0GGC6621B": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:42:41+09:00",
-  "tries": 1
+  "checked_at": "2027-01-02T15:05:39+09:00",
+  "tries": 2,
+  "brand": "Cecotec",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi"
  },
  "B0GGY912ZK": {
   "brand": "Sacheu",
@@ -10049,6 +10343,14 @@
   "checked_at": "2026-12-08T19:51:49+09:00",
   "tries": 1
  },
+ "B0H1CWKZ8J": {
+  "brand": "Braun",
+  "source": "byline",
+  "domain": "www.amazon.com",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T15:09:04+09:00",
+  "tries": 1
+ },
  "B0H1MCK6C5": {
   "brand": "ShadowRealmTech",
   "source": "po-brand",
@@ -10090,9 +10392,12 @@
   "method": "curl_cffi"
  },
  "B0H294WYY1": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:43:14+09:00",
-  "tries": 1
+  "checked_at": "2027-01-02T14:59:06+09:00",
+  "tries": 2,
+  "brand": "PHILIPS",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi"
  },
  "B0H29NQNL2": {
   "brand": "Dove",
@@ -10493,6 +10798,14 @@
   "checked_at": "2026-12-09T20:08:37+09:00",
   "tries": 1
  },
+ "B0HCVM44VS": {
+  "brand": "Cecotec",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi",
+  "checked_at": "2027-01-02T15:08:31+09:00",
+  "tries": 1
+ },
  "B0HDQ6XJ8Q": {
   "brand": "Essence Cosmetics",
   "source": "po-brand",
@@ -10566,9 +10879,12 @@
   "tries": 1
  },
  "B0HHNZV4QC": {
-  "error": "no_brand",
-  "checked_at": "2027-01-01T15:51:31+09:00",
-  "tries": 1
+  "checked_at": "2027-01-02T14:56:26+09:00",
+  "tries": 2,
+  "brand": "Cecotec",
+  "source": "po-brand",
+  "domain": "www.amazon.es",
+  "method": "curl_cffi"
  },
  "B0HJ2CB95C": {
   "brand": "SERLINOLAB",
